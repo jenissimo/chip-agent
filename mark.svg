@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+<title>ChipAgent</title>
+<rect width="96" height="96" rx="20" fill="#141622"/>
+<path fill="#c4ff67" d="M24 10h8v12h12V10h8v12h12V10h8v12h6v6h8v8h-8v8h8v8h-8v8h8v8h-8v6h-6v12h-8V74H52v12h-8V74H32v12h-8V74h-6v-6h-8v-8h8v-8h-8v-8h8v-8h-8v-8h8v-6h6z"/>
+<path fill="#141622" d="M24 34h48v26H24z"/>
+<path stroke="#c4ff67" stroke-width="5" fill="none" d="M28 48h7v-8h8v16h9V40h8v8h8"/>
+</svg>

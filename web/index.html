@@ -1,0 +1,24 @@
+<!doctype html><meta charset="utf-8"><title>ChipAgent</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+body {color:#eff2eb;background:#17232b;font:1rem/1.5 system-ui;margin:12vh auto;padding:0 5vw;max-width:32rem}
+h1 {letter-spacing:-.04em;margin:0}
+select,button {font:inherit;padding:.6rem .9rem;border-radius:.5rem;border:0}
+select {width:100%;margin:1rem 0}
+button {background:#9ae6c2;min-width:6rem;cursor:pointer}
+button:disabled {opacity:.5;cursor:default}
+</style>
+<main>
+<h1>ChipAgent</h1>
+<label>Live score
+<select id="score">
+<option value="glass" data-effect="pearl">Glass Harbour · PM02</option>
+<option value="lanterns" data-effect="coin">Lanterns · PM01</option>
+</select></label>
+<button id="start">Start</button>
+<button id="effect" disabled>Play SFX</button>
+</main>
+<script type="module">
+import { start } from "./demo.js";
+document.querySelector("#start").onclick = event => start(event.currentTarget);
+</script>

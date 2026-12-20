@@ -1,0 +1,33 @@
+// Compass · generated F dorian response, then a four-chord cadence.
+key F4 dorian
+tempo 112
+rows 16
+voice lead triangle 74
+voice answer pulse 45
+voice arp saw 34
+voice bass triangle 82
+
+motif beacon 1:2 3:1 5:1 6:2 5:2 3:2
+motif mirror use beacon invert
+motif fork choose beacon mirror
+
+// This hand-written pattern remains exactly as the author wrote it.
+pattern shore
+lead F4 . Ab4 C5 D5 . C5 - Ab4 . F4 . - . . .
+answer - . . C4 . Ab3 . - . . C4 . Ab3 . - .
+arp F4 C5 F5 C5 Eb5 C5 F5 C5 Db5 Ab4 Db5 Ab4 C5 G4 C5 G4
+bass F2 . . . C3 . . . Eb3 . . . Db3 . C3 .
+end
+
+composition compass
+line lead motif fork transpose 0
+line answer motif mirror slice 1 6 transpose -12 stretch 1
+line arp arp i VII v7 i inversion 1 range F3 F5 step 1 duration 1
+line bass chord i VII v7 i inversion 0 range F2 F3 duration 4
+end
+
+play shore compass shore compass
+
+sfx flare saw 76 4 42
+F5 C6 F6 . C6 -
+end

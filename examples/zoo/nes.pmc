@@ -1,0 +1,109 @@
+// Peach Panic · bright original 2A03 platform chase.
+chip nes ntsc
+tempo 156
+rows 16
+apu hop pulse1 2
+apu wink pulse2 1
+apu melon triangle
+apu pop noise 1
+apu bonk noise 1
+voice hop pulse 46
+voice wink pulse 32
+voice melon triangle 100
+voice pop noise 31
+
+pattern park
+hop E5 . G5 B5 . G5 E5 . F#5 . A5 B5 . A5 F#5 .
+wink . B4 . E5 B4 . E5 . . A4 . D5 A4 . D5 .
+melon E2 . E3 . B2 . E3 . D3 . D2 . A2 . B2 .
+pop C4 . . C4 . C4 . . C4 . . C4 . C4 . .
+end
+pattern skip
+hop E5 . G5 B5 E6 B5 G5 . F#5 . A5 C#6 B5 A5 F#5 .
+wink . E5 . B4 . E5 . B4 . D5 . A4 . D5 . A4
+melon E2 . B2 . E3 . B2 . F#2 . C#3 . B2 . F#2 .
+pop C4 . C4 . . C4 . C4 C4 . . C4 . C4 . .
+end
+pattern pie
+hop C5 . E5 G5 . E5 C5 . D5 . F#5 A5 . F#5 D5 .
+wink . G4 . C5 G4 . C5 . . F4 . B4 F4 . B4 .
+melon C2 . C3 . G2 . C3 . B2 . A2 . F#2 . G2 .
+pop C4 . . C4 C4 . . C4 . C4 . . C4 . C4 .
+end
+pattern bounce
+hop A4 . C5 E5 A5 E5 C5 . B4 . D5 F#5 E5 D5 B4 .
+wink . E5 . A4 . E5 . A4 . F#5 . B4 . F#5 . B4
+melon A1 . E2 . A2 . E2 . B1 . F#2 . E2 . B1 .
+pop C4 C4 . . C4 . C4 . C4 . . C4 C4 . . C4
+end
+pattern jam
+hop E5 G5 B5 E6 G6 E6 B5 G5 F#5 A5 C#6 E6 A5 F#5 E5 .
+wink B4 . E5 . B5 . E5 . A4 . D5 . A5 . D5 .
+melon E2 . E3 B2 E3 . B2 . F#2 . D3 A2 D3 . A2 .
+pop C4 . C4 C4 . C4 . C4 C4 . C4 . C4 C4 . C4
+end
+pattern loop
+hop C5 E5 G5 C6 E6 C6 G5 E5 D5 F#5 A5 D6 F#6 D6 A5 F#5
+wink G4 . C5 . G5 . C5 . F#4 . B4 . F#5 . B4 .
+melon C2 . C3 G2 C3 . G2 . D2 . D3 A2 D3 . A2 .
+pop C4 . . C4 C4 . C4 . C4 C4 . C4 . C4 C4 .
+end
+pattern dash
+hop A4 C5 E5 A5 C6 A5 E5 C5 B4 D5 F#5 B5 D6 B5 F#5 D5
+wink E5 . A4 . E5 . A5 . F#5 . B4 . F#5 . B5 .
+melon A1 . A2 E2 A2 . E2 . B1 . B2 F#2 B2 . F#2 .
+pop C4 C4 . C4 . C4 C4 . C4 . C4 C4 . C4 . C4
+end
+pattern cloud
+hop G5 . B5 D6 G6 D6 B5 . A5 . C6 E6 D6 C6 A5 .
+wink . D5 . G4 . D5 . G4 . E5 . A4 . E5 . A4
+melon G2 . D3 . G3 . D3 . A2 . E3 . D3 . A2 .
+pop C4 . . C4 . C4 C4 . C4 . C4 . . C4 C4 .
+end
+pattern tower
+hop E6 B5 G5 E5 G5 B5 E6 G6 F#6 C#6 A5 F#5 A5 C#6 F#6 E6
+wink . E5 B4 E5 . E5 B5 . . D5 A4 D5 . D5 A5 .
+melon E2 E3 . B2 E3 . B2 E2 F#2 D3 . A2 D3 . A2 .
+pop C4 . C4 . C4 C4 . C4 C4 . C4 C4 . C4 C4 .
+end
+pattern cave
+hop C6 G5 E5 C5 E5 G5 C6 Eb6 D6 A5 F#5 D5 F#5 A5 D6 C6
+wink . C5 G4 C5 . C5 G5 . . B4 F4 B4 . B4 F5 .
+melon C2 C3 . G2 C3 . G2 C2 D2 A2 . F2 A2 . F2 .
+pop C4 C4 . . C4 . C4 C4 . C4 . C4 C4 . C4 .
+end
+pattern panic
+hop A5 E5 C5 A4 C5 E5 A5 C6 B5 F#5 D5 B4 D5 F#5 B5 D6
+wink E5 . A4 E5 . E5 A5 . F#5 . B4 F#5 . F#5 B5 .
+melon A1 A2 . E2 A2 . E2 A1 B1 B2 . F#2 B2 . F#2 .
+pop C4 . C4 C4 C4 . C4 . C4 C4 . C4 C4 C4 . C4
+end
+pattern slide
+hop F5 . A5 C6 F6 C6 A5 . E6 . G6 A6 G6 E6 C6 .
+wink . C5 . F4 . C5 . F4 . Bb4 . E5 . Bb4 . E5
+melon F2 . C3 . F3 . C3 . E2 . Bb2 . C3 . E2 .
+pop C4 . C4 . . C4 C4 . C4 . C4 C4 . . C4 C4
+end
+pattern bridge
+hop D5 F#5 A5 D6 F#6 D6 A5 F#5 E5 G5 B5 E6 G5 E6 B5 G5
+wink A4 . D5 . A5 . D5 . G4 . C5 . G5 . C5 .
+melon D2 . D3 A2 D3 . A2 . E2 . E3 B2 E3 . B2 .
+pop C4 . . C4 C4 C4 . . C4 . C4 C4 . . C4 C4
+end
+pattern crown
+hop E5 . G5 B5 E6 G6 B6 E7 D7 B6 G6 E6 B5 G5 E5 .
+wink . B4 E5 G5 B5 E6 G5 B5 . A4 D5 F#5 A5 D6 F#5 .
+melon E2 . B2 E3 B2 . E3 B2 D3 . A2 D3 A2 . D3 .
+pop C4 C4 . C4 C4 . C4 C4 C4 . C4 C4 . C4 C4 .
+end
+pattern home
+hop E6 B5 G5 E5 F#5 A5 C#6 E6 B5 G5 E5 B4 E5 G5 B5 E6
+wink . E5 B4 E5 . D5 A4 D5 . E5 B4 E5 . E5 B5 .
+melon E2 . B2 E3 B2 . E3 . A2 . E3 B2 E3 . B2 .
+pop C4 . C4 . C4 . C4 . C4 C4 . C4 . C4 . C4
+end
+play park skip pie bounce jam loop dash cloud tower cave panic slide bridge crown home park
+
+sfx bonk noise 100 7 64
+C5 D3 C4 -
+end

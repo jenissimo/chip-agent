@@ -1,0 +1,1257 @@
+// Peach Soda | Stereo disco pop. Four-operator horn and slap bass with alternating clavinet stabs.
+chip opl3
+tempo 123
+rows 16
+route lead ch1
+route bass ch10
+route keys ch2
+route high ch11
+route kick ch7
+route snare ch8
+route wire ch16
+route hat ch17
+sfxroute fizz ch18
+
+opl kick 2 5 lr
+op kick 1 4 9 15 13 15 13 0
+op kick 2 1 0 15 7 15 14 0
+opl snare 2 4 lr
+op snare 1 2 11 15 12 15 12 0
+op snare 2 1 1 15 8 15 13 0
+opl wire 2 7 lr
+op wire 1 13 0 15 3 0 3 0
+op wire 2 7 0 15 6 15 12 0
+opl hat 2 7 lr
+op hat 1 15 0 15 3 0 4 0
+op hat 2 13 3 15 8 15 12 0
+opl fizz 2 3 lr
+op fizz 1 5 22 15 9 8 7 0
+op fizz 2 1 2 15 6 7 7 0
+opl lead 4 4 lr
+op lead 1 3 29 15 7 6 6 1
+op lead 2 1 26 15 8 4 7 0
+op lead 3 1 18 15 6 4 8 0
+op lead 4 1 3 15 5 2 9 0
+opl bass 4 5 lr
+op bass 1 4 19 15 9 7 8 0
+op bass 2 2 16 15 8 6 8 0
+op bass 3 1 16 15 7 5 9 0
+op bass 4 1 1 15 5 3 11 0
+opl keys 2 4 l
+op keys 1 2 18 15 8 5 10 0
+op keys 2 1 4 15 6 6 10 0
+opl high 2 2 r
+op high 1 3 24 15 8 5 10 2
+op high 2 1 3 15 6 5 9 0
+
+voice lead saw 68
+voice bass saw 68
+voice keys saw 68
+voice high saw 67
+voice kick saw 100
+voice snare noise 85
+voice wire saw 87
+voice hat noise 58
+
+pattern riff01
+lead . E5 E5 C#5 . B4 . . . C#5 . E5 . F#5 . E5
+bass A2 . A3 . E3 . A2 A3 . . A3 . E3 . A2 .
+keys . . C#4 . . . C#4 . . . C#4 . . . C#4 .
+high . . Ab4 . . . Ab4 . . . Ab4 . . . Ab4 .
+kick F#4 . . . F#4 . . . F#4 . . . F#4 . . .
+snare . . . . B4 . . E4 . . . . B4 . . .
+wire . . . . E5 . . G4 . . . . E5 . . .
+hat E5 . A5 . E5 . A5 . E5 . A5 . E5 . A5 .
+end
+fx riff01 lead 2 cut 4
+fx riff01 lead 3 cut 4
+fx riff01 lead 6 glide A4 5
+fx riff01 keys 3 cut 8
+fx riff01 high 3 cut 8
+fx riff01 keys 7 cut 8
+fx riff01 high 7 cut 8
+fx riff01 keys 11 cut 8
+fx riff01 high 11 cut 8
+fx riff01 keys 15 cut 8
+fx riff01 high 15 cut 8
+fx riff01 bass 1 cut 9
+fx riff01 bass 3 cut 9
+fx riff01 bass 3 vol 64
+fx riff01 bass 5 cut 9
+fx riff01 bass 7 cut 9
+fx riff01 bass 8 cut 9
+fx riff01 bass 8 vol 64
+fx riff01 bass 11 cut 9
+fx riff01 bass 11 vol 64
+fx riff01 bass 13 cut 9
+fx riff01 bass 15 cut 9
+fx riff01 kick 1 drop 32 3
+fx riff01 kick 1 cut 11
+fx riff01 kick 5 drop 32 3
+fx riff01 kick 5 cut 11
+fx riff01 kick 9 drop 32 3
+fx riff01 kick 9 cut 11
+fx riff01 kick 13 drop 32 3
+fx riff01 kick 13 cut 11
+fx riff01 snare 5 drop 13 2
+fx riff01 snare 5 cut 8
+fx riff01 wire 5 cut 9
+fx riff01 wire 5 delay 1
+fx riff01 snare 8 drop 13 2
+fx riff01 snare 8 cut 8
+fx riff01 snare 8 vol 38
+fx riff01 wire 8 cut 4
+fx riff01 wire 8 vol 38
+fx riff01 snare 13 drop 13 2
+fx riff01 snare 13 cut 8
+fx riff01 wire 13 cut 9
+fx riff01 wire 13 delay 1
+fx riff01 hat 1 cut 2
+fx riff01 hat 3 cut 2
+fx riff01 hat 5 cut 2
+fx riff01 hat 7 cut 6
+fx riff01 hat 7 vol 75
+fx riff01 hat 9 cut 2
+fx riff01 hat 11 cut 2
+fx riff01 hat 13 cut 2
+fx riff01 hat 15 cut 6
+fx riff01 hat 15 vol 75
+
+pattern riff02
+lead Eb5 . . - . B4 Ab4 . . . B4 Eb5 . F#5 . Eb5
+bass Ab3 . Ab3 . . Eb3 . Ab2 Ab3 . . Ab2 . . Eb3 Ab3
+keys . . B3 . . . B3 . . . B3 . . . B3 .
+high . . . F#4 . . . F#4 . . . F#4 . . . F#4
+kick F#4 . . . F#4 . . . F#4 . . . F#4 . . .
+snare . . . . B4 . . E4 . . . E4 B4 . . .
+wire . . . . E5 . . G4 . . . G4 E5 . . .
+hat E5 . A5 E5 E5 . A5 E5 E5 . A5 E5 E5 . A5 E5
+end
+fx riff02 lead 1 vib 24 10
+fx riff02 lead 6 cut 4
+fx riff02 lead 7 cut 4
+fx riff02 lead 11 cut 4
+fx riff02 lead 12 cut 4
+fx riff02 keys 3 cut 8
+fx riff02 high 4 cut 8
+fx riff02 keys 7 cut 8
+fx riff02 high 8 cut 8
+fx riff02 keys 11 cut 8
+fx riff02 high 12 cut 8
+fx riff02 keys 15 cut 8
+fx riff02 high 16 cut 8
+fx riff02 bass 1 glide G#2 5
+fx riff02 bass 1 cut 9
+fx riff02 bass 3 cut 9
+fx riff02 bass 3 vol 64
+fx riff02 bass 6 cut 9
+fx riff02 bass 8 cut 9
+fx riff02 bass 9 cut 9
+fx riff02 bass 9 vol 64
+fx riff02 bass 12 cut 9
+fx riff02 bass 15 cut 9
+fx riff02 bass 16 cut 9
+fx riff02 bass 16 vol 64
+fx riff02 kick 1 drop 32 3
+fx riff02 kick 1 cut 11
+fx riff02 kick 5 drop 32 3
+fx riff02 kick 5 cut 11
+fx riff02 kick 9 drop 32 3
+fx riff02 kick 9 cut 11
+fx riff02 kick 13 drop 32 3
+fx riff02 kick 13 cut 11
+fx riff02 snare 5 drop 13 2
+fx riff02 snare 5 cut 8
+fx riff02 wire 5 cut 9
+fx riff02 wire 5 delay 1
+fx riff02 snare 8 drop 13 2
+fx riff02 snare 8 cut 8
+fx riff02 snare 8 vol 38
+fx riff02 wire 8 cut 4
+fx riff02 wire 8 vol 38
+fx riff02 snare 12 drop 13 2
+fx riff02 snare 12 cut 8
+fx riff02 snare 12 vol 38
+fx riff02 wire 12 cut 4
+fx riff02 wire 12 vol 38
+fx riff02 snare 13 drop 13 2
+fx riff02 snare 13 cut 8
+fx riff02 wire 13 cut 9
+fx riff02 wire 13 delay 1
+fx riff02 hat 1 cut 2
+fx riff02 hat 3 cut 2
+fx riff02 hat 4 cut 2
+fx riff02 hat 4 vol 37
+fx riff02 hat 5 cut 2
+fx riff02 hat 7 cut 6
+fx riff02 hat 7 vol 75
+fx riff02 hat 8 cut 2
+fx riff02 hat 8 vol 37
+fx riff02 hat 9 cut 2
+fx riff02 hat 11 cut 2
+fx riff02 hat 12 cut 2
+fx riff02 hat 12 vol 37
+fx riff02 hat 13 cut 2
+fx riff02 hat 15 cut 6
+fx riff02 hat 15 vol 75
+fx riff02 hat 16 cut 2
+fx riff02 hat 16 vol 37
+
+pattern riff03
+lead . C#5 C#5 A4 . Ab4 . . . A4 . C#5 . E5 . C#5
+bass F#2 . F#3 . C#3 . F#2 F#3 . . F#3 . C#3 . F#2 .
+keys . . A3 . . . A3 . . . A3 . . . A3 .
+high . . E4 . . . E4 . . . E4 . . . E4 .
+kick F#4 . . . F#4 . . . F#4 . . . F#4 . . .
+snare . . . . B4 . . E4 . . . . B4 . . .
+wire . . . . E5 . . G4 . . . . E5 . . .
+hat E5 . A5 . E5 . A5 . E5 . A5 . E5 . A5 .
+end
+fx riff03 lead 2 cut 4
+fx riff03 lead 3 cut 4
+fx riff03 lead 6 glide F#4 5
+fx riff03 keys 3 cut 8
+fx riff03 high 3 cut 8
+fx riff03 keys 7 cut 8
+fx riff03 high 7 cut 8
+fx riff03 keys 11 cut 8
+fx riff03 high 11 cut 8
+fx riff03 keys 15 cut 8
+fx riff03 high 15 cut 8
+fx riff03 bass 1 cut 9
+fx riff03 bass 3 cut 9
+fx riff03 bass 3 vol 64
+fx riff03 bass 5 cut 9
+fx riff03 bass 7 cut 9
+fx riff03 bass 8 cut 9
+fx riff03 bass 8 vol 64
+fx riff03 bass 11 cut 9
+fx riff03 bass 11 vol 64
+fx riff03 bass 13 cut 9
+fx riff03 bass 15 cut 9
+fx riff03 kick 1 drop 32 3
+fx riff03 kick 1 cut 11
+fx riff03 kick 5 drop 32 3
+fx riff03 kick 5 cut 11
+fx riff03 kick 9 drop 32 3
+fx riff03 kick 9 cut 11
+fx riff03 kick 13 drop 32 3
+fx riff03 kick 13 cut 11
+fx riff03 snare 5 drop 13 2
+fx riff03 snare 5 cut 8
+fx riff03 wire 5 cut 9
+fx riff03 wire 5 delay 1
+fx riff03 snare 8 drop 13 2
+fx riff03 snare 8 cut 8
+fx riff03 snare 8 vol 38
+fx riff03 wire 8 cut 4
+fx riff03 wire 8 vol 38
+fx riff03 snare 13 drop 13 2
+fx riff03 snare 13 cut 8
+fx riff03 wire 13 cut 9
+fx riff03 wire 13 delay 1
+fx riff03 hat 1 cut 2
+fx riff03 hat 3 cut 2
+fx riff03 hat 5 cut 2
+fx riff03 hat 7 cut 6
+fx riff03 hat 7 vol 75
+fx riff03 hat 9 cut 2
+fx riff03 hat 11 cut 2
+fx riff03 hat 13 cut 2
+fx riff03 hat 15 cut 6
+fx riff03 hat 15 vol 75
+
+pattern riff04
+lead Eb5 . . - . B4 F#4 . . A4 . B4 . Eb5 . F#5
+bass B1 . B2 . . F#2 . B1 B2 . . B1 . . F#2 B2
+keys . . Eb3 . . . Eb3 . . . Eb3 . . . Eb3 .
+high . . . A3 . . . A3 . . . A3 . . . A3
+kick F#4 . . . F#4 . . . F#4 . . F#4 F#4 . . F#4
+snare . . . . B4 . . E4 . . E4 . B4 E4 E4 E4
+wire . . . . E5 . . G4 . . G4 . E5 G4 G4 G4
+hat E5 E5 A5 E5 E5 E5 A5 E5 E5 E5 A5 E5 . . . .
+end
+fx riff04 lead 1 vib 24 10
+fx riff04 lead 6 cut 4
+fx riff04 lead 7 cut 4
+fx riff04 keys 3 cut 8
+fx riff04 high 4 cut 8
+fx riff04 keys 7 cut 8
+fx riff04 high 8 cut 8
+fx riff04 keys 11 cut 8
+fx riff04 high 12 cut 8
+fx riff04 keys 15 cut 8
+fx riff04 high 16 cut 8
+fx riff04 bass 1 cut 9
+fx riff04 bass 3 cut 9
+fx riff04 bass 3 vol 64
+fx riff04 bass 6 cut 9
+fx riff04 bass 8 cut 9
+fx riff04 bass 9 cut 9
+fx riff04 bass 9 vol 64
+fx riff04 bass 12 cut 9
+fx riff04 bass 15 cut 9
+fx riff04 bass 16 cut 9
+fx riff04 bass 16 vol 64
+fx riff04 kick 1 drop 32 3
+fx riff04 kick 1 cut 11
+fx riff04 kick 5 drop 32 3
+fx riff04 kick 5 cut 11
+fx riff04 kick 9 drop 32 3
+fx riff04 kick 9 cut 11
+fx riff04 kick 12 drop 32 3
+fx riff04 kick 12 cut 11
+fx riff04 kick 12 vol 81
+fx riff04 kick 13 drop 32 3
+fx riff04 kick 13 cut 11
+fx riff04 kick 16 drop 32 3
+fx riff04 kick 16 cut 11
+fx riff04 kick 16 vol 81
+fx riff04 snare 5 drop 13 2
+fx riff04 snare 5 cut 8
+fx riff04 wire 5 cut 9
+fx riff04 wire 5 delay 1
+fx riff04 snare 8 drop 13 2
+fx riff04 snare 8 cut 8
+fx riff04 snare 8 vol 65
+fx riff04 wire 8 cut 4
+fx riff04 wire 8 vol 65
+fx riff04 snare 11 drop 13 2
+fx riff04 snare 11 cut 8
+fx riff04 snare 11 vol 65
+fx riff04 wire 11 cut 4
+fx riff04 wire 11 vol 65
+fx riff04 snare 13 drop 13 2
+fx riff04 snare 13 cut 8
+fx riff04 wire 13 cut 9
+fx riff04 wire 13 delay 1
+fx riff04 snare 14 drop 13 2
+fx riff04 snare 14 cut 8
+fx riff04 snare 14 vol 65
+fx riff04 wire 14 cut 4
+fx riff04 wire 14 vol 65
+fx riff04 snare 15 drop 13 2
+fx riff04 snare 15 cut 8
+fx riff04 snare 15 vol 65
+fx riff04 wire 15 cut 4
+fx riff04 wire 15 vol 65
+fx riff04 snare 16 drop 13 2
+fx riff04 snare 16 cut 8
+fx riff04 snare 16 vol 65
+fx riff04 wire 16 cut 4
+fx riff04 wire 16 vol 65
+fx riff04 wire 16 retrig 3 1
+fx riff04 hat 1 cut 2
+fx riff04 hat 2 cut 2
+fx riff04 hat 2 vol 37
+fx riff04 hat 3 cut 2
+fx riff04 hat 4 cut 2
+fx riff04 hat 4 vol 37
+fx riff04 hat 5 cut 2
+fx riff04 hat 6 cut 2
+fx riff04 hat 6 vol 37
+fx riff04 hat 7 cut 6
+fx riff04 hat 7 vol 75
+fx riff04 hat 8 cut 2
+fx riff04 hat 8 vol 37
+fx riff04 hat 9 cut 2
+fx riff04 hat 10 cut 2
+fx riff04 hat 10 vol 37
+fx riff04 hat 11 cut 2
+fx riff04 hat 12 cut 2
+fx riff04 hat 12 vol 37
+
+pattern chase05
+lead . E5 E5 C#5 . B4 . . . C#5 . E5 . F#5 . E5
+bass A2 . A3 . E3 . A2 A3 . . A3 . E3 . A2 .
+keys . . C#4 . . . C#4 . . . C#4 . . . C#4 .
+high . . Ab4 . . . Ab4 . . . Ab4 . . . Ab4 .
+kick F#4 . . . F#4 . . . F#4 . . . F#4 . . .
+snare . . . . B4 . . E4 . . . . B4 . . .
+wire . . . . E5 . . G4 . . . . E5 . . .
+hat E5 . A5 . E5 . A5 . E5 . A5 . E5 . A5 .
+end
+fx chase05 lead 2 cut 4
+fx chase05 lead 3 cut 4
+fx chase05 lead 6 glide A4 5
+fx chase05 keys 3 cut 8
+fx chase05 high 3 cut 8
+fx chase05 keys 7 cut 8
+fx chase05 high 7 cut 8
+fx chase05 keys 11 cut 8
+fx chase05 high 11 cut 8
+fx chase05 keys 15 cut 8
+fx chase05 high 15 cut 8
+fx chase05 bass 1 cut 9
+fx chase05 bass 3 cut 9
+fx chase05 bass 3 vol 64
+fx chase05 bass 5 cut 9
+fx chase05 bass 7 cut 9
+fx chase05 bass 8 cut 9
+fx chase05 bass 8 vol 64
+fx chase05 bass 11 cut 9
+fx chase05 bass 11 vol 64
+fx chase05 bass 13 cut 9
+fx chase05 bass 15 cut 9
+fx chase05 kick 1 drop 32 3
+fx chase05 kick 1 cut 11
+fx chase05 kick 5 drop 32 3
+fx chase05 kick 5 cut 11
+fx chase05 kick 9 drop 32 3
+fx chase05 kick 9 cut 11
+fx chase05 kick 13 drop 32 3
+fx chase05 kick 13 cut 11
+fx chase05 snare 5 drop 13 2
+fx chase05 snare 5 cut 8
+fx chase05 wire 5 cut 9
+fx chase05 wire 5 delay 1
+fx chase05 snare 8 drop 13 2
+fx chase05 snare 8 cut 8
+fx chase05 snare 8 vol 38
+fx chase05 wire 8 cut 4
+fx chase05 wire 8 vol 38
+fx chase05 snare 13 drop 13 2
+fx chase05 snare 13 cut 8
+fx chase05 wire 13 cut 9
+fx chase05 wire 13 delay 1
+fx chase05 hat 1 cut 2
+fx chase05 hat 3 cut 2
+fx chase05 hat 5 cut 2
+fx chase05 hat 7 cut 6
+fx chase05 hat 7 vol 75
+fx chase05 hat 9 cut 2
+fx chase05 hat 11 cut 2
+fx chase05 hat 13 cut 2
+fx chase05 hat 15 cut 6
+fx chase05 hat 15 vol 75
+
+pattern chase06
+lead B4 . . - . F#5 Eb5 . . . B4 Ab4 . F#4 . Ab4
+bass Ab2 . Ab3 . . Eb3 . Ab2 Ab3 . . Ab2 . . Eb3 Ab3
+keys . . B3 . . . B3 . . . B3 . . . B3 .
+high . . . F#4 . . . F#4 . . . F#4 . . . F#4
+kick F#4 . . . F#4 . . . F#4 . . . F#4 . . .
+snare . . . . B4 . . E4 . . . E4 B4 . . .
+wire . . . . E5 . . G4 . . . G4 E5 . . .
+hat E5 . A5 E5 E5 . A5 E5 E5 . A5 E5 E5 . A5 E5
+end
+fx chase06 lead 1 glide Eb5 5
+fx chase06 lead 6 cut 4
+fx chase06 lead 7 cut 4
+fx chase06 lead 11 cut 4
+fx chase06 lead 12 cut 4
+fx chase06 keys 3 cut 8
+fx chase06 high 4 cut 8
+fx chase06 keys 7 cut 8
+fx chase06 high 8 cut 8
+fx chase06 keys 11 cut 8
+fx chase06 high 12 cut 8
+fx chase06 keys 15 cut 8
+fx chase06 high 16 cut 8
+fx chase06 bass 1 cut 9
+fx chase06 bass 3 cut 9
+fx chase06 bass 3 vol 64
+fx chase06 bass 6 cut 9
+fx chase06 bass 8 cut 9
+fx chase06 bass 9 cut 9
+fx chase06 bass 9 vol 64
+fx chase06 bass 12 cut 9
+fx chase06 bass 15 cut 9
+fx chase06 bass 16 cut 9
+fx chase06 bass 16 vol 64
+fx chase06 kick 1 drop 32 3
+fx chase06 kick 1 cut 11
+fx chase06 kick 5 drop 32 3
+fx chase06 kick 5 cut 11
+fx chase06 kick 9 drop 32 3
+fx chase06 kick 9 cut 11
+fx chase06 kick 13 drop 32 3
+fx chase06 kick 13 cut 11
+fx chase06 snare 5 drop 13 2
+fx chase06 snare 5 cut 8
+fx chase06 wire 5 cut 9
+fx chase06 wire 5 delay 1
+fx chase06 snare 8 drop 13 2
+fx chase06 snare 8 cut 8
+fx chase06 snare 8 vol 38
+fx chase06 wire 8 cut 4
+fx chase06 wire 8 vol 38
+fx chase06 snare 12 drop 13 2
+fx chase06 snare 12 cut 8
+fx chase06 snare 12 vol 38
+fx chase06 wire 12 cut 4
+fx chase06 wire 12 vol 38
+fx chase06 snare 13 drop 13 2
+fx chase06 snare 13 cut 8
+fx chase06 wire 13 cut 9
+fx chase06 wire 13 delay 1
+fx chase06 hat 1 cut 2
+fx chase06 hat 3 cut 2
+fx chase06 hat 4 cut 2
+fx chase06 hat 4 vol 37
+fx chase06 hat 5 cut 2
+fx chase06 hat 7 cut 6
+fx chase06 hat 7 vol 75
+fx chase06 hat 8 cut 2
+fx chase06 hat 8 vol 37
+fx chase06 hat 9 cut 2
+fx chase06 hat 11 cut 2
+fx chase06 hat 12 cut 2
+fx chase06 hat 12 vol 37
+fx chase06 hat 13 cut 2
+fx chase06 hat 15 cut 6
+fx chase06 hat 15 vol 75
+fx chase06 hat 16 cut 2
+fx chase06 hat 16 vol 37
+
+pattern chase07
+lead C#5 . . . . B4 Ab4 E4 . Ab4 . B4 . C#5 . E5
+bass C#3 . C#3 . Ab2 . C#2 C#3 . . C#3 . Ab2 . C#2 .
+keys . . E3 . . . E3 . . . E3 . . . E3 .
+high . . B3 . . . B3 . . . B3 . . . B3 .
+kick F#4 . . . F#4 . . . F#4 . . . F#4 . . .
+snare . . . . B4 . . E4 . . . . B4 . . .
+wire . . . . E5 . . G4 . . . . E5 . . .
+hat E5 . A5 . E5 . A5 . E5 . A5 . E5 . A5 .
+end
+fx chase07 lead 1 vib 24 10
+fx chase07 lead 6 cut 4
+fx chase07 lead 7 cut 4
+fx chase07 lead 8 cut 4
+fx chase07 keys 3 cut 8
+fx chase07 high 3 cut 8
+fx chase07 keys 7 cut 8
+fx chase07 high 7 cut 8
+fx chase07 keys 11 cut 8
+fx chase07 high 11 cut 8
+fx chase07 keys 15 cut 8
+fx chase07 high 15 cut 8
+fx chase07 bass 1 glide C#2 5
+fx chase07 bass 1 cut 9
+fx chase07 bass 3 cut 9
+fx chase07 bass 3 vol 64
+fx chase07 bass 5 cut 9
+fx chase07 bass 7 cut 9
+fx chase07 bass 8 cut 9
+fx chase07 bass 8 vol 64
+fx chase07 bass 11 cut 9
+fx chase07 bass 11 vol 64
+fx chase07 bass 13 cut 9
+fx chase07 bass 15 cut 9
+fx chase07 kick 1 drop 32 3
+fx chase07 kick 1 cut 11
+fx chase07 kick 5 drop 32 3
+fx chase07 kick 5 cut 11
+fx chase07 kick 9 drop 32 3
+fx chase07 kick 9 cut 11
+fx chase07 kick 13 drop 32 3
+fx chase07 kick 13 cut 11
+fx chase07 snare 5 drop 13 2
+fx chase07 snare 5 cut 8
+fx chase07 wire 5 cut 9
+fx chase07 wire 5 delay 1
+fx chase07 snare 8 drop 13 2
+fx chase07 snare 8 cut 8
+fx chase07 snare 8 vol 38
+fx chase07 wire 8 cut 4
+fx chase07 wire 8 vol 38
+fx chase07 snare 13 drop 13 2
+fx chase07 snare 13 cut 8
+fx chase07 wire 13 cut 9
+fx chase07 wire 13 delay 1
+fx chase07 hat 1 cut 2
+fx chase07 hat 3 cut 2
+fx chase07 hat 5 cut 2
+fx chase07 hat 7 cut 6
+fx chase07 hat 7 vol 75
+fx chase07 hat 9 cut 2
+fx chase07 hat 11 cut 2
+fx chase07 hat 13 cut 2
+fx chase07 hat 15 cut 6
+fx chase07 hat 15 vol 75
+
+pattern chase08
+lead Ab5 . . - . F#5 E5 . . B4 . C#5 . Ab4 . E4
+bass E2 . E3 . . B2 . E2 E3 . . E2 . . B2 E3
+keys . . Ab3 . . . Ab3 . . . Ab3 . . . Ab3 .
+high . . . Eb4 . . . Eb4 . . . Eb4 . . . Eb4
+kick F#4 . . . F#4 . . . F#4 . . F#4 F#4 . . F#4
+snare . . . . B4 . . E4 . . E4 . B4 E4 E4 E4
+wire . . . . E5 . . G4 . . G4 . E5 G4 G4 G4
+hat E5 E5 A5 E5 E5 E5 A5 E5 E5 E5 A5 E5 . . . .
+end
+fx chase08 lead 1 vib 24 10
+fx chase08 lead 6 cut 4
+fx chase08 lead 7 cut 4
+fx chase08 keys 3 cut 8
+fx chase08 high 4 cut 8
+fx chase08 keys 7 cut 8
+fx chase08 high 8 cut 8
+fx chase08 keys 11 cut 8
+fx chase08 high 12 cut 8
+fx chase08 keys 15 cut 8
+fx chase08 high 16 cut 8
+fx chase08 bass 1 cut 9
+fx chase08 bass 3 cut 9
+fx chase08 bass 3 vol 64
+fx chase08 bass 6 cut 9
+fx chase08 bass 8 cut 9
+fx chase08 bass 9 cut 9
+fx chase08 bass 9 vol 64
+fx chase08 bass 12 cut 9
+fx chase08 bass 15 cut 9
+fx chase08 bass 16 cut 9
+fx chase08 bass 16 vol 64
+fx chase08 kick 1 drop 32 3
+fx chase08 kick 1 cut 11
+fx chase08 kick 5 drop 32 3
+fx chase08 kick 5 cut 11
+fx chase08 kick 9 drop 32 3
+fx chase08 kick 9 cut 11
+fx chase08 kick 12 drop 32 3
+fx chase08 kick 12 cut 11
+fx chase08 kick 12 vol 81
+fx chase08 kick 13 drop 32 3
+fx chase08 kick 13 cut 11
+fx chase08 kick 16 drop 32 3
+fx chase08 kick 16 cut 11
+fx chase08 kick 16 vol 81
+fx chase08 snare 5 drop 13 2
+fx chase08 snare 5 cut 8
+fx chase08 wire 5 cut 9
+fx chase08 wire 5 delay 1
+fx chase08 snare 8 drop 13 2
+fx chase08 snare 8 cut 8
+fx chase08 snare 8 vol 65
+fx chase08 wire 8 cut 4
+fx chase08 wire 8 vol 65
+fx chase08 snare 11 drop 13 2
+fx chase08 snare 11 cut 8
+fx chase08 snare 11 vol 65
+fx chase08 wire 11 cut 4
+fx chase08 wire 11 vol 65
+fx chase08 snare 13 drop 13 2
+fx chase08 snare 13 cut 8
+fx chase08 wire 13 cut 9
+fx chase08 wire 13 delay 1
+fx chase08 snare 14 drop 13 2
+fx chase08 snare 14 cut 8
+fx chase08 snare 14 vol 65
+fx chase08 wire 14 cut 4
+fx chase08 wire 14 vol 65
+fx chase08 snare 15 drop 13 2
+fx chase08 snare 15 cut 8
+fx chase08 snare 15 vol 65
+fx chase08 wire 15 cut 4
+fx chase08 wire 15 vol 65
+fx chase08 snare 16 drop 13 2
+fx chase08 snare 16 cut 8
+fx chase08 snare 16 vol 65
+fx chase08 wire 16 cut 4
+fx chase08 wire 16 vol 65
+fx chase08 wire 16 retrig 3 1
+fx chase08 hat 1 cut 2
+fx chase08 hat 2 cut 2
+fx chase08 hat 2 vol 37
+fx chase08 hat 3 cut 2
+fx chase08 hat 4 cut 2
+fx chase08 hat 4 vol 37
+fx chase08 hat 5 cut 2
+fx chase08 hat 6 cut 2
+fx chase08 hat 6 vol 37
+fx chase08 hat 7 cut 6
+fx chase08 hat 7 vol 75
+fx chase08 hat 8 cut 2
+fx chase08 hat 8 vol 37
+fx chase08 hat 9 cut 2
+fx chase08 hat 10 cut 2
+fx chase08 hat 10 vol 37
+fx chase08 hat 11 cut 2
+fx chase08 hat 12 cut 2
+fx chase08 hat 12 vol 37
+
+pattern lift09
+lead A4 . . . . . . . . Ab4 . A4 . C#5 . E5
+bass F#2 . . A2 . . C#3 . F#2 . . C#3 . . F#3 .
+keys A3 . . . . . A3 . . . . . A3 . . .
+high E4 . . . . . E4 . . . . . E4 . . .
+kick F#4 . . . F#4 . . . F#4 . . . F#4 . . .
+snare . . . . B4 . . E4 . . . . B4 . . .
+wire . . . . E5 . . G4 . . . . E5 . . .
+hat E5 . A5 . E5 . A5 . E5 . A5 . E5 . A5 .
+end
+fx lift09 lead 1 vib 24 10
+fx lift09 keys 1 cut 24
+fx lift09 high 1 cut 20
+fx lift09 keys 7 cut 24
+fx lift09 high 7 cut 20
+fx lift09 keys 13 cut 24
+fx lift09 high 13 cut 20
+fx lift09 bass 1 cut 19
+fx lift09 bass 4 cut 19
+fx lift09 bass 7 cut 19
+fx lift09 bass 9 cut 19
+fx lift09 bass 12 cut 19
+fx lift09 bass 15 cut 19
+fx lift09 bass 15 vol 64
+fx lift09 kick 1 drop 32 3
+fx lift09 kick 1 cut 11
+fx lift09 kick 5 drop 32 3
+fx lift09 kick 5 cut 11
+fx lift09 kick 9 drop 32 3
+fx lift09 kick 9 cut 11
+fx lift09 kick 13 drop 32 3
+fx lift09 kick 13 cut 11
+fx lift09 snare 5 drop 13 2
+fx lift09 snare 5 cut 8
+fx lift09 wire 5 cut 9
+fx lift09 wire 5 delay 1
+fx lift09 snare 8 drop 13 2
+fx lift09 snare 8 cut 8
+fx lift09 snare 8 vol 38
+fx lift09 wire 8 cut 4
+fx lift09 wire 8 vol 38
+fx lift09 snare 13 drop 13 2
+fx lift09 snare 13 cut 8
+fx lift09 wire 13 cut 9
+fx lift09 wire 13 delay 1
+fx lift09 hat 1 cut 2
+fx lift09 hat 3 cut 2
+fx lift09 hat 5 cut 2
+fx lift09 hat 7 cut 6
+fx lift09 hat 7 vol 75
+fx lift09 hat 9 cut 2
+fx lift09 hat 11 cut 2
+fx lift09 hat 13 cut 2
+fx lift09 hat 15 cut 6
+fx lift09 hat 15 vol 75
+
+pattern lift10
+lead B4 . . . . . . . . A4 . B4 . Eb5 . F#5
+bass Ab3 . . B2 . . Eb3 . Ab2 . . Eb3 . . Ab3 .
+keys B3 . . . . . B3 . . . . . B3 . . .
+high F#4 . . . . . F#4 . . . . . F#4 . . .
+kick F#4 . . . F#4 . . . F#4 . . . F#4 . . .
+snare . . . . B4 . . E4 . . . E4 B4 . . .
+wire . . . . E5 . . G4 . . . G4 E5 . . .
+hat E5 . A5 E5 E5 . A5 E5 E5 . A5 E5 E5 . A5 E5
+end
+fx lift10 lead 1 vib 24 10
+fx lift10 keys 1 cut 24
+fx lift10 high 1 cut 20
+fx lift10 keys 7 cut 24
+fx lift10 high 7 cut 20
+fx lift10 keys 13 cut 24
+fx lift10 high 13 cut 20
+fx lift10 bass 1 glide G#2 5
+fx lift10 bass 1 cut 19
+fx lift10 bass 4 cut 19
+fx lift10 bass 7 cut 19
+fx lift10 bass 9 cut 19
+fx lift10 bass 12 cut 19
+fx lift10 bass 15 cut 19
+fx lift10 bass 15 vol 64
+fx lift10 kick 1 drop 32 3
+fx lift10 kick 1 cut 11
+fx lift10 kick 5 drop 32 3
+fx lift10 kick 5 cut 11
+fx lift10 kick 9 drop 32 3
+fx lift10 kick 9 cut 11
+fx lift10 kick 13 drop 32 3
+fx lift10 kick 13 cut 11
+fx lift10 snare 5 drop 13 2
+fx lift10 snare 5 cut 8
+fx lift10 wire 5 cut 9
+fx lift10 wire 5 delay 1
+fx lift10 snare 8 drop 13 2
+fx lift10 snare 8 cut 8
+fx lift10 snare 8 vol 38
+fx lift10 wire 8 cut 4
+fx lift10 wire 8 vol 38
+fx lift10 snare 12 drop 13 2
+fx lift10 snare 12 cut 8
+fx lift10 snare 12 vol 38
+fx lift10 wire 12 cut 4
+fx lift10 wire 12 vol 38
+fx lift10 snare 13 drop 13 2
+fx lift10 snare 13 cut 8
+fx lift10 wire 13 cut 9
+fx lift10 wire 13 delay 1
+fx lift10 hat 1 cut 2
+fx lift10 hat 3 cut 2
+fx lift10 hat 4 cut 2
+fx lift10 hat 4 vol 37
+fx lift10 hat 5 cut 2
+fx lift10 hat 7 cut 6
+fx lift10 hat 7 vol 75
+fx lift10 hat 8 cut 2
+fx lift10 hat 8 vol 37
+fx lift10 hat 9 cut 2
+fx lift10 hat 11 cut 2
+fx lift10 hat 12 cut 2
+fx lift10 hat 12 vol 37
+fx lift10 hat 13 cut 2
+fx lift10 hat 15 cut 6
+fx lift10 hat 15 vol 75
+fx lift10 hat 16 cut 2
+fx lift10 hat 16 vol 37
+
+pattern lift11
+lead C#5 . . . . . . B4 C#5 . E5 - . F#5 . E5
+bass A2 . . C#3 . . E3 . A2 . . E3 . . A3 .
+keys C#4 . . . . . C#4 . . . . . C#4 . . .
+high Ab4 . . . . . Ab4 . . . . . Ab4 . . .
+kick F#4 . . . F#4 . . . F#4 . . . F#4 . . .
+snare . . . . B4 . . E4 . . . . B4 . . .
+wire . . . . E5 . . G4 . . . . E5 . . .
+hat E5 . A5 . E5 . A5 . E5 . A5 . E5 . A5 .
+end
+fx lift11 lead 1 vib 24 10
+fx lift11 keys 1 cut 24
+fx lift11 high 1 cut 20
+fx lift11 keys 7 cut 24
+fx lift11 high 7 cut 20
+fx lift11 keys 13 cut 24
+fx lift11 high 13 cut 20
+fx lift11 bass 1 cut 19
+fx lift11 bass 4 cut 19
+fx lift11 bass 7 cut 19
+fx lift11 bass 9 cut 19
+fx lift11 bass 12 cut 19
+fx lift11 bass 15 cut 19
+fx lift11 bass 15 vol 64
+fx lift11 kick 1 drop 32 3
+fx lift11 kick 1 cut 11
+fx lift11 kick 5 drop 32 3
+fx lift11 kick 5 cut 11
+fx lift11 kick 9 drop 32 3
+fx lift11 kick 9 cut 11
+fx lift11 kick 13 drop 32 3
+fx lift11 kick 13 cut 11
+fx lift11 snare 5 drop 13 2
+fx lift11 snare 5 cut 8
+fx lift11 wire 5 cut 9
+fx lift11 wire 5 delay 1
+fx lift11 snare 8 drop 13 2
+fx lift11 snare 8 cut 8
+fx lift11 snare 8 vol 38
+fx lift11 wire 8 cut 4
+fx lift11 wire 8 vol 38
+fx lift11 snare 13 drop 13 2
+fx lift11 snare 13 cut 8
+fx lift11 wire 13 cut 9
+fx lift11 wire 13 delay 1
+fx lift11 hat 1 cut 2
+fx lift11 hat 3 cut 2
+fx lift11 hat 5 cut 2
+fx lift11 hat 7 cut 6
+fx lift11 hat 7 vol 75
+fx lift11 hat 9 cut 2
+fx lift11 hat 11 cut 2
+fx lift11 hat 13 cut 2
+fx lift11 hat 15 cut 6
+fx lift11 hat 15 vol 75
+
+pattern lift12
+lead Eb5 . . - . B5 . A5 . F#5 . Eb5 . B4 . A4
+bass B1 . . Eb2 . . F#2 . B1 . . F#2 . . B2 .
+keys Eb3 . . . . . Eb3 . . . . . Eb3 . . .
+high A3 . . . . . A3 . . . . . A3 . . .
+kick F#4 . . . F#4 . . . F#4 . . . . . . .
+snare . . . . B4 . . E4 . . E4 . B4 E4 E4 E4
+wire . . . . E5 . . G4 . . G4 . E5 G4 G4 G4
+hat E5 E5 A5 E5 E5 E5 A5 E5 E5 E5 A5 E5 . . . .
+end
+fx lift12 lead 1 glide F#5 5
+fx lift12 keys 1 cut 24
+fx lift12 high 1 cut 20
+fx lift12 keys 7 cut 24
+fx lift12 high 7 cut 20
+fx lift12 keys 13 cut 24
+fx lift12 high 13 cut 20
+fx lift12 bass 1 cut 19
+fx lift12 bass 4 cut 19
+fx lift12 bass 7 cut 19
+fx lift12 bass 9 cut 19
+fx lift12 bass 12 cut 19
+fx lift12 bass 15 cut 19
+fx lift12 bass 15 vol 64
+fx lift12 kick 1 drop 32 3
+fx lift12 kick 1 cut 11
+fx lift12 kick 5 drop 32 3
+fx lift12 kick 5 cut 11
+fx lift12 kick 9 drop 32 3
+fx lift12 kick 9 cut 11
+fx lift12 snare 5 drop 13 2
+fx lift12 snare 5 cut 8
+fx lift12 wire 5 cut 9
+fx lift12 wire 5 delay 1
+fx lift12 snare 8 drop 13 2
+fx lift12 snare 8 cut 8
+fx lift12 snare 8 vol 65
+fx lift12 wire 8 cut 4
+fx lift12 wire 8 vol 65
+fx lift12 snare 11 drop 13 2
+fx lift12 snare 11 cut 8
+fx lift12 snare 11 vol 65
+fx lift12 wire 11 cut 4
+fx lift12 wire 11 vol 65
+fx lift12 snare 13 drop 13 2
+fx lift12 snare 13 cut 8
+fx lift12 wire 13 cut 9
+fx lift12 wire 13 delay 1
+fx lift12 snare 14 drop 13 2
+fx lift12 snare 14 cut 8
+fx lift12 snare 14 vol 65
+fx lift12 wire 14 cut 4
+fx lift12 wire 14 vol 65
+fx lift12 snare 15 drop 13 2
+fx lift12 snare 15 cut 8
+fx lift12 snare 15 vol 65
+fx lift12 wire 15 cut 4
+fx lift12 wire 15 vol 65
+fx lift12 snare 16 drop 13 2
+fx lift12 snare 16 cut 8
+fx lift12 snare 16 vol 65
+fx lift12 wire 16 cut 4
+fx lift12 wire 16 vol 65
+fx lift12 wire 16 retrig 3 1
+fx lift12 hat 1 cut 2
+fx lift12 hat 2 cut 2
+fx lift12 hat 2 vol 37
+fx lift12 hat 3 cut 2
+fx lift12 hat 4 cut 2
+fx lift12 hat 4 vol 37
+fx lift12 hat 5 cut 2
+fx lift12 hat 6 cut 2
+fx lift12 hat 6 vol 37
+fx lift12 hat 7 cut 6
+fx lift12 hat 7 vol 75
+fx lift12 hat 8 cut 2
+fx lift12 hat 8 vol 37
+fx lift12 hat 9 cut 2
+fx lift12 hat 10 cut 2
+fx lift12 hat 10 vol 37
+fx lift12 hat 11 cut 2
+fx lift12 hat 12 cut 2
+fx lift12 hat 12 vol 37
+
+pattern coda13
+lead . Ab4 Ab4 B4 . C#5 . . . B4 . E5 . Ab5 . F#5
+bass E2 . E3 . B2 . E2 E3 . . E3 . B2 . E2 .
+keys . . Ab3 . . . Ab3 . . . Ab3 . . . Ab3 .
+high . . Eb4 . . . Eb4 . . . Eb4 . . . Eb4 .
+kick F#4 . . . F#4 . . . F#4 . . . F#4 . . .
+snare . . . . B4 . . E4 . . . . B4 . . .
+wire . . . . E5 . . G4 . . . . E5 . . .
+hat E5 . A5 . E5 . A5 . E5 . A5 . E5 . A5 .
+end
+fx coda13 lead 2 cut 4
+fx coda13 lead 3 cut 4
+fx coda13 lead 6 glide E5 5
+fx coda13 keys 3 cut 8
+fx coda13 high 3 cut 8
+fx coda13 keys 7 cut 8
+fx coda13 high 7 cut 8
+fx coda13 keys 11 cut 8
+fx coda13 high 11 cut 8
+fx coda13 keys 15 cut 8
+fx coda13 high 15 cut 8
+fx coda13 bass 1 cut 9
+fx coda13 bass 3 cut 9
+fx coda13 bass 3 vol 64
+fx coda13 bass 5 cut 9
+fx coda13 bass 7 cut 9
+fx coda13 bass 8 cut 9
+fx coda13 bass 8 vol 64
+fx coda13 bass 11 cut 9
+fx coda13 bass 11 vol 64
+fx coda13 bass 13 cut 9
+fx coda13 bass 15 cut 9
+fx coda13 kick 1 drop 32 3
+fx coda13 kick 1 cut 11
+fx coda13 kick 5 drop 32 3
+fx coda13 kick 5 cut 11
+fx coda13 kick 9 drop 32 3
+fx coda13 kick 9 cut 11
+fx coda13 kick 13 drop 32 3
+fx coda13 kick 13 cut 11
+fx coda13 snare 5 drop 13 2
+fx coda13 snare 5 cut 8
+fx coda13 wire 5 cut 9
+fx coda13 wire 5 delay 1
+fx coda13 snare 8 drop 13 2
+fx coda13 snare 8 cut 8
+fx coda13 snare 8 vol 38
+fx coda13 wire 8 cut 4
+fx coda13 wire 8 vol 38
+fx coda13 snare 13 drop 13 2
+fx coda13 snare 13 cut 8
+fx coda13 wire 13 cut 9
+fx coda13 wire 13 delay 1
+fx coda13 hat 1 cut 2
+fx coda13 hat 3 cut 2
+fx coda13 hat 5 cut 2
+fx coda13 hat 7 cut 6
+fx coda13 hat 7 vol 75
+fx coda13 hat 9 cut 2
+fx coda13 hat 11 cut 2
+fx coda13 hat 13 cut 2
+fx coda13 hat 15 cut 6
+fx coda13 hat 15 vol 75
+
+pattern coda14
+lead E5 . . - . C#5 B4 . . . Ab4 B4 . C#5 . E5
+bass C#3 . C#3 . . Ab2 . C#2 C#3 . . C#2 . . Ab2 C#3
+keys . . E3 . . . E3 . . . E3 . . . E3 .
+high . . . B3 . . . B3 . . . B3 . . . B3
+kick F#4 . . . F#4 . . . F#4 . . . F#4 . . .
+snare . . . . B4 . . E4 . . . E4 B4 . . .
+wire . . . . E5 . . G4 . . . G4 E5 . . .
+hat E5 . A5 E5 E5 . A5 E5 E5 . A5 E5 E5 . A5 E5
+end
+fx coda14 lead 1 vib 24 10
+fx coda14 lead 6 cut 4
+fx coda14 lead 7 cut 4
+fx coda14 lead 11 cut 4
+fx coda14 lead 12 cut 4
+fx coda14 keys 3 cut 8
+fx coda14 high 4 cut 8
+fx coda14 keys 7 cut 8
+fx coda14 high 8 cut 8
+fx coda14 keys 11 cut 8
+fx coda14 high 12 cut 8
+fx coda14 keys 15 cut 8
+fx coda14 high 16 cut 8
+fx coda14 bass 1 glide C#2 5
+fx coda14 bass 1 cut 9
+fx coda14 bass 3 cut 9
+fx coda14 bass 3 vol 64
+fx coda14 bass 6 cut 9
+fx coda14 bass 8 cut 9
+fx coda14 bass 9 cut 9
+fx coda14 bass 9 vol 64
+fx coda14 bass 12 cut 9
+fx coda14 bass 15 cut 9
+fx coda14 bass 16 cut 9
+fx coda14 bass 16 vol 64
+fx coda14 kick 1 drop 32 3
+fx coda14 kick 1 cut 11
+fx coda14 kick 5 drop 32 3
+fx coda14 kick 5 cut 11
+fx coda14 kick 9 drop 32 3
+fx coda14 kick 9 cut 11
+fx coda14 kick 13 drop 32 3
+fx coda14 kick 13 cut 11
+fx coda14 snare 5 drop 13 2
+fx coda14 snare 5 cut 8
+fx coda14 wire 5 cut 9
+fx coda14 wire 5 delay 1
+fx coda14 snare 8 drop 13 2
+fx coda14 snare 8 cut 8
+fx coda14 snare 8 vol 38
+fx coda14 wire 8 cut 4
+fx coda14 wire 8 vol 38
+fx coda14 snare 12 drop 13 2
+fx coda14 snare 12 cut 8
+fx coda14 snare 12 vol 38
+fx coda14 wire 12 cut 4
+fx coda14 wire 12 vol 38
+fx coda14 snare 13 drop 13 2
+fx coda14 snare 13 cut 8
+fx coda14 wire 13 cut 9
+fx coda14 wire 13 delay 1
+fx coda14 hat 1 cut 2
+fx coda14 hat 3 cut 2
+fx coda14 hat 4 cut 2
+fx coda14 hat 4 vol 37
+fx coda14 hat 5 cut 2
+fx coda14 hat 7 cut 6
+fx coda14 hat 7 vol 75
+fx coda14 hat 8 cut 2
+fx coda14 hat 8 vol 37
+fx coda14 hat 9 cut 2
+fx coda14 hat 11 cut 2
+fx coda14 hat 12 cut 2
+fx coda14 hat 12 vol 37
+fx coda14 hat 13 cut 2
+fx coda14 hat 15 cut 6
+fx coda14 hat 15 vol 75
+fx coda14 hat 16 cut 2
+fx coda14 hat 16 vol 37
+
+pattern coda15
+lead . C#5 C#5 A4 . Ab4 . . . A4 . C#5 . E5 . C#5
+bass F#2 . F#3 . C#3 . F#2 F#3 . . F#3 . C#3 . F#2 .
+keys . . A3 . . . A3 . . . A3 . . . A3 .
+high . . E4 . . . E4 . . . E4 . . . E4 .
+kick F#4 . . . F#4 . . . F#4 . . . F#4 . . .
+snare . . . . B4 . . E4 . . . . B4 . . .
+wire . . . . E5 . . G4 . . . . E5 . . .
+hat E5 . A5 . E5 . A5 . E5 . A5 . E5 . A5 .
+end
+fx coda15 lead 2 cut 4
+fx coda15 lead 3 cut 4
+fx coda15 lead 6 glide F#4 5
+fx coda15 keys 3 cut 8
+fx coda15 high 3 cut 8
+fx coda15 keys 7 cut 8
+fx coda15 high 7 cut 8
+fx coda15 keys 11 cut 8
+fx coda15 high 11 cut 8
+fx coda15 keys 15 cut 8
+fx coda15 high 15 cut 8
+fx coda15 bass 1 cut 9
+fx coda15 bass 3 cut 9
+fx coda15 bass 3 vol 64
+fx coda15 bass 5 cut 9
+fx coda15 bass 7 cut 9
+fx coda15 bass 8 cut 9
+fx coda15 bass 8 vol 64
+fx coda15 bass 11 cut 9
+fx coda15 bass 11 vol 64
+fx coda15 bass 13 cut 9
+fx coda15 bass 15 cut 9
+fx coda15 kick 1 drop 32 3
+fx coda15 kick 1 cut 11
+fx coda15 kick 5 drop 32 3
+fx coda15 kick 5 cut 11
+fx coda15 kick 9 drop 32 3
+fx coda15 kick 9 cut 11
+fx coda15 kick 13 drop 32 3
+fx coda15 kick 13 cut 11
+fx coda15 snare 5 drop 13 2
+fx coda15 snare 5 cut 8
+fx coda15 wire 5 cut 9
+fx coda15 wire 5 delay 1
+fx coda15 snare 8 drop 13 2
+fx coda15 snare 8 cut 8
+fx coda15 snare 8 vol 38
+fx coda15 wire 8 cut 4
+fx coda15 wire 8 vol 38
+fx coda15 snare 13 drop 13 2
+fx coda15 snare 13 cut 8
+fx coda15 wire 13 cut 9
+fx coda15 wire 13 delay 1
+fx coda15 hat 1 cut 2
+fx coda15 hat 3 cut 2
+fx coda15 hat 5 cut 2
+fx coda15 hat 7 cut 6
+fx coda15 hat 7 vol 75
+fx coda15 hat 9 cut 2
+fx coda15 hat 11 cut 2
+fx coda15 hat 13 cut 2
+fx coda15 hat 15 cut 6
+fx coda15 hat 15 vol 75
+
+pattern coda16
+lead Eb5 . . - . B4 F#4 . . A4 B4 Eb5 . F#5 E5 Eb5
+bass B1 . B2 . . F#2 . B1 B2 . . B1 . . F#2 B2
+keys . . Eb3 . . . Eb3 . . . Eb3 . . . Eb3 .
+high . . . A3 . . . A3 . . . A3 . . . A3
+kick F#4 . . . F#4 . . . F#4 . . F#4 F#4 . . F#4
+snare . . . . B4 . . E4 . . E4 . B4 E4 E4 E4
+wire . . . . E5 . . G4 . . G4 . E5 G4 G4 G4
+hat E5 E5 A5 E5 E5 E5 A5 E5 E5 E5 A5 E5 . . . .
+end
+fx coda16 lead 1 vib 24 10
+fx coda16 lead 6 cut 4
+fx coda16 lead 7 cut 4
+fx coda16 lead 10 cut 4
+fx coda16 lead 11 cut 4
+fx coda16 lead 12 cut 4
+fx coda16 lead 14 cut 4
+fx coda16 lead 15 cut 4
+fx coda16 lead 16 cut 4
+fx coda16 keys 3 cut 8
+fx coda16 high 4 cut 8
+fx coda16 keys 7 cut 8
+fx coda16 high 8 cut 8
+fx coda16 keys 11 cut 8
+fx coda16 high 12 cut 8
+fx coda16 keys 15 cut 8
+fx coda16 high 16 cut 8
+fx coda16 bass 1 cut 9
+fx coda16 bass 3 cut 9
+fx coda16 bass 3 vol 64
+fx coda16 bass 6 cut 9
+fx coda16 bass 8 cut 9
+fx coda16 bass 9 cut 9
+fx coda16 bass 9 vol 64
+fx coda16 bass 12 cut 9
+fx coda16 bass 15 cut 9
+fx coda16 bass 16 cut 9
+fx coda16 bass 16 vol 64
+fx coda16 kick 1 drop 32 3
+fx coda16 kick 1 cut 11
+fx coda16 kick 5 drop 32 3
+fx coda16 kick 5 cut 11
+fx coda16 kick 9 drop 32 3
+fx coda16 kick 9 cut 11
+fx coda16 kick 12 drop 32 3
+fx coda16 kick 12 cut 11
+fx coda16 kick 12 vol 81
+fx coda16 kick 13 drop 32 3
+fx coda16 kick 13 cut 11
+fx coda16 kick 16 drop 32 3
+fx coda16 kick 16 cut 11
+fx coda16 kick 16 vol 81
+fx coda16 snare 5 drop 13 2
+fx coda16 snare 5 cut 8
+fx coda16 wire 5 cut 9
+fx coda16 wire 5 delay 1
+fx coda16 snare 8 drop 13 2
+fx coda16 snare 8 cut 8
+fx coda16 snare 8 vol 65
+fx coda16 wire 8 cut 4
+fx coda16 wire 8 vol 65
+fx coda16 snare 11 drop 13 2
+fx coda16 snare 11 cut 8
+fx coda16 snare 11 vol 65
+fx coda16 wire 11 cut 4
+fx coda16 wire 11 vol 65
+fx coda16 snare 13 drop 13 2
+fx coda16 snare 13 cut 8
+fx coda16 wire 13 cut 9
+fx coda16 wire 13 delay 1
+fx coda16 snare 14 drop 13 2
+fx coda16 snare 14 cut 8
+fx coda16 snare 14 vol 65
+fx coda16 wire 14 cut 4
+fx coda16 wire 14 vol 65
+fx coda16 snare 15 drop 13 2
+fx coda16 snare 15 cut 8
+fx coda16 snare 15 vol 65
+fx coda16 wire 15 cut 4
+fx coda16 wire 15 vol 65
+fx coda16 snare 16 drop 13 2
+fx coda16 snare 16 cut 8
+fx coda16 snare 16 vol 65
+fx coda16 wire 16 cut 4
+fx coda16 wire 16 vol 65
+fx coda16 wire 16 retrig 3 1
+fx coda16 hat 1 cut 2
+fx coda16 hat 2 cut 2
+fx coda16 hat 2 vol 37
+fx coda16 hat 3 cut 2
+fx coda16 hat 4 cut 2
+fx coda16 hat 4 vol 37
+fx coda16 hat 5 cut 2
+fx coda16 hat 6 cut 2
+fx coda16 hat 6 vol 37
+fx coda16 hat 7 cut 6
+fx coda16 hat 7 vol 75
+fx coda16 hat 8 cut 2
+fx coda16 hat 8 vol 37
+fx coda16 hat 9 cut 2
+fx coda16 hat 10 cut 2
+fx coda16 hat 10 vol 37
+fx coda16 hat 11 cut 2
+fx coda16 hat 12 cut 2
+fx coda16 hat 12 vol 37
+
+play riff01 riff02 riff03 riff04 chase05 chase06 chase07 chase08 lift09 lift10 lift11 lift12 coda13 coda14 coda15 coda16
+
+sfx fizz pulse 78 7 39
+E5 G#5 B5 D#6 F#6 B5 E6 -
+end

@@ -1,0 +1,109 @@
+// Acid Orchard · a dirty 6581 funk machine, original composition.
+chip sid 6581 pal
+tempo 126
+rows 16
+voice root saw 100
+voice bite pulse 82
+voice fizz noise 38
+sid root 2300 1 8 11 3 0
+sid bite 820 0 4 8 3 1
+sid fizz 1800 0 3 0 1 0
+sid pluck 1180 1 5 7 3 0
+filter 1 260 10 3 1 12
+filter 5 480 12 3 1 12
+filter 9 820 13 3 1 12
+filter 13 1300 12 3 1 12
+filter 33 400 11 3 3 11
+filter 49 900 13 3 3 12
+filter 65 1650 14 3 1 13
+filter 97 240 9 3 1 11
+filter 113 600 12 3 1 12
+filter 145 1380 14 3 1 13
+filter 193 170 8 3 1 10
+filter 225 750 13 3 1 13
+
+pattern sprout
+root A1 . A2 - . A1 . E2 . A1 - G1 . A1 . E2
+bite . E5 G5 A5 . G5 E5 . C5 . E5 G5 . E5 C5 .
+fizz C4 . . C4 . C4 . . C4 . . C4 . C4 . .
+end
+pattern twist
+root C2 . C3 - . C2 . G2 . C2 - Bb1 . C2 . G2
+bite . G5 Bb5 C6 . Bb5 G5 . Eb5 . G5 Bb5 . G5 Eb5 .
+fizz C4 . C4 . . C4 . C4 C4 . . C4 . C4 . .
+end
+pattern peel
+root D2 . D3 - . D2 . A2 . D2 - C2 . D2 . A2
+bite . A5 C6 D6 . C6 A5 . F5 . A5 C6 . A5 F5 .
+fizz C3 . . C3 C3 . . C3 . C3 . . C3 . C3 .
+end
+pattern bloom
+root F1 . F2 - . F1 . C2 . F1 - E1 . F1 . C2
+bite . C6 A5 F5 . A5 C6 . D6 . C6 A5 . F5 E5 .
+fizz C4 . C4 . C4 . C4 . C4 C4 . C4 . C4 . .
+end
+pattern worm
+root A1 . A2 A1 G1 . A1 . E2 . G1 . A1 . E2 .
+bite A5 . G5 E5 G5 . A5 . C6 . Bb5 . A5 G5 E5 .
+fizz C4 C4 . C4 . . C4 . C4 . C4 . . C4 . .
+end
+pattern press
+root C2 . C3 C2 Bb1 . C2 . G2 . Bb1 . C2 . G2 .
+bite C6 . Bb5 G5 Bb5 . C6 . Eb6 . D6 . C6 Bb5 G5 .
+fizz C4 . C4 C4 . C4 . . C4 . C4 . C4 . . C4
+end
+pattern branch
+root D2 . D3 D2 C2 . D2 . A2 . C2 . D2 . A2 .
+bite D6 . C6 A5 C6 . D6 . F6 . E6 . D6 C6 A5 .
+fizz C3 . . C3 C3 . C3 . . C3 C3 . C3 . . C3
+end
+pattern jam
+root F1 . F2 F1 E1 . F1 . C2 . E1 . F1 . C2 .
+bite F5 . A5 C6 D6 C6 A5 . G5 . A5 C6 A5 F5 E5 .
+fizz C4 . C4 . C4 C4 . . C4 . C4 C4 . . C4 .
+end
+pattern juice
+root A1 A2 . E2 G1 A1 . E2 A1 . C2 . E2 G1 A1 -
+bite E5 G5 A5 C6 E6 C6 A5 G5 E5 C6 E6 G6 E6 C6 A5 -
+fizz C4 . C4 C4 . C4 . C4 C4 . C4 . C4 C4 . C4
+end
+pattern pit
+root C2 C3 . G2 Bb1 C2 . G2 C2 . Eb2 . G2 Bb1 C2 -
+bite G5 Bb5 C6 Eb6 G6 Eb6 C6 Bb5 G5 Eb6 G6 Bb6 G6 Eb6 C6 -
+fizz C4 C4 . . C4 . C4 . C4 C4 . C4 . C4 C4 .
+end
+pattern cider
+root D2 D3 . A2 C2 D2 . A2 D2 . F2 . A2 C2 D2 -
+bite A5 C6 D6 F6 A6 F6 D6 C6 A5 F6 A6 C7 A6 F6 D6 -
+fizz C3 . C3 C3 . C3 C3 . C3 . C3 . C3 C3 . C3
+end
+pattern crush
+root F1 F2 . C2 E1 F1 . C2 F1 . A1 . C2 E1 F1 -
+bite C6 A5 F5 A5 C6 D6 C6 A5 F5 A5 C6 D6 C6 A5 F5 -
+fizz C4 C4 . C4 C4 . . C4 C4 . C4 C4 . C4 . .
+end
+pattern ripe
+root A1 . E2 . A2 . E2 . G1 . D2 . A1 . E2 .
+bite A5 . C6 E6 G6 . E6 C6 A5 . G5 E5 C6 . A5 .
+fizz C4 . . C4 . C4 . . C4 . C4 . . C4 . .
+end
+pattern rot
+root G1 . D2 . G2 . D2 . F1 . C2 . G1 . D2 .
+bite G5 . Bb5 D6 F6 . D6 Bb5 G5 . F5 D5 Bb5 . G5 .
+fizz C3 . C3 . . C3 . C3 C3 . . C3 . C3 . .
+end
+pattern seed
+root E1 . B1 . E2 . B1 . D2 . A1 . E2 . B1 .
+bite E5 . G5 B5 D6 . B5 G5 E5 . D6 B5 G5 . E5 .
+fizz C4 . . C4 C4 . C4 . . C4 C4 . C4 . C4 .
+end
+pattern sun
+root A1 . E2 A2 . E2 C2 . D2 . E2 . A1 . - .
+bite A5 C6 E6 A6 G6 E6 C6 A5 B5 D6 F6 E6 C6 A5 - .
+fizz C4 . C4 . C4 . C4 C4 . C4 . C4 . C4 C4 -
+end
+play sprout twist peel bloom worm press branch jam juice pit cider crush ripe rot seed sun
+
+sfx pluck saw 88 6 42
+A5 E6 A6 E6 A5 -
+end

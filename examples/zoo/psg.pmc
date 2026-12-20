@@ -1,0 +1,113 @@
+// Bit Parade — a pure SN76489 toy march, no FM voices.
+chip genesis ntsc
+tempo 138
+route piccolo psg1
+route brass psg2
+route tuba psg3
+route snare noise
+sfxroute whistle psg1
+voice piccolo pulse 76
+voice brass pulse 54
+voice tuba pulse 88
+voice snare noise 52
+
+pattern p01
+piccolo G5 - G5 - E5 . C5 - - D5 E5 - F5 . D5 -
+brass C4 . . E4 . . G4 . F4 . . A4 . . - .
+tuba C3 - G3 . C3 - G3 . D3 - A3 . G3 - - .
+snare C5 - . C5 - . C5 - C5 - . C5 - C5 - .
+end
+pattern p02
+piccolo E5 - C5 - G4 - C5 E5 A5 . G5 - - . D5 -
+brass E4 . . G4 . . C5 . C5 . G4 E4 F4 . - .
+tuba C3 - G3 . C3 - E3 . F3 - C3 . G3 - - .
+snare C5 - . C5 - C5 - . C5 - . C5 - C5 - .
+end
+pattern p03
+piccolo E5 - E5 - C5 . A4 - - B4 C5 - D5 . B4 -
+brass A3 . . C4 . . E4 . D4 . . F4 . . - .
+tuba A3 - E3 . A3 - E3 . B3 - F#3 . E3 - - .
+snare C5 - . C5 - . C5 - C5 - C5 - . C5 - .
+end
+pattern p04
+piccolo C5 . A4 - - A4 C5 E5 D5 - C5 B4 A4 . . -
+brass C4 . . E4 . . A4 . G4 . E4 C4 B3 . - .
+tuba A3 - E3 . A3 - C3 . D3 - A3 . E3 - - .
+snare C5 - . C5 - C5 - . C5 - . C5 C5 - C5 -
+end
+pattern p05
+piccolo - C5 F5 - A5 . - C6 Bb5 . A5 - F5 E5 D5 -
+brass F4 . . A4 . . C5 . Bb4 . A4 G4 F4 . - .
+tuba F3 - C3 . F3 - A3 . Bb3 - F3 . C3 - - .
+snare C5 - C5 - C5 - C5 - C5 - . C5 - C5 - .
+end
+pattern p06
+piccolo - D5 G5 - B5 . - D6 C6 . B5 - G5 F5 E5 -
+brass G4 . . B4 . . D5 . C5 . B4 A4 G4 . - .
+tuba G3 - D3 . G3 - B3 . C3 - G3 . D3 - - .
+snare C5 - . C5 - C5 - C5 - . C5 - C5 - . C5
+end
+pattern p07
+piccolo B4 E5 - G5 - E5 B4 - - A4 B4 - C5 E5 G5 -
+brass E4 . . G4 . . B4 . A4 . G4 F#4 E4 . - .
+tuba E3 - B3 . E3 - B3 . A3 - E3 . B3 - - .
+snare C5 - . C5 C5 - . C5 - C5 - C5 - . C5 -
+end
+pattern p08
+piccolo F5 . - D5 A4 . D5 F5 G5 - G4 - D5 . . -
+brass D4 . A3 . D4 . F4 . G4 . D4 . A3 . G3 .
+tuba D3 - A3 . D3 - A3 . G3 - D3 . A3 - G3 .
+snare C5 - C5 - C5 - C5 - C5 - C5 - C5 - C5 -
+end
+pattern p09
+piccolo A5 - F5 D5 - . A4 - D5 F5 - . A5 . - .
+brass F4 . D4 . A3 . D4 . F4 . A4 G4 F4 . - .
+tuba D3 - A3 . D3 - F3 . A3 - D3 . A3 - - .
+snare C5 C5 - C5 C5 - C5 - C5 C5 - C5 C5 - C5 -
+end
+pattern p10
+piccolo B5 - G5 E5 - . B4 - E5 G5 - . B5 . - .
+brass G4 . E4 . B3 . E4 . G4 . B4 A4 G4 . - .
+tuba E3 - B3 . E3 - G3 . B3 - E3 . B3 - - .
+snare C5 - C5 C5 - C5 - C5 C5 - C5 - C5 C5 - C5
+end
+pattern p11
+piccolo C6 - A5 F5 - . C5 - F5 A5 - . C6 . - .
+brass A4 . F4 . C4 . F4 . A4 . C5 Bb4 A4 . - .
+tuba F3 - C3 . F3 - A3 . C3 - F3 . C3 - - .
+snare C5 - C5 - C5 C5 - C5 C5 - C5 - C5 - C5 -
+end
+pattern p12
+piccolo D6 - B5 G5 - . D5 - G5 B5 - . D6 C6 B5 -
+brass B4 . G4 . D4 . G4 . B4 . D5 C5 B4 . - .
+tuba G3 - D3 . G3 - B3 . D3 - G3 . D3 - - .
+snare C5 C5 - C5 - C5 C5 - C5 - C5 C5 - C5 - C5
+end
+pattern p13
+piccolo E5 - E5 - C5 . A4 - - B4 C5 - E5 . C5 -
+brass E4 . G4 . A4 . C5 . B4 . A4 G4 E4 . - .
+tuba A3 - E3 . A3 - C3 . E3 - A3 . E3 - - .
+snare C5 - . . C5 - C5 - C5 - . C5 C5 - C5 -
+end
+pattern p14
+piccolo A5 - A5 - F5 . D5 - - E5 F5 - A5 . F5 -
+brass D4 . F4 . A4 . C5 . A4 . F4 E4 D4 . - .
+tuba D3 - A3 . D3 - F3 . A3 - D3 . A3 - - .
+snare C5 - C5 - . C5 C5 - C5 - C5 - . C5 C5 -
+end
+pattern p15
+piccolo B5 - G5 E5 B4 . - G5 - F#5 E5 - D5 B4 G4 -
+brass B3 . D4 . G4 . B4 . A4 . G4 F#4 E4 . - .
+tuba E3 - B3 . E3 - G3 . B3 - E3 . B3 - - .
+snare C5 - C5 - C5 - . C5 C5 - C5 - C5 - . C5
+end
+pattern p16
+piccolo C5 - G4 - E5 - G5 - C6 . G5 E5 C5 - - .
+brass C4 . G4 . C5 . E5 . G4 . E4 D4 C4 . - .
+tuba C3 - G3 . C3 - G3 . C3 - G3 . C3 - - .
+snare C5 C5 C5 C5 C5 C5 C5 C5 C5 - C5 - C5 - C5 -
+end
+play p01 p02 p03 p04 p05 p06 p07 p08 p09 p10 p11 p12 p13 p14 p15 p16
+sfx whistle pulse 78 5 48
+G5 B5 D6 G6 -
+end

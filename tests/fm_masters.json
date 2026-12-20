@@ -1,0 +1,32 @@
+{
+  "genesis": {
+    "title": "Chrome Rush",
+    "frames": 1085539,
+    "sha256": "ba1233b3573a6938692e03d004eac4f946813cfcc48137cd4e1e979e8c929826"
+  },
+  "genesis2": {
+    "title": "Black Reef",
+    "frames": 1568000,
+    "sha256": "087cec4d8c863bdeebb2aebdaca8e35863a1293efa954c4717c9d0fb38eefdb7"
+  },
+  "opl2": {
+    "title": "Brick Dust",
+    "frames": 1644117,
+    "sha256": "917a464820545cdfed70ee0b9fcd69c73d06a948f61ea553e0bfdff57af9c766"
+  },
+  "opl22": {
+    "title": "Lava Rail",
+    "frames": 956746,
+    "sha256": "d5f3f8161f2d817b2a97dd27339a56110b2de7d387867ab89147977e9919e00e"
+  },
+  "opl3": {
+    "title": "Rain Line",
+    "frames": 990316,
+    "sha256": "353141b1634214768937b43d59be457c7c0021772a2c7795476f9e11f929b7fd"
+  },
+  "opl32": {
+    "title": "Peach Soda",
+    "frames": 1376781,
+    "sha256": "427c30d75923128921f9be6956383ab9d8a29e02705b1acee1ce70e6613d1ffe"
+  }
+}

@@ -1,0 +1,506 @@
+// Kite Club
+chip nes ntsc
+tempo 164
+rows 16
+apu sail pulse1 1
+apu wind pulse2 2
+apu line triangle
+apu foam noise 0
+apu jump pulse2 0
+voice sail pulse 43
+voice wind pulse 27
+voice line triangle 100
+voice foam noise 5
+voice kit noise 100
+dpcm kit 15 ffffffffff1f0110000000a0b6fbfffeffff7fff5eaab44023000a00281050824c4aa5aaabaddd6ef776efdeed6eb76ddb5aab5655552a955252922425922449922449929292524aa54a5555aa5555ad5aadd65a6badb5b5b5b6b6b6b6d6da5a6bb556ab55ab5655adaaaaaa5255a52a552a554aa5524aa5945229a5944aa9944aa552a952a52a5595aaaaaaaaaaaa6a55b5aa56ad5ab55aad5aadd56ab55aad56abd56ad5aa55ab5a55adaa6a555555555595aaaa5255aa4a95aa54a952a952a952a952a552a52a55aa5255aa2a5555a5aaaaaaaaaaaa5555d5aaaa55b5aa55ad6ad5aa56ad5ad5aa55ad6a55ab6a55d5aaaa56555555555555555555aaaa4a5595aa5255aa4a55aa5255aa5295aa5255a9aa5455a5aaaa2a555555555555d5aaaaaa5a5555abaa5655ab6a55b5aa56d5aa6a55b5aaaa5555b5aaaaaaaa5555555555a5aaaaaaaa545555aaaa5255a5aa4a55a5aa4a5595aaaa525555a9aaaaaaaa545555555555abaaaaaaaa555555adaa2a5595aa5255aa4a55aa52a52a552a55aa54aa542a552a954aa552a954a954
+
+pattern A1
+sail G5 . F5 Eb5 - . . Bb4 . . G5 . F5 - Bb4 .
+wind - . Eb4 - . . Eb4 - . . Eb4 - . . Eb4 -
+line Eb2 . Bb2 . A4 . C3 Bb2 . - G2 . Bb2 . B2 .
+foam A3 . G#4 A#4 D4 . A#4 A3 . . G#4 A#4 D4 . A#4 .
+kit C4 . . . . . . C4 . . . . . . . .
+end
+fx A1 foam 1 cut 1
+fx A1 foam 3 cut 3
+fx A1 foam 4 cut 1
+fx A1 foam 5 retrig 1 4
+fx A1 line 5 drop 16 2
+fx A1 line 5 cut 4
+fx A1 foam 5 cut 5
+fx A1 foam 7 cut 1
+fx A1 foam 8 cut 1
+fx A1 foam 11 cut 3
+fx A1 foam 12 cut 1
+fx A1 foam 13 retrig 1 4
+fx A1 foam 13 cut 5
+fx A1 foam 15 cut 1
+fx A1 sail 1 cut 3
+fx A1 sail 8 glide Eb5 5
+fx A1 sail 13 cut 3
+fx A1 sail 15 cut 3
+fx A1 wind 3 cut 3
+fx A1 wind 3 arp 4 7
+fx A1 wind 7 cut 3
+fx A1 wind 7 arp 4 7
+fx A1 wind 11 cut 3
+fx A1 wind 11 arp 4 7
+fx A1 wind 15 cut 3
+fx A1 wind 15 arp 4 7
+
+pattern A2
+sail G5 . F5 Eb5 - . . Bb4 . . Eb5 . G5 . . -
+wind - . C4 - . . C4 - . . C4 - . . C4 -
+line C3 . G2 . A4 . G2 . C3 . - G2 C3 . Bb2 .
+foam A3 . G#4 . D4 . A#4 . A3 . G#4 A#4 D4 . A3 A4
+kit C4 . . . . . . . C4 . . . . . C4 .
+end
+fx A2 foam 1 cut 1
+fx A2 foam 3 cut 3
+fx A2 foam 5 retrig 1 4
+fx A2 line 5 drop 16 2
+fx A2 line 5 cut 4
+fx A2 foam 5 cut 5
+fx A2 foam 7 cut 1
+fx A2 foam 9 cut 1
+fx A2 foam 11 cut 3
+fx A2 foam 12 cut 1
+fx A2 foam 13 retrig 1 4
+fx A2 foam 13 cut 5
+fx A2 foam 15 cut 1
+fx A2 foam 16 delay 1
+fx A2 foam 16 cut 2
+fx A2 sail 1 cut 3
+fx A2 sail 8 glide C5 5
+fx A2 sail 13 vib 26 9
+fx A2 wind 3 cut 3
+fx A2 wind 3 arp 3 7
+fx A2 wind 7 cut 3
+fx A2 wind 7 arp 3 7
+fx A2 wind 11 cut 3
+fx A2 wind 11 arp 3 7
+fx A2 wind 15 cut 3
+fx A2 wind 15 arp 3 7
+
+pattern A3
+sail Ab5 . G5 F5 Eb5 . - C5 . Eb5 F5 . C5 . - .
+wind - . Ab3 - . . Ab3 - . . Ab3 - . . Ab3 -
+line Ab2 . Eb3 . A4 Bb2 Ab2 - Eb2 . Ab2 . C3 . Eb3 .
+foam A3 . G#4 A#4 D4 . A#4 A3 . . G#4 A#4 D4 . A#4 .
+kit C4 . . . . . . C4 . . . . . . . .
+end
+fx A3 foam 1 cut 1
+fx A3 foam 3 cut 3
+fx A3 foam 4 cut 1
+fx A3 foam 5 retrig 1 4
+fx A3 line 5 drop 16 2
+fx A3 line 5 cut 4
+fx A3 foam 5 cut 5
+fx A3 foam 7 cut 1
+fx A3 foam 8 cut 1
+fx A3 foam 11 cut 3
+fx A3 foam 12 cut 1
+fx A3 foam 13 retrig 1 4
+fx A3 foam 13 cut 5
+fx A3 foam 15 cut 1
+fx A3 wind 3 cut 3
+fx A3 wind 3 arp 4 7
+fx A3 wind 7 cut 3
+fx A3 wind 7 arp 4 7
+fx A3 wind 11 cut 3
+fx A3 wind 11 arp 4 7
+fx A3 wind 15 cut 3
+fx A3 wind 15 arp 4 7
+
+pattern A4
+sail D5 . . . . . - Bb4 C5 D5 Eb5 F5 - . D5 .
+wind - . Bb3 - . . Bb3 - . . Bb3 - . . Bb3 -
+line Bb2 . F3 . A4 . F3 . Bb2 - G4 D4 E4 Bb1 D2 F2
+foam A3 . G#4 A#4 D4 . A#4 . A3 . C4 C4 F4 . A3 .
+kit C4 . . . . . . . C4 . . . . . C4 .
+end
+fx A4 foam 1 cut 1
+fx A4 foam 3 cut 3
+fx A4 foam 4 cut 1
+fx A4 foam 5 retrig 1 4
+fx A4 line 5 drop 16 2
+fx A4 line 5 cut 4
+fx A4 foam 5 cut 5
+fx A4 foam 7 cut 1
+fx A4 foam 9 cut 1
+fx A4 line 11 drop 18 4
+fx A4 foam 11 cut 2
+fx A4 line 12 drop 20 4
+fx A4 foam 12 cut 2
+fx A4 line 13 drop 31 3
+fx A4 foam 13 retrig 2 2
+fx A4 foam 13 cut 5
+fx A4 foam 15 cut 1
+fx A4 sail 1 glide F5 10
+fx A4 sail 15 cut 3
+fx A4 wind 3 cut 3
+fx A4 wind 3 arp 4 7
+fx A4 wind 7 cut 3
+fx A4 wind 7 arp 4 7
+fx A4 wind 11 cut 3
+fx A4 wind 11 arp 4 7
+fx A4 wind 15 cut 3
+fx A4 wind 15 arp 4 7
+
+pattern B1
+sail Bb4 . . . . . F5 . D5 - Bb4 . G4 . - Bb4
+wind G4 . - . . D4 . G4 Bb4 . - D4 . . G4 -
+line G2 . D3 . A4 . G2 . F2 . G2 . Bb2 . D3 .
+foam A3 . G#4 . D4 . A#4 . A3 . G#4 A#4 D4 . A3 A4
+kit C4 . . . . . . . C4 . . . . . C4 .
+end
+fx B1 foam 1 cut 1
+fx B1 foam 3 cut 3
+fx B1 foam 5 retrig 1 4
+fx B1 line 5 drop 16 2
+fx B1 line 5 cut 4
+fx B1 foam 5 cut 5
+fx B1 foam 7 cut 1
+fx B1 foam 9 cut 1
+fx B1 foam 11 cut 3
+fx B1 foam 12 cut 1
+fx B1 foam 13 retrig 1 4
+fx B1 foam 13 cut 5
+fx B1 foam 15 cut 1
+fx B1 foam 16 delay 1
+fx B1 foam 16 cut 2
+fx B1 sail 1 glide D5 10
+fx B1 wind 6 cut 3
+
+pattern B2
+sail C5 . . . . . G5 . Eb5 - C5 . G4 . - C5
+wind G4 . - . . Eb4 . G4 C5 . - G4 . . Eb4 -
+line C3 . G2 . A4 . C2 . Eb2 G2 C3 Eb3 G3 . C3 -
+foam A3 . G#4 A#4 D4 . A#4 A3 . . G#4 A#4 D4 . A#4 .
+kit C4 . . . . . . C4 . . . . . . . .
+end
+fx B2 foam 1 cut 1
+fx B2 foam 3 cut 3
+fx B2 foam 4 cut 1
+fx B2 foam 5 retrig 1 4
+fx B2 line 5 drop 16 2
+fx B2 line 5 cut 4
+fx B2 foam 5 cut 5
+fx B2 foam 7 cut 1
+fx B2 foam 8 cut 1
+fx B2 foam 11 cut 3
+fx B2 foam 12 cut 1
+fx B2 foam 13 retrig 1 4
+fx B2 foam 13 cut 5
+fx B2 foam 15 cut 1
+fx B2 sail 1 glide Eb5 10
+fx B2 wind 6 cut 3
+
+pattern B3
+sail F5 . . . Ab5 . C6 . Bb5 . Ab5 G5 F5 . D5 .
+wind Ab4 . . . C5 . Eb5 . D5 . C5 Bb4 Ab4 . F4 .
+line F2 . C3 . A4 . F2 . Bb2 . F3 . D3 . Bb2 .
+foam A3 . G#4 . D4 . A#4 . A3 . G#4 A#4 D4 . A3 A4
+kit C4 . . . . . . . C4 . . . . . C4 .
+end
+fx B3 foam 1 cut 1
+fx B3 foam 3 cut 3
+fx B3 foam 5 retrig 1 4
+fx B3 line 5 drop 16 2
+fx B3 line 5 cut 4
+fx B3 foam 5 cut 5
+fx B3 foam 7 cut 1
+fx B3 foam 9 cut 1
+fx B3 foam 11 cut 3
+fx B3 foam 12 cut 1
+fx B3 foam 13 retrig 1 4
+fx B3 foam 13 cut 5
+fx B3 foam 15 cut 1
+fx B3 foam 16 delay 1
+fx B3 foam 16 cut 2
+fx B3 sail 1 vib 26 9
+
+pattern B4
+sail Eb5 . . G5 - Eb5 . Bb4 G4 . - . . . G4 Bb4
+wind - . Eb4 - . . Eb4 - . . Eb4 - . . Eb4 -
+line Eb2 . Bb2 . A4 . F2 . Eb2 - G4 D4 E4 - E4 -
+foam A3 . A#4 . D4 . A#4 . A3 . C4 C4 F4 . A3 .
+kit C4 . . . . . . . C4 . . . . . C4 .
+end
+fx B4 foam 1 cut 1
+fx B4 foam 3 cut 1
+fx B4 foam 5 retrig 1 4
+fx B4 line 5 drop 16 2
+fx B4 line 5 cut 4
+fx B4 foam 5 cut 5
+fx B4 foam 7 cut 1
+fx B4 foam 9 cut 1
+fx B4 line 11 drop 18 4
+fx B4 foam 11 cut 2
+fx B4 line 12 drop 20 4
+fx B4 foam 12 cut 2
+fx B4 line 13 drop 31 3
+fx B4 foam 13 retrig 2 2
+fx B4 foam 13 cut 5
+fx B4 line 15 drop 31 3
+fx B4 foam 15 cut 1
+fx B4 wind 3 cut 3
+fx B4 wind 3 arp 4 7
+fx B4 wind 7 cut 3
+fx B4 wind 7 arp 4 7
+fx B4 wind 11 cut 3
+fx B4 wind 11 arp 7 12
+fx B4 wind 15 cut 3
+fx B4 wind 15 arp 7 12
+
+pattern C1
+sail C5 . . . . . - . . . Eb5 - . . . C5
+wind - . . . . . C5 . . . - . . . Ab4 -
+line Ab2 . . . - . Eb3 . C3 . - . G4 - D4 -
+foam A3 . . . . . A#4 A4 D4 . A#4 . . . C4 A#4
+kit C4 . . . . . . . . . . . . . . .
+end
+fx C1 foam 1 cut 1
+fx C1 foam 7 cut 1
+fx C1 foam 8 delay 1
+fx C1 foam 8 cut 2
+fx C1 foam 9 retrig 1 4
+fx C1 foam 9 cut 5
+fx C1 foam 11 cut 1
+fx C1 line 13 drop 18 4
+fx C1 line 15 drop 20 4
+fx C1 foam 15 cut 2
+fx C1 foam 16 cut 1
+fx C1 sail 1 vib 26 9
+fx C1 sail 11 cut 3
+fx C1 sail 16 cut 3
+fx C1 wind 7 vol 22
+fx C1 wind 15 cut 3
+
+pattern C2
+sail Cb5 . . . . . - . . . Eb5 - . . . Cb5
+wind - . . . . . Cb5 . . . - . . . Ab4 -
+line Ab2 . . . - . Eb3 . Cb3 . - . G4 - D4 -
+foam A3 . . . . C4 A#4 A4 D4 . A#4 . . . C4 A4
+kit C4 . . . . . . . . . . . . . . .
+end
+fx C2 foam 1 cut 1
+fx C2 foam 6 cut 2
+fx C2 foam 7 cut 1
+fx C2 foam 8 delay 1
+fx C2 foam 8 cut 2
+fx C2 foam 9 retrig 1 4
+fx C2 foam 9 cut 5
+fx C2 foam 11 cut 1
+fx C2 line 13 drop 18 4
+fx C2 line 15 drop 20 4
+fx C2 foam 15 cut 2
+fx C2 foam 16 delay 1
+fx C2 foam 16 cut 2
+fx C2 sail 1 vib 26 9
+fx C2 sail 11 cut 3
+fx C2 sail 16 cut 3
+fx C2 wind 7 vol 22
+fx C2 wind 15 cut 3
+
+pattern C3
+sail Bb4 . . . . . G5 . C6 . G5 . Eb5 C5 Bb4 G4
+wind - . Eb4 - . . Eb4 - . . C4 - . . C4 -
+line G2 . . - A4 . Eb3 . C3 . G2 . Eb2 . C2 .
+foam A3 . G#4 . D4 . A#4 . A3 . G#4 A#4 D4 . A3 A4
+kit C4 . . . . . . . C4 . . . . . C4 .
+end
+fx C3 foam 1 cut 1
+fx C3 foam 3 cut 3
+fx C3 foam 5 retrig 1 4
+fx C3 line 5 drop 16 2
+fx C3 line 5 cut 4
+fx C3 foam 5 cut 5
+fx C3 foam 7 cut 1
+fx C3 foam 9 cut 1
+fx C3 foam 11 cut 3
+fx C3 foam 12 cut 1
+fx C3 foam 13 retrig 1 4
+fx C3 foam 13 cut 5
+fx C3 foam 15 cut 1
+fx C3 foam 16 delay 1
+fx C3 foam 16 cut 2
+fx C3 sail 1 glide Eb5 10
+fx C3 wind 3 cut 3
+fx C3 wind 3 arp 4 7
+fx C3 wind 7 cut 3
+fx C3 wind 7 arp 4 7
+fx C3 wind 11 cut 3
+fx C3 wind 11 arp 3 7
+fx C3 wind 15 cut 3
+fx C3 wind 15 arp 3 7
+
+pattern C4
+sail Ab4 Bb4 C5 Eb5 F5 . Eb5 . D5 . . . - . Bb4 D5
+wind - . F4 - . . F4 - . . Bb3 - . . Bb3 -
+line F2 . C3 . A4 . F2 . Bb2 F3 G4 G4 D4 D4 E4 -
+foam A3 . G#4 A#4 D4 . C4 A4 A3 . C4 C4 F4 C4 A3 .
+kit C4 . . . . . . . C4 . . . . . C4 .
+end
+fx C4 foam 1 cut 1
+fx C4 foam 3 cut 3
+fx C4 foam 4 cut 1
+fx C4 foam 5 retrig 1 4
+fx C4 line 5 drop 16 2
+fx C4 line 5 cut 4
+fx C4 foam 5 cut 5
+fx C4 foam 7 cut 2
+fx C4 foam 8 delay 1
+fx C4 foam 8 cut 2
+fx C4 foam 9 cut 1
+fx C4 line 11 drop 18 4
+fx C4 foam 11 cut 2
+fx C4 line 12 drop 18 4
+fx C4 foam 12 cut 2
+fx C4 line 13 drop 20 4
+fx C4 foam 13 retrig 2 2
+fx C4 foam 13 cut 5
+fx C4 line 14 drop 20 4
+fx C4 foam 14 cut 2
+fx C4 line 15 drop 31 3
+fx C4 foam 15 cut 1
+fx C4 sail 9 vib 26 9
+fx C4 wind 3 cut 3
+fx C4 wind 3 arp 3 7
+fx C4 wind 7 cut 3
+fx C4 wind 7 arp 3 7
+fx C4 wind 11 cut 3
+fx C4 wind 11 arp 4 7
+fx C4 wind 15 cut 3
+fx C4 wind 15 arp 4 7
+
+pattern D1
+sail G5 . F5 Eb5 - . . Bb4 . . G5 . F5 - Bb4 .
+wind - . Eb4 - . . Eb4 - . . Eb4 - . . Eb4 -
+line Eb2 . Bb2 . A4 . C3 Bb2 . - G2 . Bb2 . B2 .
+foam A3 . G#4 A#4 D4 . A#4 A3 . . G#4 A#4 D4 . A#4 .
+kit C4 . . . . . . C4 . . . . . . . .
+end
+fx D1 foam 1 cut 1
+fx D1 foam 3 cut 3
+fx D1 foam 4 cut 1
+fx D1 foam 5 retrig 1 4
+fx D1 line 5 drop 16 2
+fx D1 line 5 cut 4
+fx D1 foam 5 cut 5
+fx D1 foam 7 cut 1
+fx D1 foam 8 cut 1
+fx D1 foam 11 cut 3
+fx D1 foam 12 cut 1
+fx D1 foam 13 retrig 1 4
+fx D1 foam 13 cut 5
+fx D1 foam 15 cut 1
+fx D1 sail 1 cut 3
+fx D1 sail 8 glide Eb5 5
+fx D1 sail 13 cut 3
+fx D1 sail 15 cut 3
+fx D1 wind 3 cut 3
+fx D1 wind 3 arp 4 7
+fx D1 wind 7 cut 3
+fx D1 wind 7 arp 4 7
+fx D1 wind 11 cut 3
+fx D1 wind 11 arp 4 7
+fx D1 wind 15 cut 3
+fx D1 wind 15 arp 4 7
+
+pattern D2
+sail G5 . F5 Eb5 - . . Bb4 . . Eb5 . G5 . . -
+wind - . C4 - . . C4 - . . C4 - . . C4 -
+line C3 . G2 . A4 . G2 . C3 . - G2 C3 . Bb2 .
+foam A3 . G#4 . D4 . A#4 . A3 . G#4 A#4 D4 . A3 A4
+kit C4 . . . . . . . C4 . . . . . C4 .
+end
+fx D2 foam 1 cut 1
+fx D2 foam 3 cut 3
+fx D2 foam 5 retrig 1 4
+fx D2 line 5 drop 16 2
+fx D2 line 5 cut 4
+fx D2 foam 5 cut 5
+fx D2 foam 7 cut 1
+fx D2 foam 9 cut 1
+fx D2 foam 11 cut 3
+fx D2 foam 12 cut 1
+fx D2 foam 13 retrig 1 4
+fx D2 foam 13 cut 5
+fx D2 foam 15 cut 1
+fx D2 foam 16 delay 1
+fx D2 foam 16 cut 2
+fx D2 sail 1 cut 3
+fx D2 sail 8 glide C5 5
+fx D2 sail 13 vib 26 9
+fx D2 wind 3 cut 3
+fx D2 wind 3 arp 3 7
+fx D2 wind 7 cut 3
+fx D2 wind 7 arp 3 7
+fx D2 wind 11 cut 3
+fx D2 wind 11 arp 3 7
+fx D2 wind 15 cut 3
+fx D2 wind 15 arp 3 7
+
+pattern D3
+sail Ab5 . G5 F5 Eb5 . - C5 . Eb5 F5 Ab5 C6 . Bb5 .
+wind C5 . Bb4 Ab4 G4 . - Ab4 . C5 D5 F5 Ab5 . G5 .
+line Ab2 . Eb3 . A4 Bb2 Ab2 - Eb2 . Ab2 . C3 . Eb3 .
+foam A3 . G#4 A#4 D4 . A#4 A3 . . G#4 A#4 D4 . A#4 .
+kit C4 . . . . . . C4 . . . . . . . .
+end
+fx D3 foam 1 cut 1
+fx D3 foam 3 cut 3
+fx D3 foam 4 cut 1
+fx D3 foam 5 retrig 1 4
+fx D3 line 5 drop 16 2
+fx D3 line 5 cut 4
+fx D3 foam 5 cut 5
+fx D3 foam 7 cut 1
+fx D3 foam 8 cut 1
+fx D3 foam 11 cut 3
+fx D3 foam 12 cut 1
+fx D3 foam 13 retrig 1 4
+fx D3 foam 13 cut 5
+fx D3 foam 15 cut 1
+
+pattern D4
+sail F5 . . . . . - Bb4 Eb5 . - . . . D5 F5
+wind - . Bb3 - . . Bb3 - . . Eb4 - . . Eb4 -
+line Bb2 . F3 . A4 . F3 . Eb3 - G4 D4 E4 - Bb1 D2
+foam A3 . G#4 A#4 D4 . A#4 . A3 . C4 C4 F4 . A3 .
+kit C4 . . . . . . . C4 . . . . . C4 .
+end
+fx D4 foam 1 cut 1
+fx D4 foam 3 cut 3
+fx D4 foam 4 cut 1
+fx D4 foam 5 retrig 1 4
+fx D4 line 5 drop 16 2
+fx D4 line 5 cut 4
+fx D4 foam 5 cut 5
+fx D4 foam 7 cut 1
+fx D4 foam 9 cut 1
+fx D4 line 11 drop 18 4
+fx D4 foam 11 cut 2
+fx D4 line 12 drop 20 4
+fx D4 foam 12 cut 2
+fx D4 line 13 drop 31 3
+fx D4 foam 13 retrig 2 2
+fx D4 foam 13 cut 5
+fx D4 foam 15 cut 1
+fx D4 sail 1 glide D5 10
+fx D4 sail 9 cut 3
+fx D4 wind 3 cut 3
+fx D4 wind 3 arp 4 7
+fx D4 wind 7 cut 3
+fx D4 wind 7 arp 4 7
+fx D4 wind 11 cut 3
+fx D4 wind 11 arp 4 7
+fx D4 wind 15 cut 3
+fx D4 wind 15 arp 4 7
+
+play A1 A2 A3 A4 B1 B2 B3 B4 C1 C2 C3 C4 D1 D2 D3 D4
+
+sfx jump pulse 44 5 40
+G4 Bb4 C5 Eb5 F5 G5 - G6 -
+end

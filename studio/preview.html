@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ChipAgent Studio</title>
+<style>
+:root{--ink:#11131b;--panel:#1a1d29;--line:#343948;--muted:#969bad;--lime:#c7ff6b;--orange:#ffab75;--blue:#7dd7ff;--violet:#b9a1ff}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% -10%,#343066 0,#11131b 44%),var(--ink);color:#f4f5fa;font:15px ui-sans-serif,system-ui,sans-serif;min-height:100vh}header{max-width:1420px;margin:auto;padding:38px 30px 24px;display:flex;justify-content:space-between;gap:20px;align-items:end}.brand{font:800 32px/1 ui-monospace,monospace;letter-spacing:-2px}.brand span{color:var(--lime)}.tag{color:var(--muted);margin-top:9px;font-size:13px}main{max-width:1420px;margin:auto;padding:0 30px 44px}.deck{border:1px solid var(--line);border-radius:22px;overflow:hidden;background:#151823;box-shadow:0 16px 70px #0005}.top{padding:17px 20px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:14px;flex-wrap:wrap}.top h2{font-size:14px;text-transform:uppercase;letter-spacing:.1em;margin:0;margin-right:auto;color:#cdd1dd}.toggle{background:#252936;color:#b9bdcb;border:1px solid #3b4050;border-radius:8px;padding:8px 11px;cursor:pointer}.toggle.active{color:#12151d;background:var(--lime);border-color:var(--lime);font-weight:750}.pitch{font:700 13px ui-monospace,monospace;color:var(--lime);min-width:3em;text-align:center}.pitch+input{accent-color:var(--lime);width:135px}.now{padding:16px 20px 10px;display:grid;grid-template-columns:1fr 130px;gap:16px;align-items:center}.now b{font-size:18px}.now small{color:var(--muted);display:block;margin-top:4px}.now button{justify-self:end}.wave{display:block;width:100%;height:74px;padding:0 20px 14px}.pads{padding:14px 20px 22px;display:grid;grid-template-columns:repeat(auto-fill,minmax(154px,1fr));gap:10px}.pad{min-height:101px;text-align:left;display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(145deg,#252a39,#1a1d27);border:1px solid #394051;color:#f4f5fa;border-radius:12px;padding:13px;cursor:pointer;transition:transform .12s,border-color .12s,background .12s}.pad:hover,.pad.playing{transform:translateY(-2px);border-color:var(--c);background:#2b3041}.pad b{font-size:14px}.pad small{color:#b3b8c7;font-size:11px}.dot{width:8px;height:8px;border-radius:50%;background:var(--c);box-shadow:0 0 14px var(--c)}button.download{background:none;border:1px solid #42495a;color:#cdd1dd;border-radius:8px;padding:7px 10px;cursor:pointer;font-size:12px}.download:hover{border-color:var(--lime);color:var(--lime)}.loops{margin-top:24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}.loop{padding:17px;border:1px solid var(--line);border-radius:15px;background:#191c27}.loop button{width:100%;display:flex;justify-content:space-between;text-align:left;background:none;color:white;border:0;padding:0;cursor:pointer}.loop small{display:block;color:var(--muted);padding-top:4px}.loop i{font-style:normal;color:var(--orange)}.hint{font:12px/1.5 ui-monospace,monospace;color:#858a9b;padding:16px 2px 0}@media(max-width:600px){header,main{padding-left:15px;padding-right:15px}.now{grid-template-columns:1fr}.now button{justify-self:start}.pads{grid-template-columns:repeat(2,1fr);padding:12px}.brand{font-size:27px}}
+#banks{display:flex;gap:6px;flex-wrap:wrap}.now{grid-template-columns:1fr auto auto}.loop.playing{border-color:var(--lime)}.pad small{line-height:1.4}.pads.kit{grid-template-columns:repeat(3,1fr)}.pads.kit .pad{min-width:0}.pads.kit b{font-size:17px}.pads.kit .pad:hover{border-color:var(--c)}#demo{color:var(--lime);border-color:var(--lime)}@media(max-width:600px){.now{grid-template-columns:1fr auto}.now>div{grid-column:1/-1}.pads.kit{gap:6px}.pads.kit .pad{padding:9px}.pads.kit b{font-size:14px}header{flex-wrap:wrap}}
+</style>
+<header><div><div class="brand">CHIPAGENT <span>STUDIO</span></div><div class="tag">процедурные инструменты · трекер GBM4</div></div><div class="tag">офлайн · WAV · 22,05 / 44,1 кГц</div></header>
+<main><section class="deck"><div class="top"><h2 id="bankTitle"></h2><div id="banks"></div><button class="download" id="demo" hidden>▶ Демо</button><span class="pitch" id="pitch">±0 st</span><input id="transpose" type="range" min="-24" max="24" value="0" aria-label="Транспонирование"></div><div class="now"><div><b id="now">Выбери пэд</b><small id="detail">Выбери звук или трек, затем попробуй изменить высоту</small></div><button class="download" id="stop">Стоп</button><button class="download" id="download" disabled>Скачать WAV</button></div><canvas class="wave" id="wave"></canvas><div class="pads" id="pads"></div></section><section><div class="hint">HYBRID LOOPS · студийные сэмплы, экспортированные в GBM4-партитуры. Клавиши 1–9 запускают первые пэды. Пробел останавливает.</div><div class="loops" id="loops"></div></section></main>
+<script id="data" type="application/json">@@PAYLOAD@@</script>
+<script>
+'use strict';const data=JSON.parse(document.querySelector('#data').textContent),$=x=>document.querySelector(x);let bank=0,shift=0,source=null,current=null,ctx;const colors={guitar:'#c7ff6b',bass:'#7dd7ff',drum:'#ffab75',synth:'#b9a1ff'};
+let ticket=0;
+function audio(){return ctx||(ctx=new AudioContext)}function stop(){++ticket;if(source){source.stop();source=null}document.querySelectorAll('.playing').forEach(x=>x.classList.remove('playing'))}
+async function decode(item){let c=audio();return c.decodeAudioData(await fetch(item.data).then(r=>r.arrayBuffer()))}
+function draw(buffer){const c=$('#wave'),w=c.clientWidth*devicePixelRatio,h=c.clientHeight*devicePixelRatio;c.width=w;c.height=h;const g=c.getContext('2d'),a=buffer.getChannelData(0),step=Math.max(1,Math.ceil(a.length/w));g.clearRect(0,0,w,h);g.fillStyle='#c7ff6b';for(let x=0;x<w;x++){let m=0;for(let i=x*step;i<Math.min(a.length,(x+1)*step);i++)m=Math.max(m,Math.abs(a[i]));g.fillRect(x,h*.5-h*.42*m,1,h*.84*m)}}
+$('#stop').onclick=stop;
+async function play(item,button){
+ stop();
+ const id=ticket,c=audio();
+ await c.resume();
+ const buf=await decode(item);
+ if(id!==ticket||!buf)return;
+ let node=c.createBufferSource(),gain=c.createGain();node.buffer=buf;
+ gain.gain.value=.65;
+ if(item.loop){
+   node.loop=true;
+   node.loopStart=item.loop[0]/item.rate;
+   node.loopEnd=item.loop[1]/item.rate;
+ }else if(item.detail)node.loop=true;
+ node.playbackRate.value=Math.pow(2,shift/12);node.connect(gain).connect(c.destination);node.start();source=node;current=item;draw(buf);$('#now').textContent=item.name;$('#detail').textContent=(item.description||item.detail||'Сэмпл Studio')+(item.root!=null?' · root '+item.root:'')+' · '+(item.rate||44100)+' Hz';$('#download').disabled=false;button?.classList.add('playing');node.onended=()=>{if(source===node){button?.classList.remove('playing');source=null}}}
+function pads(){let items=data.banks[bank].items;
+ $('#pads').classList.toggle('kit',bank>=2);
+ $('#demo').hidden=bank<2;
+ if(bank>=2)$('#demo').textContent='▶ '+data.loops[bank-2].name;
+ $('#bankTitle').textContent=data.banks[bank].title+' · '+items.length+' сэмплов';$('#pads').replaceChildren(...items.map((x,i)=>{let b=document.createElement('button'),c=colors[x.family]||colors[x.name.startsWith('gtr')?'guitar':x.name==='bass'?'bass':i>=14?'drum':'synth'];b.className='pad';b.style.setProperty('--c',c);b.innerHTML='<span class="dot"></span><b>'+(bank>=2?(i+1)+' · ':'')+x.name+'</b><small>'+(bank>=2?x.description:(x.family||'rock'))+' · '+(x.loop?'loop':'one-shot')+'</small>';b.onclick=()=>play(x,b);b.dataset.index=i;return b}))}
+data.banks.forEach((kit,i)=>{
+ let b=document.createElement('button');b.className='toggle'+(i?'':' active');
+ if(i>=2)kit.items.forEach(x=>x.kit=kit.title);b.dataset.bank=i;b.textContent=kit.title;$('#banks').append(b);
+});
+$('#demo').onclick=()=>document.querySelectorAll('.loop button')[bank-2].click();
+document.querySelectorAll('[data-bank]').forEach(b=>b.onclick=()=>{stop();bank=+b.dataset.bank;location.hash=data.banks[bank].id;document.querySelectorAll('[data-bank]').forEach(x=>x.classList.toggle('active',x===b));pads()});$('#transpose').oninput=e=>{shift=+e.target.value;if(source)source.playbackRate.value=2**(shift/12);$('#pitch').textContent=(shift>0?'+':'')+shift+' st'};$('#download').onclick=()=>{if(!current)return;let a=document.createElement('a');a.href=current.data;a.download=(current.kit?current.kit+'-':'')+current.name+'.wav';a.click()};$('#loops').append(...data.loops.map(x=>{let d=document.createElement('article');d.className='loop';d.innerHTML='<button><span><b>'+x.name+'</b><small>'+x.detail+'</small></span><i>▶</i></button>';d.querySelector('button').onclick=()=>play(x,d);return d}));document.addEventListener('keydown',e=>{if(e.code==='Space'){e.preventDefault();stop()}let n=+e.key;if(n>0&&n<10){let b=document.querySelector('.pad[data-index="'+(n-1)+'"]');if(b)b.click()}});addEventListener('resize',()=>{if(current)decode(current).then(draw)});pads();
+function openBank(){
+ const i=data.banks.findIndex(x=>x.id===location.hash.slice(1));
+ if(i>=0 && i!==bank)document.querySelector('[data-bank="'+i+'"]').click();
+}
+addEventListener('hashchange',openBank);openBank();
+</script></html>

@@ -1,0 +1,607 @@
+// Silk Steps
+chip sid 8580 pal
+tempo 128
+rows 16
+voice suede pulse 50
+voice air triangle 96
+voice lace noise 65
+sid suede 1290 0 3 11 2 0
+sid air 680 1 4 13 5 0
+sid lace 1670 0 3 4 1 0
+sid gem 1200 0 5 8 4 0
+filter 1 850 5 0 1 14
+filter 49 1040 7 4 1 14
+filter 53 1330 7 4 1 14
+filter 57 1680 7 0 1 14
+filter 113 1040 7 4 1 14
+filter 117 1330 7 4 1 14
+filter 121 1680 7 0 1 14
+filter 129 80 9 1 1 14
+filter 133 108 9 1 1 14
+filter 137 231 9 1 1 14
+filter 141 390 9 1 1 14
+filter 145 470 9 1 1 14
+filter 149 230 9 1 1 14
+filter 153 141 9 1 1 14
+filter 157 80 9 1 1 14
+filter 161 680 6 0 1 14
+filter 177 1060 6 4 1 14
+filter 181 1270 6 4 1 14
+filter 185 1740 6 0 1 14
+filter 241 990 5 4 1 14
+filter 245 1560 5 4 1 14
+filter 249 1310 5 0 1 14
+
+pattern A1
+suede E4 F#2 . C#3 A4 F#2 . - . E4 F#2 A2 A4 - E2 .
+air - . . A4 C#5 . . . . . - B4 C#5 . . .
+lace C3 . A7 F7 D5 . . F7 . C3 D7 . D5 . A7 F7
+end
+fx A1 suede 1 wave triangle
+fx A1 suede 1 vol 100
+fx A1 suede 1 drop 31 3
+fx A1 lace 1 cut 1
+fx A1 lace 3 cut 1
+fx A1 lace 4 delay 1
+fx A1 lace 4 cut 2
+fx A1 suede 5 wave triangle
+fx A1 suede 5 vol 100
+fx A1 suede 5 drop 16 2
+fx A1 lace 5 cut 5
+fx A1 lace 8 delay 1
+fx A1 lace 8 cut 2
+fx A1 suede 10 wave triangle
+fx A1 suede 10 vol 100
+fx A1 suede 10 drop 31 3
+fx A1 lace 10 cut 1
+fx A1 lace 11 cut 3
+fx A1 suede 13 wave triangle
+fx A1 suede 13 vol 100
+fx A1 suede 13 drop 16 2
+fx A1 lace 13 cut 5
+fx A1 lace 15 cut 1
+fx A1 lace 16 delay 1
+fx A1 lace 16 cut 2
+fx A1 suede 4 cut 3
+fx A1 suede 15 cut 3
+fx A1 air 4 delay 1
+fx A1 air 5 glide E5 10
+fx A1 air 12 delay 1
+fx A1 air 13 vib 26 9
+
+pattern A2
+suede E4 D2 . A2 A4 D2 . F#2 E4 D2 - E4 A4 D2 . E2
+air . . - A4 B4 . . . A4 . . . - . F#4 A4
+lace C3 . . F7 D5 . A7 . C3 . F7 C3 D5 . A7 G4
+end
+fx A2 suede 1 wave triangle
+fx A2 suede 1 vol 100
+fx A2 suede 1 drop 31 3
+fx A2 lace 1 cut 1
+fx A2 lace 4 delay 1
+fx A2 lace 4 cut 2
+fx A2 suede 5 wave triangle
+fx A2 suede 5 vol 100
+fx A2 suede 5 drop 16 2
+fx A2 lace 5 cut 5
+fx A2 lace 7 cut 1
+fx A2 suede 9 wave triangle
+fx A2 suede 9 vol 100
+fx A2 suede 9 drop 31 3
+fx A2 lace 9 cut 1
+fx A2 lace 11 delay 1
+fx A2 lace 11 cut 2
+fx A2 suede 12 wave triangle
+fx A2 suede 12 vol 100
+fx A2 suede 12 drop 31 3
+fx A2 lace 12 cut 1
+fx A2 suede 13 wave triangle
+fx A2 suede 13 vol 100
+fx A2 suede 13 drop 16 2
+fx A2 lace 13 cut 5
+fx A2 lace 15 cut 1
+fx A2 lace 16 cut 2
+fx A2 suede 8 cut 3
+fx A2 air 4 delay 1
+fx A2 air 5 glide C#5 10
+fx A2 air 16 delay 1
+
+pattern A3
+suede E4 A1 . . A4 A1 E2 - . E4 A1 C#2 A4 E2 - G#1
+air E4 . . . - . . C#5 E5 . C#5 B4 . A4 . -
+lace C3 . A7 F7 D5 . . F7 . C3 D7 . D5 . A7 F7
+end
+fx A3 suede 1 wave triangle
+fx A3 suede 1 vol 100
+fx A3 suede 1 drop 31 3
+fx A3 lace 1 cut 1
+fx A3 lace 3 cut 1
+fx A3 lace 4 delay 1
+fx A3 lace 4 cut 2
+fx A3 suede 5 wave triangle
+fx A3 suede 5 vol 100
+fx A3 suede 5 drop 16 2
+fx A3 lace 5 cut 5
+fx A3 lace 8 delay 1
+fx A3 lace 8 cut 2
+fx A3 suede 10 wave triangle
+fx A3 suede 10 vol 100
+fx A3 suede 10 drop 31 3
+fx A3 lace 10 cut 1
+fx A3 lace 11 cut 3
+fx A3 suede 13 wave triangle
+fx A3 suede 13 vol 100
+fx A3 suede 13 drop 16 2
+fx A3 lace 13 cut 5
+fx A3 lace 15 cut 1
+fx A3 lace 16 delay 1
+fx A3 lace 16 cut 2
+fx A3 suede 7 cut 3
+fx A3 suede 14 cut 3
+fx A3 air 1 vib 26 9
+fx A3 air 8 delay 1
+
+pattern A4
+suede E4 E2 - B2 A4 E2 . - E4 E2 G#2 B2 G4 - D4 E2
+air G#4 . . . . . . - . B4 C#5 B4 G#4 . F#4 E4
+lace C3 . A7 F7 D5 . G4 F7 C3 . D7 F7 D5 . G4 G5
+end
+fx A4 suede 1 wave triangle
+fx A4 suede 1 vol 100
+fx A4 suede 1 drop 31 3
+fx A4 lace 1 cut 1
+fx A4 lace 3 cut 1
+fx A4 lace 4 delay 1
+fx A4 lace 4 cut 2
+fx A4 suede 5 wave triangle
+fx A4 suede 5 vol 100
+fx A4 suede 5 drop 16 2
+fx A4 lace 5 cut 5
+fx A4 lace 7 cut 2
+fx A4 lace 8 delay 1
+fx A4 lace 8 cut 2
+fx A4 suede 9 wave triangle
+fx A4 suede 9 vol 100
+fx A4 suede 9 drop 31 3
+fx A4 lace 9 cut 1
+fx A4 lace 11 cut 3
+fx A4 lace 12 delay 1
+fx A4 lace 12 cut 2
+fx A4 suede 13 wave triangle
+fx A4 suede 13 vol 100
+fx A4 suede 13 drop 18 4
+fx A4 lace 13 cut 5
+fx A4 suede 15 wave triangle
+fx A4 suede 15 vol 100
+fx A4 suede 15 drop 20 4
+fx A4 lace 15 cut 2
+fx A4 lace 16 retrig 2 1
+fx A4 lace 16 cut 4
+fx A4 air 1 glide B4 10
+
+pattern B1
+suede E4 D2 . F#2 A4 A2 . - . E4 D2 A2 A4 - D3 .
+air D4 . - . . . . A4 C#5 . . . . F#5 . E5
+lace C3 . A7 F7 D5 . . F7 . C3 D7 . D5 . A7 F7
+end
+fx B1 suede 1 wave triangle
+fx B1 suede 1 vol 100
+fx B1 suede 1 drop 31 3
+fx B1 lace 1 cut 1
+fx B1 lace 3 cut 1
+fx B1 lace 4 delay 1
+fx B1 lace 4 cut 2
+fx B1 suede 5 wave triangle
+fx B1 suede 5 vol 100
+fx B1 suede 5 drop 16 2
+fx B1 lace 5 cut 5
+fx B1 lace 8 delay 1
+fx B1 lace 8 cut 2
+fx B1 suede 10 wave triangle
+fx B1 suede 10 vol 100
+fx B1 suede 10 drop 31 3
+fx B1 lace 10 cut 1
+fx B1 lace 11 cut 3
+fx B1 suede 13 wave triangle
+fx B1 suede 13 vol 100
+fx B1 suede 13 drop 16 2
+fx B1 lace 13 cut 5
+fx B1 lace 15 cut 1
+fx B1 lace 16 delay 1
+fx B1 lace 16 cut 2
+fx B1 suede 6 cut 3
+fx B1 suede 15 cut 3
+fx B1 air 1 wave saw
+fx B1 air 1 arp 4 7
+fx B1 air 8 delay 1
+fx B1 air 9 glide D5 10
+
+pattern B2
+suede E4 E2 . B2 A4 E2 G#2 - E4 E2 . E4 A4 B1 - E2
+air E4 . - . . . . B4 D5 . . . . G#5 . F#5
+lace C3 . . F7 D5 . A7 . C3 . F7 C3 D5 . A7 G4
+end
+fx B2 suede 1 wave triangle
+fx B2 suede 1 vol 100
+fx B2 suede 1 drop 31 3
+fx B2 lace 1 cut 1
+fx B2 lace 4 delay 1
+fx B2 lace 4 cut 2
+fx B2 suede 5 wave triangle
+fx B2 suede 5 vol 100
+fx B2 suede 5 drop 16 2
+fx B2 lace 5 cut 5
+fx B2 lace 7 cut 1
+fx B2 suede 9 wave triangle
+fx B2 suede 9 vol 100
+fx B2 suede 9 drop 31 3
+fx B2 lace 9 cut 1
+fx B2 lace 11 delay 1
+fx B2 lace 11 cut 2
+fx B2 suede 12 wave triangle
+fx B2 suede 12 vol 100
+fx B2 suede 12 drop 31 3
+fx B2 lace 12 cut 1
+fx B2 suede 13 wave triangle
+fx B2 suede 13 vol 100
+fx B2 suede 13 drop 16 2
+fx B2 lace 13 cut 5
+fx B2 lace 15 cut 1
+fx B2 lace 16 cut 2
+fx B2 air 1 wave saw
+fx B2 air 1 arp 4 7
+fx B2 air 8 delay 1
+fx B2 air 9 glide E5 10
+
+pattern B3
+suede E4 C#2 . G#2 A4 C#2 . - . E4 C#2 E2 A4 G#2 . B1
+air C#4 . - . . . . G#4 B4 . . . . E5 . C#5
+lace C3 . A7 F7 D5 . . F7 . C3 D7 . D5 . A7 F7
+end
+fx B3 suede 1 wave triangle
+fx B3 suede 1 vol 100
+fx B3 suede 1 drop 31 3
+fx B3 lace 1 cut 1
+fx B3 lace 3 cut 1
+fx B3 lace 4 delay 1
+fx B3 lace 4 cut 2
+fx B3 suede 5 wave triangle
+fx B3 suede 5 vol 100
+fx B3 suede 5 drop 16 2
+fx B3 lace 5 cut 5
+fx B3 lace 8 delay 1
+fx B3 lace 8 cut 2
+fx B3 suede 10 wave triangle
+fx B3 suede 10 vol 100
+fx B3 suede 10 drop 31 3
+fx B3 lace 10 cut 1
+fx B3 lace 11 cut 3
+fx B3 suede 13 wave triangle
+fx B3 suede 13 vol 100
+fx B3 suede 13 drop 16 2
+fx B3 lace 13 cut 5
+fx B3 lace 15 cut 1
+fx B3 lace 16 delay 1
+fx B3 lace 16 cut 2
+fx B3 suede 6 cut 3
+fx B3 suede 14 cut 3
+fx B3 air 1 wave saw
+fx B3 air 1 arp 3 7
+fx B3 air 8 delay 1
+fx B3 air 9 glide C#5 10
+
+pattern B4
+suede E4 F#2 . C#3 A4 F#2 . - E4 F#2 A2 C#3 G4 D4 - E4
+air F#5 . . . . E5 . C#5 A4 . . G#4 F#4 . - .
+lace C3 . A7 A7 D5 . A7 G4 C3 . D7 F7 F5 . G4 G4
+end
+fx B4 suede 1 wave triangle
+fx B4 suede 1 vol 100
+fx B4 suede 1 drop 31 3
+fx B4 lace 1 cut 1
+fx B4 lace 3 cut 1
+fx B4 lace 4 cut 1
+fx B4 suede 5 wave triangle
+fx B4 suede 5 vol 100
+fx B4 suede 5 drop 16 2
+fx B4 lace 5 cut 5
+fx B4 lace 7 cut 1
+fx B4 lace 8 cut 2
+fx B4 suede 9 wave triangle
+fx B4 suede 9 vol 100
+fx B4 suede 9 drop 31 3
+fx B4 lace 9 cut 1
+fx B4 lace 11 cut 3
+fx B4 lace 12 delay 1
+fx B4 lace 12 cut 2
+fx B4 suede 13 wave triangle
+fx B4 suede 13 vol 100
+fx B4 suede 13 drop 18 4
+fx B4 lace 13 retrig 2 2
+fx B4 lace 13 cut 5
+fx B4 suede 14 wave triangle
+fx B4 suede 14 vol 100
+fx B4 suede 14 drop 20 4
+fx B4 lace 15 cut 2
+fx B4 suede 16 wave triangle
+fx B4 suede 16 vol 100
+fx B4 suede 16 drop 31 3
+fx B4 lace 16 cut 2
+fx B4 air 1 vib 26 9
+
+pattern C1
+suede E4 B1 . . . . . - B2 . A2 . A4 F#2 . -
+air A4 . . . . . . . - . . . . D5 . C#5
+lace C3 . . . . . A7 F7 . . . . D5 . . F7
+end
+fx C1 suede 1 wave triangle
+fx C1 suede 1 vol 100
+fx C1 suede 1 drop 31 3
+fx C1 lace 1 cut 1
+fx C1 lace 7 cut 1
+fx C1 lace 8 delay 1
+fx C1 lace 8 cut 2
+fx C1 suede 13 wave triangle
+fx C1 suede 13 vol 100
+fx C1 suede 13 drop 16 2
+fx C1 lace 13 cut 5
+fx C1 lace 16 delay 1
+fx C1 lace 16 cut 2
+fx C1 air 1 glide C#5 10
+
+pattern C2
+suede E4 E2 . . . . - . . E4 E2 B2 A4 . - .
+air B4 . . . . . G#4 . - . . . B4 - E5 B4
+lace C3 . . F7 . . . . . C3 D7 . D5 . . F7
+end
+fx C2 suede 1 wave triangle
+fx C2 suede 1 vol 100
+fx C2 suede 1 drop 31 3
+fx C2 lace 1 cut 1
+fx C2 lace 4 delay 1
+fx C2 lace 4 cut 2
+fx C2 suede 10 wave triangle
+fx C2 suede 10 vol 100
+fx C2 suede 10 drop 31 3
+fx C2 lace 10 cut 1
+fx C2 lace 11 cut 3
+fx C2 suede 13 wave triangle
+fx C2 suede 13 vol 100
+fx C2 suede 13 drop 16 2
+fx C2 lace 13 cut 5
+fx C2 lace 16 delay 1
+fx C2 lace 16 cut 2
+fx C2 air 1 vib 26 9
+fx C2 air 13 cut 3
+
+pattern C3
+suede E4 A1 . . A4 A1 . - . E4 A1 C#2 A4 E2 . A2
+air C#5 . . . . . . . - . A4 B4 C#5 . A4 .
+lace C3 . . F7 D5 . . F7 . C3 D7 . D5 . F7 F7
+end
+fx C3 suede 1 wave triangle
+fx C3 suede 1 vol 100
+fx C3 suede 1 drop 31 3
+fx C3 lace 1 cut 1
+fx C3 lace 4 delay 1
+fx C3 lace 4 cut 2
+fx C3 suede 5 wave triangle
+fx C3 suede 5 vol 100
+fx C3 suede 5 drop 16 2
+fx C3 lace 5 cut 5
+fx C3 lace 8 delay 1
+fx C3 lace 8 cut 2
+fx C3 suede 10 wave triangle
+fx C3 suede 10 vol 100
+fx C3 suede 10 drop 31 3
+fx C3 lace 10 cut 1
+fx C3 lace 11 cut 3
+fx C3 suede 13 wave triangle
+fx C3 suede 13 vol 100
+fx C3 suede 13 drop 16 2
+fx C3 lace 13 cut 5
+fx C3 lace 15 delay 1
+fx C3 lace 15 cut 2
+fx C3 lace 16 delay 1
+fx C3 lace 16 cut 2
+fx C3 air 1 glide E5 10
+
+pattern C4
+suede E4 C#2 . - A4 C#2 - E4 G4 - G4 - D4 D4 E4 -
+air G#4 . . . . . E#4 G#4 C#5 . . . - . . G#4
+lace C3 . D7 F7 D5 . A7 G4 F5 . G4 G4 G5 . C3 .
+end
+fx C4 suede 1 wave triangle
+fx C4 suede 1 vol 100
+fx C4 suede 1 drop 31 3
+fx C4 lace 1 cut 1
+fx C4 lace 3 cut 3
+fx C4 lace 4 delay 1
+fx C4 lace 4 cut 2
+fx C4 suede 5 wave triangle
+fx C4 suede 5 vol 100
+fx C4 suede 5 drop 16 2
+fx C4 lace 5 cut 5
+fx C4 lace 7 cut 1
+fx C4 suede 8 wave triangle
+fx C4 suede 8 vol 100
+fx C4 suede 8 drop 31 3
+fx C4 lace 8 cut 2
+fx C4 suede 9 wave triangle
+fx C4 suede 9 vol 100
+fx C4 suede 9 drop 18 4
+fx C4 lace 9 retrig 2 2
+fx C4 lace 9 cut 5
+fx C4 suede 11 wave triangle
+fx C4 suede 11 vol 100
+fx C4 suede 11 drop 18 4
+fx C4 lace 11 cut 2
+fx C4 lace 12 cut 2
+fx C4 suede 13 wave triangle
+fx C4 suede 13 vol 100
+fx C4 suede 13 drop 20 4
+fx C4 lace 13 retrig 2 1
+fx C4 lace 13 cut 4
+fx C4 suede 14 wave triangle
+fx C4 suede 14 vol 100
+fx C4 suede 14 drop 20 4
+fx C4 suede 15 wave triangle
+fx C4 suede 15 vol 100
+fx C4 suede 15 drop 31 3
+fx C4 lace 15 cut 1
+fx C4 air 1 vib 26 9
+fx C4 air 9 vib 26 9
+fx C4 air 16 delay 1
+
+pattern D1
+suede E4 F#2 . C#3 A4 F#2 . - . E4 F#2 A2 A4 - E2 .
+air - . . A4 C#5 . . . . . - B4 C#5 . . .
+lace C3 . A7 F7 D5 . . F7 . C3 D7 . D5 . A7 F7
+end
+fx D1 suede 1 wave triangle
+fx D1 suede 1 vol 100
+fx D1 suede 1 drop 31 3
+fx D1 lace 1 cut 1
+fx D1 lace 3 cut 1
+fx D1 lace 4 delay 1
+fx D1 lace 4 cut 2
+fx D1 suede 5 wave triangle
+fx D1 suede 5 vol 100
+fx D1 suede 5 drop 16 2
+fx D1 lace 5 cut 5
+fx D1 lace 8 delay 1
+fx D1 lace 8 cut 2
+fx D1 suede 10 wave triangle
+fx D1 suede 10 vol 100
+fx D1 suede 10 drop 31 3
+fx D1 lace 10 cut 1
+fx D1 lace 11 cut 3
+fx D1 suede 13 wave triangle
+fx D1 suede 13 vol 100
+fx D1 suede 13 drop 16 2
+fx D1 lace 13 cut 5
+fx D1 lace 15 cut 1
+fx D1 lace 16 delay 1
+fx D1 lace 16 cut 2
+fx D1 suede 4 cut 3
+fx D1 suede 15 cut 3
+fx D1 air 4 delay 1
+fx D1 air 5 glide E5 10
+fx D1 air 12 delay 1
+fx D1 air 13 vib 26 9
+
+pattern D2
+suede E4 D2 . A2 A4 D2 . F#2 E4 D2 - E4 A4 D2 . E2
+air . . - A4 B4 . . . A4 . . . - . F#4 A4
+lace C3 . . F7 D5 . A7 . C3 . F7 C3 D5 . A7 G4
+end
+fx D2 suede 1 wave triangle
+fx D2 suede 1 vol 100
+fx D2 suede 1 drop 31 3
+fx D2 lace 1 cut 1
+fx D2 lace 4 delay 1
+fx D2 lace 4 cut 2
+fx D2 suede 5 wave triangle
+fx D2 suede 5 vol 100
+fx D2 suede 5 drop 16 2
+fx D2 lace 5 cut 5
+fx D2 lace 7 cut 1
+fx D2 suede 9 wave triangle
+fx D2 suede 9 vol 100
+fx D2 suede 9 drop 31 3
+fx D2 lace 9 cut 1
+fx D2 lace 11 delay 1
+fx D2 lace 11 cut 2
+fx D2 suede 12 wave triangle
+fx D2 suede 12 vol 100
+fx D2 suede 12 drop 31 3
+fx D2 lace 12 cut 1
+fx D2 suede 13 wave triangle
+fx D2 suede 13 vol 100
+fx D2 suede 13 drop 16 2
+fx D2 lace 13 cut 5
+fx D2 lace 15 cut 1
+fx D2 lace 16 cut 2
+fx D2 suede 8 cut 3
+fx D2 air 4 delay 1
+fx D2 air 5 glide C#5 10
+fx D2 air 16 delay 1
+
+pattern D3
+suede E4 A1 . . A4 A1 E2 - . E4 A1 C#2 A4 E2 - G#1
+air E4 . . . - . . C#5 E5 . F#5 G#5 . A5 . -
+lace C3 . A7 F7 D5 . . F7 . C3 D7 . D5 . A7 F7
+end
+fx D3 suede 1 wave triangle
+fx D3 suede 1 vol 100
+fx D3 suede 1 drop 31 3
+fx D3 lace 1 cut 1
+fx D3 lace 3 cut 1
+fx D3 lace 4 delay 1
+fx D3 lace 4 cut 2
+fx D3 suede 5 wave triangle
+fx D3 suede 5 vol 100
+fx D3 suede 5 drop 16 2
+fx D3 lace 5 cut 5
+fx D3 lace 8 delay 1
+fx D3 lace 8 cut 2
+fx D3 suede 10 wave triangle
+fx D3 suede 10 vol 100
+fx D3 suede 10 drop 31 3
+fx D3 lace 10 cut 1
+fx D3 lace 11 cut 3
+fx D3 suede 13 wave triangle
+fx D3 suede 13 vol 100
+fx D3 suede 13 drop 16 2
+fx D3 lace 13 cut 5
+fx D3 lace 15 cut 1
+fx D3 lace 16 delay 1
+fx D3 lace 16 cut 2
+fx D3 suede 7 cut 3
+fx D3 suede 14 cut 3
+fx D3 air 1 vib 26 9
+fx D3 air 8 delay 1
+
+pattern D4
+suede E4 E2 - B2 A4 E2 . - E4 E2 G#2 B2 G4 - D4 E2
+air G#5 . . . . . . - . B4 C#5 B4 G#4 . F#4 E4
+lace C3 . A7 F7 D5 . G4 F7 C3 . D7 F7 D5 . G4 G5
+end
+fx D4 suede 1 wave triangle
+fx D4 suede 1 vol 100
+fx D4 suede 1 drop 31 3
+fx D4 lace 1 cut 1
+fx D4 lace 3 cut 1
+fx D4 lace 4 delay 1
+fx D4 lace 4 cut 2
+fx D4 suede 5 wave triangle
+fx D4 suede 5 vol 100
+fx D4 suede 5 drop 16 2
+fx D4 lace 5 cut 5
+fx D4 lace 7 cut 2
+fx D4 lace 8 delay 1
+fx D4 lace 8 cut 2
+fx D4 suede 9 wave triangle
+fx D4 suede 9 vol 100
+fx D4 suede 9 drop 31 3
+fx D4 lace 9 cut 1
+fx D4 lace 11 cut 3
+fx D4 lace 12 delay 1
+fx D4 lace 12 cut 2
+fx D4 suede 13 wave triangle
+fx D4 suede 13 vol 100
+fx D4 suede 13 drop 18 4
+fx D4 lace 13 cut 5
+fx D4 suede 15 wave triangle
+fx D4 suede 15 vol 100
+fx D4 suede 15 drop 20 4
+fx D4 lace 15 cut 2
+fx D4 lace 16 retrig 2 1
+fx D4 lace 16 cut 4
+fx D4 air 1 glide E5 10
+
+play A1 A2 A3 A4 B1 B2 B3 B4 C1 C2 C3 C4 D1 D2 D3 D4
+
+sfx gem triangle 96 5 68
+A5 E6 B5 F#6 C#6 G#6 -
+end

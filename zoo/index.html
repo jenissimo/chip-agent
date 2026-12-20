@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chip Zoo · ChipAgent</title>
+<style>@@style.css@@</style>
+</head>
+<body>
+<header>
+  <div class="brand"><svg width="38" height="32" viewBox="0 0 19 16" fill="currentColor"><path fill-rule="evenodd" d="M2 1h4v2h2v2h3V3h2V1h4v6h2v6h-3v2H3v-2H0V7h2zM4 8v3h3V8zm8 0v3h3V8z"/></svg><canvas id="logo"></canvas></div>
+  <span class="product">CHIPAGENT</span>
+  <div class="head-actions"><button id="live" title="Управлять игровой музыкой"><i data-icon="pad"></i><span>Игровой режим</span></button>
+  <button id="source" title="Открыть партитуру"><i data-icon="code"></i> <span>Исходник</span></button>
+  <button id="save" title="Скачать WAV"><i data-icon="download"></i> WAV</button></div>
+</header>
+<main>
+  <aside><div class="heading"><h2>Чипы</h2><span class="count">18 треков</span></div><div id="list"></div></aside>
+  <section>
+    <div class="deck">
+      <div id="scene"><canvas id="land" width="360" height="126"></canvas><canvas id="star" width="360" height="126"></canvas>
+        <div class="info"><div class="chip"><span id="model"></span><span id="machine"></span></div>
+        <canvas id="title" role="img"></canvas><div id="tags"></div></div>
+      </div>
+      <div id="sides"><button></button><button></button></div>
+      <div class="player">
+        <div class="time"><span id="pos">0:00</span><div id="seek"><canvas id="wave"></canvas><input id="scrub" type="range" aria-label="Позиция" min="0" max="1000" value="0"></div><span id="duration"></span></div>
+        <div class="transport">
+          <button id="prev" title="Предыдущий трек" data-icon="prev"></button>
+          <button id="play" title="Играть / пауза (пробел)" data-icon="play"></button>
+          <button id="next" title="Следующий трек" data-icon="next"></button>
+          <button id="loop" title="Зациклить трек" data-icon="loop" aria-pressed="true"></button>
+          <div id="status" role="status"></div>
+          <button id="speaker" title="Звук" data-icon="volume"></button><input id="volume" type="range" aria-label="Громкость" min="0" max="100" value="72">
+        </div>
+      </div>
+    </div>
+    <div class="lab">
+      <article><div class="heading"><h2>Микшер</h2><button id="drums" title="Каналы с ударными, включая совмещённые партии">Ударные</button><button id="reset">Сбросить</button></div><div id="mixer"></div></article>
+      <article><div class="heading"><h2>Трекер</h2><span class="mono" id="bar"></span></div><div id="roll"></div><div id="commands"></div>
+      <div class="extras"><button id="fx"><i data-icon="bolt"></i><b id="fxname"></b><kbd>F</kbd></button>
+      <button id="switch"></button></div></article>
+    </div>
+  </section>
+</main>
+<dialog><div class="heading"><h2 id="filename"></h2><button id="file" data-icon="download" title="Скачать партитуру"></button><button id="close" data-icon="close" title="Закрыть"></button></div><pre></pre></dialog>
+<dialog id="game" aria-label="Fortress">
+  <div class="heading"><h2>Fortress</h2><span class="mono">WASM · LIVE</span><button id="quit" data-icon="close" title="Закрыть"></button></div>
+  <div id="fort"><canvas id="castle" width="320" height="90"></canvas><div id="now">Загрузка…</div><div id="beats"><i></i><i></i><i></i><i></i></div></div>
+  <div class="controls">
+    <p id="cue">Управляй угрозой. Движок сам выбирает момент перехода.</p>
+    <div id="states"><button>Дозор</button><button>Тревога</button><button>Бой</button><button>Победа</button></div>
+    <div id="sounds"><button>Удар</button><button aria-pressed="false">Марш ↻</button><button>Фанфара</button></div>
+    <div class="session"><button id="restart" data-icon="loop" title="Начать заново"></button><span id="elapsed"></span><button id="bounce"><i data-icon="download"></i>Сессия WAV</button></div>
+  </div>
+</dialog>
+<script id="worklet" type="text/plain">
+class Fortress extends AudioWorkletProcessor{
+ constructor(o){
+   super();
+   this.x=new WebAssembly.Instance(o.processorOptions.module).exports;
+   this.pcm=new Int16Array(this.x.memory.buffer);
+   this.reset();
+   this.port.onmessage=({data})=>{
+     if(data==='reset')this.reset();
+     else if(data==='save')this.port.postMessage({log:this.log,frames:Math.min(this.at,8640000)});
+     else for(const [id,value] of data){
+       if(this.x.command(id,value)&&this.at<8640000)this.log.push([this.at,id,value]);
+     }
+   };
+ }
+ reset(){
+   if(!this.x.begin())throw Error('bad graph');
+   this.log=[];this.at=0;this.phase=-1;
+ }
+ process(_,outputs){
+   const [l,r]=outputs[0],n=l.length;
+   let k=this.x.render(n)>>1;
+   for(let i=0;i<n;i++){l[i]=this.pcm[k++]/32768;r[i]=this.pcm[k++]/32768}
+   const phase=this.x.section();
+   if(this.phase!==phase||Math.floor(this.at/6000)!==Math.floor((this.at+n)/6000)){
+     this.port.postMessage({phase,at:this.at+n});this.phase=phase;
+   }
+   this.at+=n;return true;
+ }
+}
+registerProcessor('fortress',Fortress);
+</script>
+<script id="synth" type="text/plain">@@synth.js@@</script>
+<script id="tracks" type="application/json">[@@tracks@@]</script>
+<script>@@art.js@@</script>
+<script>@@app.js@@</script>
+<script>@@live.js@@</script>
+<script type="text/plain" id="licenses">@@licenses@@</script>
+</body></html>

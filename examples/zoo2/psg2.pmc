@@ -1,0 +1,815 @@
+// Rat Race | Sega PSG skate punk. Octave bass, backbeat snaps and a half-time pit break.
+chip genesis ntsc
+tempo 192
+rows 16
+route piano psg1
+route stride psg2
+route kick psg3
+route kit noise
+sfxroute skid psg1
+
+voice piano pulse 76
+voice stride pulse 86
+voice kick pulse 98
+voice kit noise 87
+
+pattern verse01
+piano B4 . B4 D5 E5 . . . - F#5 . E5 D5 . B4 -
+stride B2 . B2 . F#3 . B2 . B3 . F#3 . B2 . B2 .
+kick A4 . . A4 . B2 . . A4 . A4 . . B2 . .
+kit C5 . C5 . C4 . C5 . C5 . C5 . C4 . C5 .
+end
+fx verse01 piano 1 cut 4
+fx verse01 piano 3 cut 4
+fx verse01 piano 5 glide F#5 5
+fx verse01 piano 15 cut 4
+fx verse01 stride 1 cut 9
+fx verse01 stride 3 cut 9
+fx verse01 stride 5 cut 9
+fx verse01 stride 7 cut 9
+fx verse01 stride 9 cut 9
+fx verse01 stride 11 cut 9
+fx verse01 stride 13 cut 9
+fx verse01 stride 15 cut 5
+fx verse01 kick 1 drop 24 2
+fx verse01 kick 1 cut 6
+fx verse01 kick 4 drop 24 2
+fx verse01 kick 4 cut 6
+fx verse01 kick 9 drop 24 2
+fx verse01 kick 9 cut 6
+fx verse01 kick 11 drop 24 2
+fx verse01 kick 11 cut 6
+fx verse01 kick 6 arp 7 12
+fx verse01 kick 6 vol 69
+fx verse01 kick 6 cut 10
+fx verse01 kick 14 arp 7 12
+fx verse01 kick 14 vol 69
+fx verse01 kick 14 cut 10
+fx verse01 kit 1 vol 73
+fx verse01 kit 1 cut 2
+fx verse01 kit 3 vol 68
+fx verse01 kit 3 cut 2
+fx verse01 kit 5 cut 5
+fx verse01 kit 7 vol 68
+fx verse01 kit 7 cut 2
+fx verse01 kit 9 vol 73
+fx verse01 kit 9 cut 2
+fx verse01 kit 11 vol 68
+fx verse01 kit 11 cut 2
+fx verse01 kit 13 cut 5
+fx verse01 kit 15 vol 68
+fx verse01 kit 15 cut 4
+
+pattern verse02
+piano . B4 . D5 . B4 A4 . F#4 . . - . A4 . Bb4
+stride B2 . B2 . F#3 . B2 . B3 . F#3 B3 . F#3 . D3
+kick A4 . A4 . B2 . . A4 A4 . . A4 B2 . . .
+kit C5 . C5 . C4 . C5 C5 C5 . C5 . C4 . C5 C5
+end
+fx verse02 piano 2 cut 4
+fx verse02 piano 6 cut 4
+fx verse02 piano 7 cut 4
+fx verse02 piano 9 vib 24 10
+fx verse02 stride 1 cut 9
+fx verse02 stride 3 cut 9
+fx verse02 stride 5 cut 9
+fx verse02 stride 7 cut 9
+fx verse02 stride 9 cut 9
+fx verse02 stride 11 cut 9
+fx verse02 stride 12 cut 9
+fx verse02 stride 14 cut 9
+fx verse02 stride 16 cut 5
+fx verse02 kick 1 drop 24 2
+fx verse02 kick 1 cut 6
+fx verse02 kick 3 drop 24 2
+fx verse02 kick 3 cut 6
+fx verse02 kick 8 drop 24 2
+fx verse02 kick 8 cut 6
+fx verse02 kick 9 drop 24 2
+fx verse02 kick 9 cut 6
+fx verse02 kick 12 drop 24 2
+fx verse02 kick 12 cut 6
+fx verse02 kick 5 arp 7 12
+fx verse02 kick 5 vol 69
+fx verse02 kick 5 cut 10
+fx verse02 kick 13 arp 7 12
+fx verse02 kick 13 vol 69
+fx verse02 kick 13 cut 10
+fx verse02 kit 1 vol 73
+fx verse02 kit 1 cut 2
+fx verse02 kit 3 vol 68
+fx verse02 kit 3 cut 2
+fx verse02 kit 5 cut 5
+fx verse02 kit 7 vol 68
+fx verse02 kit 7 cut 2
+fx verse02 kit 8 vol 68
+fx verse02 kit 8 cut 2
+fx verse02 kit 9 vol 73
+fx verse02 kit 9 cut 2
+fx verse02 kit 11 vol 68
+fx verse02 kit 11 cut 2
+fx verse02 kit 13 cut 5
+fx verse02 kit 15 vol 68
+fx verse02 kit 15 cut 4
+fx verse02 kit 16 vol 68
+fx verse02 kit 16 cut 2
+
+pattern verse03
+piano B4 . B4 D5 E5 . . . - G5 . F#5 E5 . D5 -
+stride G3 . G3 . D4 . G3 . G4 . D4 . G3 . G3 .
+kick A4 . . . G3 . A4 . A4 . . A4 G3 . . .
+kit C5 . C5 . C4 . C5 . C5 . C5 . C4 . C5 .
+end
+fx verse03 piano 1 cut 4
+fx verse03 piano 3 cut 4
+fx verse03 piano 5 glide G5 5
+fx verse03 piano 15 cut 4
+fx verse03 stride 1 cut 9
+fx verse03 stride 3 cut 9
+fx verse03 stride 5 cut 9
+fx verse03 stride 7 cut 9
+fx verse03 stride 9 cut 9
+fx verse03 stride 11 cut 9
+fx verse03 stride 13 cut 9
+fx verse03 stride 15 cut 5
+fx verse03 kick 1 drop 24 2
+fx verse03 kick 1 cut 6
+fx verse03 kick 7 drop 24 2
+fx verse03 kick 7 cut 6
+fx verse03 kick 9 drop 24 2
+fx verse03 kick 9 cut 6
+fx verse03 kick 12 drop 24 2
+fx verse03 kick 12 cut 6
+fx verse03 kick 5 arp 7 12
+fx verse03 kick 5 vol 69
+fx verse03 kick 5 cut 10
+fx verse03 kick 13 arp 7 12
+fx verse03 kick 13 vol 69
+fx verse03 kick 13 cut 10
+fx verse03 kit 1 vol 73
+fx verse03 kit 1 cut 2
+fx verse03 kit 3 vol 68
+fx verse03 kit 3 cut 2
+fx verse03 kit 5 cut 5
+fx verse03 kit 7 vol 68
+fx verse03 kit 7 cut 2
+fx verse03 kit 9 vol 73
+fx verse03 kit 9 cut 2
+fx verse03 kit 11 vol 68
+fx verse03 kit 11 cut 2
+fx verse03 kit 13 cut 5
+fx verse03 kit 15 vol 68
+fx verse03 kit 15 cut 4
+
+pattern verse04
+piano C#5 . C#5 - . Bb4 . C#5 F#5 . . - C#5 . Bb4 .
+stride F#3 . F#3 . C#4 . F#3 . F#4 . C#4 . F#3 . C#4 F#4
+kick A4 . A4 . F#3 . A4 . . A4 . . . . . .
+kit C5 . C5 . C4 . C5 . C5 . C3 . C4 C4 C3 C4
+end
+fx verse04 piano 3 cut 4
+fx verse04 piano 6 cut 4
+fx verse04 piano 9 vib 24 10
+fx verse04 piano 15 cut 4
+fx verse04 stride 1 cut 9
+fx verse04 stride 3 cut 9
+fx verse04 stride 5 cut 9
+fx verse04 stride 7 cut 9
+fx verse04 stride 9 cut 9
+fx verse04 stride 11 cut 9
+fx verse04 stride 13 cut 9
+fx verse04 stride 15 cut 5
+fx verse04 stride 16 cut 5
+fx verse04 kick 1 drop 24 2
+fx verse04 kick 1 cut 6
+fx verse04 kick 3 drop 24 2
+fx verse04 kick 3 cut 6
+fx verse04 kick 7 drop 24 2
+fx verse04 kick 7 cut 6
+fx verse04 kick 10 drop 24 2
+fx verse04 kick 10 cut 6
+fx verse04 kick 5 arp 7 12
+fx verse04 kick 5 vol 69
+fx verse04 kick 5 cut 10
+fx verse04 kit 1 vol 73
+fx verse04 kit 1 cut 2
+fx verse04 kit 3 vol 68
+fx verse04 kit 3 cut 2
+fx verse04 kit 5 cut 4
+fx verse04 kit 7 vol 68
+fx verse04 kit 7 cut 2
+fx verse04 kit 9 vol 73
+fx verse04 kit 9 cut 2
+fx verse04 kit 11 vol 81
+fx verse04 kit 11 cut 4
+fx verse04 kit 13 cut 4
+fx verse04 kit 14 vol 81
+fx verse04 kit 14 cut 4
+fx verse04 kit 15 vol 81
+fx verse04 kit 15 cut 4
+fx verse04 kit 16 vol 81
+fx verse04 kit 16 cut 4
+fx verse04 kit 16 retrig 2 1
+
+pattern turn05
+piano B4 . B4 D5 E5 . . . - F#5 . E5 D5 . B4 -
+stride B2 . B2 . F#3 . B2 . B3 . F#3 . B2 . B2 .
+kick A4 . . A4 . B2 . . A4 . A4 . . B2 . .
+kit C5 . C5 . C4 . C5 . C5 . C5 . C4 . C5 .
+end
+fx turn05 piano 1 cut 4
+fx turn05 piano 3 cut 4
+fx turn05 piano 5 glide F#5 5
+fx turn05 piano 15 cut 4
+fx turn05 stride 1 cut 9
+fx turn05 stride 3 cut 9
+fx turn05 stride 5 cut 9
+fx turn05 stride 7 cut 9
+fx turn05 stride 9 cut 9
+fx turn05 stride 11 cut 9
+fx turn05 stride 13 cut 9
+fx turn05 stride 15 cut 5
+fx turn05 kick 1 drop 24 2
+fx turn05 kick 1 cut 6
+fx turn05 kick 4 drop 24 2
+fx turn05 kick 4 cut 6
+fx turn05 kick 9 drop 24 2
+fx turn05 kick 9 cut 6
+fx turn05 kick 11 drop 24 2
+fx turn05 kick 11 cut 6
+fx turn05 kick 6 arp 7 12
+fx turn05 kick 6 vol 69
+fx turn05 kick 6 cut 10
+fx turn05 kick 14 arp 7 12
+fx turn05 kick 14 vol 69
+fx turn05 kick 14 cut 10
+fx turn05 kit 1 vol 73
+fx turn05 kit 1 cut 2
+fx turn05 kit 3 vol 68
+fx turn05 kit 3 cut 2
+fx turn05 kit 5 cut 5
+fx turn05 kit 7 vol 68
+fx turn05 kit 7 cut 2
+fx turn05 kit 9 vol 73
+fx turn05 kit 9 cut 2
+fx turn05 kit 11 vol 68
+fx turn05 kit 11 cut 2
+fx turn05 kit 13 cut 5
+fx turn05 kit 15 vol 68
+fx turn05 kit 15 cut 4
+
+pattern turn06
+piano A4 . D5 A4 . D5 . E5 F#5 . A5 - F#5 . E5 .
+stride D3 . D3 . A3 . D3 . D4 . A3 D4 . A3 . F#3
+kick A4 . A4 . D3 . . A4 A4 . . A4 D3 . . .
+kit C5 . C5 . C4 . C5 C5 C5 . C5 . C4 . C5 C5
+end
+fx turn06 piano 3 cut 4
+fx turn06 piano 4 cut 4
+fx turn06 piano 15 cut 4
+fx turn06 stride 1 cut 9
+fx turn06 stride 3 cut 9
+fx turn06 stride 5 cut 9
+fx turn06 stride 7 cut 9
+fx turn06 stride 9 cut 9
+fx turn06 stride 11 cut 9
+fx turn06 stride 12 cut 9
+fx turn06 stride 14 cut 9
+fx turn06 stride 16 cut 5
+fx turn06 kick 1 drop 24 2
+fx turn06 kick 1 cut 6
+fx turn06 kick 3 drop 24 2
+fx turn06 kick 3 cut 6
+fx turn06 kick 8 drop 24 2
+fx turn06 kick 8 cut 6
+fx turn06 kick 9 drop 24 2
+fx turn06 kick 9 cut 6
+fx turn06 kick 12 drop 24 2
+fx turn06 kick 12 cut 6
+fx turn06 kick 5 arp 7 12
+fx turn06 kick 5 vol 69
+fx turn06 kick 5 cut 10
+fx turn06 kick 13 arp 7 12
+fx turn06 kick 13 vol 69
+fx turn06 kick 13 cut 10
+fx turn06 kit 1 vol 73
+fx turn06 kit 1 cut 2
+fx turn06 kit 3 vol 68
+fx turn06 kit 3 cut 2
+fx turn06 kit 5 cut 5
+fx turn06 kit 7 vol 68
+fx turn06 kit 7 cut 2
+fx turn06 kit 8 vol 68
+fx turn06 kit 8 cut 2
+fx turn06 kit 9 vol 73
+fx turn06 kit 9 cut 2
+fx turn06 kit 11 vol 68
+fx turn06 kit 11 cut 2
+fx turn06 kit 13 cut 5
+fx turn06 kit 15 vol 68
+fx turn06 kit 15 cut 4
+fx turn06 kit 16 vol 68
+fx turn06 kit 16 cut 2
+
+pattern turn07
+piano E5 . . - E5 . C#5 A4 . C#5 . B4 A4 . E4 -
+stride A2 . A2 . E3 . A2 . A3 . E3 . A2 . A2 .
+kick A4 . . . A2 . A4 . A4 . . A4 A2 . . .
+kit C5 . C5 . C4 . C5 . C5 . C5 . C4 . C5 .
+end
+fx turn07 piano 1 glide C#5 5
+fx turn07 piano 5 cut 4
+fx turn07 piano 7 cut 4
+fx turn07 piano 15 cut 4
+fx turn07 stride 1 cut 9
+fx turn07 stride 3 cut 9
+fx turn07 stride 5 cut 9
+fx turn07 stride 7 cut 9
+fx turn07 stride 9 cut 9
+fx turn07 stride 11 cut 9
+fx turn07 stride 13 cut 9
+fx turn07 stride 15 cut 5
+fx turn07 kick 1 drop 24 2
+fx turn07 kick 1 cut 6
+fx turn07 kick 7 drop 24 2
+fx turn07 kick 7 cut 6
+fx turn07 kick 9 drop 24 2
+fx turn07 kick 9 cut 6
+fx turn07 kick 12 drop 24 2
+fx turn07 kick 12 cut 6
+fx turn07 kick 5 arp 7 12
+fx turn07 kick 5 vol 69
+fx turn07 kick 5 cut 10
+fx turn07 kick 13 arp 7 12
+fx turn07 kick 13 vol 69
+fx turn07 kick 13 cut 10
+fx turn07 kit 1 vol 73
+fx turn07 kit 1 cut 2
+fx turn07 kit 3 vol 68
+fx turn07 kit 3 cut 2
+fx turn07 kit 5 cut 5
+fx turn07 kit 7 vol 68
+fx turn07 kit 7 cut 2
+fx turn07 kit 9 vol 73
+fx turn07 kit 9 cut 2
+fx turn07 kit 11 vol 68
+fx turn07 kit 11 cut 2
+fx turn07 kit 13 cut 5
+fx turn07 kit 15 vol 68
+fx turn07 kit 15 cut 4
+
+pattern turn08
+piano F#4 F#4 - Bb4 . C#5 . F#5 . - C#5 Bb4 . F#4 . Bb4
+stride F#3 . F#3 . C#4 . F#3 . F#4 . C#4 . F#3 . C#4 F#4
+kick A4 . A4 . F#3 . A4 . . A4 . . . . . .
+kit C5 . C5 . C4 . C5 . C5 . C3 . C4 C4 C3 C4
+end
+fx turn08 piano 1 cut 4
+fx turn08 piano 2 cut 4
+fx turn08 piano 11 cut 4
+fx turn08 piano 12 cut 4
+fx turn08 piano 14 cut 4
+fx turn08 stride 1 cut 9
+fx turn08 stride 3 cut 9
+fx turn08 stride 5 cut 9
+fx turn08 stride 7 cut 9
+fx turn08 stride 9 cut 9
+fx turn08 stride 11 cut 9
+fx turn08 stride 13 cut 9
+fx turn08 stride 15 cut 5
+fx turn08 stride 16 cut 5
+fx turn08 kick 1 drop 24 2
+fx turn08 kick 1 cut 6
+fx turn08 kick 3 drop 24 2
+fx turn08 kick 3 cut 6
+fx turn08 kick 7 drop 24 2
+fx turn08 kick 7 cut 6
+fx turn08 kick 10 drop 24 2
+fx turn08 kick 10 cut 6
+fx turn08 kick 5 arp 7 12
+fx turn08 kick 5 vol 69
+fx turn08 kick 5 cut 10
+fx turn08 kit 1 vol 73
+fx turn08 kit 1 cut 2
+fx turn08 kit 3 vol 68
+fx turn08 kit 3 cut 2
+fx turn08 kit 5 cut 4
+fx turn08 kit 7 vol 68
+fx turn08 kit 7 cut 2
+fx turn08 kit 9 vol 73
+fx turn08 kit 9 cut 2
+fx turn08 kit 11 vol 81
+fx turn08 kit 11 cut 4
+fx turn08 kit 13 cut 4
+fx turn08 kit 14 vol 81
+fx turn08 kit 14 cut 4
+fx turn08 kit 15 vol 81
+fx turn08 kit 15 cut 4
+fx turn08 kit 16 vol 81
+fx turn08 kit 16 cut 4
+fx turn08 kit 16 retrig 2 1
+
+pattern bridge09
+piano D5 . . . . . . . B4 . . - . D5 . E5
+stride G3 . . . G4 . D4 . . . G3 . D4 . G4 .
+kick A4 . G3 . . G3 A4 . . . G3 A4 . . G3 .
+kit C5 . C5 . C5 . C5 . C4 . C5 . C5 . C5 .
+end
+fx bridge09 piano 1 vib 24 10
+fx bridge09 stride 1 cut 8
+fx bridge09 stride 5 cut 8
+fx bridge09 stride 7 cut 8
+fx bridge09 stride 11 cut 8
+fx bridge09 stride 13 cut 8
+fx bridge09 stride 15 cut 8
+fx bridge09 kick 1 drop 24 2
+fx bridge09 kick 1 cut 6
+fx bridge09 kick 7 drop 24 2
+fx bridge09 kick 7 cut 6
+fx bridge09 kick 12 drop 24 2
+fx bridge09 kick 12 cut 6
+fx bridge09 kick 3 arp 7 12
+fx bridge09 kick 3 vol 69
+fx bridge09 kick 3 cut 10
+fx bridge09 kick 6 arp 7 12
+fx bridge09 kick 6 vol 69
+fx bridge09 kick 6 cut 10
+fx bridge09 kick 11 arp 7 12
+fx bridge09 kick 11 vol 69
+fx bridge09 kick 11 cut 10
+fx bridge09 kick 15 arp 7 12
+fx bridge09 kick 15 vol 69
+fx bridge09 kick 15 cut 10
+fx bridge09 kit 1 vol 73
+fx bridge09 kit 1 cut 2
+fx bridge09 kit 3 vol 68
+fx bridge09 kit 3 cut 2
+fx bridge09 kit 5 vol 73
+fx bridge09 kit 5 cut 2
+fx bridge09 kit 7 vol 68
+fx bridge09 kit 7 cut 2
+fx bridge09 kit 9 cut 5
+fx bridge09 kit 11 vol 68
+fx bridge09 kit 11 cut 2
+fx bridge09 kit 13 vol 73
+fx bridge09 kit 13 cut 2
+fx bridge09 kit 15 vol 68
+fx bridge09 kit 15 cut 4
+
+pattern bridge10
+piano E5 . . . . . . . C#5 . . - . E5 . F#5
+stride A2 . . . A3 . E3 . . . A2 A3 . E3 . C#3
+kick A4 . A2 . . A2 A4 . . . A2 A4 . . A2 .
+kit C5 . C5 . C5 . C5 C5 C4 . C5 . C5 . C5 C5
+end
+fx bridge10 piano 1 vib 24 10
+fx bridge10 stride 1 cut 8
+fx bridge10 stride 5 cut 8
+fx bridge10 stride 7 cut 8
+fx bridge10 stride 11 cut 8
+fx bridge10 stride 12 cut 8
+fx bridge10 stride 14 cut 8
+fx bridge10 stride 16 cut 8
+fx bridge10 kick 1 drop 24 2
+fx bridge10 kick 1 cut 6
+fx bridge10 kick 7 drop 24 2
+fx bridge10 kick 7 cut 6
+fx bridge10 kick 12 drop 24 2
+fx bridge10 kick 12 cut 6
+fx bridge10 kick 3 arp 7 12
+fx bridge10 kick 3 vol 69
+fx bridge10 kick 3 cut 10
+fx bridge10 kick 6 arp 7 12
+fx bridge10 kick 6 vol 69
+fx bridge10 kick 6 cut 10
+fx bridge10 kick 11 arp 7 12
+fx bridge10 kick 11 vol 69
+fx bridge10 kick 11 cut 10
+fx bridge10 kick 15 arp 7 12
+fx bridge10 kick 15 vol 69
+fx bridge10 kick 15 cut 10
+fx bridge10 kit 1 vol 73
+fx bridge10 kit 1 cut 2
+fx bridge10 kit 3 vol 68
+fx bridge10 kit 3 cut 2
+fx bridge10 kit 5 vol 73
+fx bridge10 kit 5 cut 2
+fx bridge10 kit 7 vol 68
+fx bridge10 kit 7 cut 2
+fx bridge10 kit 8 vol 68
+fx bridge10 kit 8 cut 2
+fx bridge10 kit 9 cut 5
+fx bridge10 kit 11 vol 68
+fx bridge10 kit 11 cut 2
+fx bridge10 kit 13 vol 73
+fx bridge10 kit 13 cut 2
+fx bridge10 kit 15 vol 68
+fx bridge10 kit 15 cut 4
+fx bridge10 kit 16 vol 68
+fx bridge10 kit 16 cut 2
+
+pattern bridge11
+piano F#5 . . - . A5 . F#5 . D5 . E5 . F#5 . D5
+stride B2 . . . B3 . F#3 . . . B2 . F#3 . B3 .
+kick A4 . B2 . . B2 A4 . . . B2 A4 . . B2 .
+kit C5 . C5 . C5 . C5 . C4 . C5 . C5 . C5 .
+end
+fx bridge11 piano 1 glide B5 5
+fx bridge11 stride 1 cut 8
+fx bridge11 stride 5 cut 8
+fx bridge11 stride 7 cut 8
+fx bridge11 stride 11 cut 8
+fx bridge11 stride 13 cut 8
+fx bridge11 stride 15 cut 8
+fx bridge11 kick 1 drop 24 2
+fx bridge11 kick 1 cut 6
+fx bridge11 kick 7 drop 24 2
+fx bridge11 kick 7 cut 6
+fx bridge11 kick 12 drop 24 2
+fx bridge11 kick 12 cut 6
+fx bridge11 kick 3 arp 7 12
+fx bridge11 kick 3 vol 69
+fx bridge11 kick 3 cut 10
+fx bridge11 kick 6 arp 7 12
+fx bridge11 kick 6 vol 69
+fx bridge11 kick 6 cut 10
+fx bridge11 kick 11 arp 7 12
+fx bridge11 kick 11 vol 69
+fx bridge11 kick 11 cut 10
+fx bridge11 kick 15 arp 7 12
+fx bridge11 kick 15 vol 69
+fx bridge11 kick 15 cut 10
+fx bridge11 kit 1 vol 73
+fx bridge11 kit 1 cut 2
+fx bridge11 kit 3 vol 68
+fx bridge11 kit 3 cut 2
+fx bridge11 kit 5 vol 73
+fx bridge11 kit 5 cut 2
+fx bridge11 kit 7 vol 68
+fx bridge11 kit 7 cut 2
+fx bridge11 kit 9 cut 5
+fx bridge11 kit 11 vol 68
+fx bridge11 kit 11 cut 2
+fx bridge11 kit 13 vol 73
+fx bridge11 kit 13 cut 2
+fx bridge11 kit 15 vol 68
+fx bridge11 kit 15 cut 4
+
+pattern bridge12
+piano A4 . . . . . . . - A4 . B4 . C#5 . D5
+stride D3 . . . D4 . A3 . . . D3 . D3 . A3 D4
+kick A4 . D3 . . D3 A4 . . . D3 A4 . . . .
+kit C5 . C5 . C5 . C5 . C4 . C3 . C5 C4 C3 C4
+end
+fx bridge12 piano 1 vib 24 10
+fx bridge12 stride 1 cut 8
+fx bridge12 stride 5 cut 8
+fx bridge12 stride 7 cut 8
+fx bridge12 stride 11 cut 8
+fx bridge12 stride 13 cut 8
+fx bridge12 stride 15 cut 8
+fx bridge12 stride 16 cut 8
+fx bridge12 kick 1 drop 24 2
+fx bridge12 kick 1 cut 6
+fx bridge12 kick 7 drop 24 2
+fx bridge12 kick 7 cut 6
+fx bridge12 kick 12 drop 24 2
+fx bridge12 kick 12 cut 6
+fx bridge12 kick 3 arp 7 12
+fx bridge12 kick 3 vol 69
+fx bridge12 kick 3 cut 10
+fx bridge12 kick 6 arp 7 12
+fx bridge12 kick 6 vol 69
+fx bridge12 kick 6 cut 10
+fx bridge12 kick 11 arp 7 12
+fx bridge12 kick 11 vol 69
+fx bridge12 kick 11 cut 10
+fx bridge12 kit 1 vol 73
+fx bridge12 kit 1 cut 2
+fx bridge12 kit 3 vol 68
+fx bridge12 kit 3 cut 2
+fx bridge12 kit 5 vol 73
+fx bridge12 kit 5 cut 2
+fx bridge12 kit 7 vol 68
+fx bridge12 kit 7 cut 2
+fx bridge12 kit 9 cut 4
+fx bridge12 kit 11 vol 81
+fx bridge12 kit 11 cut 4
+fx bridge12 kit 13 vol 73
+fx bridge12 kit 13 cut 2
+fx bridge12 kit 14 vol 81
+fx bridge12 kit 14 cut 4
+fx bridge12 kit 15 vol 81
+fx bridge12 kit 15 cut 4
+fx bridge12 kit 16 vol 81
+fx bridge12 kit 16 cut 4
+fx bridge12 kit 16 retrig 2 1
+
+pattern shout13
+piano B4 . B4 D5 E5 . . . - G5 . F#5 E5 . D5 -
+stride G3 . G3 . D4 . G3 . G4 . D4 . G3 . G3 .
+kick A4 . . A4 . G3 . . A4 . A4 . . G3 . .
+kit C5 . C5 . C4 . C5 . C5 . C5 . C4 . C5 .
+end
+fx shout13 piano 1 cut 4
+fx shout13 piano 3 cut 4
+fx shout13 piano 5 glide G5 5
+fx shout13 piano 15 cut 4
+fx shout13 stride 1 cut 9
+fx shout13 stride 3 cut 9
+fx shout13 stride 5 cut 9
+fx shout13 stride 7 cut 9
+fx shout13 stride 9 cut 9
+fx shout13 stride 11 cut 9
+fx shout13 stride 13 cut 9
+fx shout13 stride 15 cut 5
+fx shout13 kick 1 drop 24 2
+fx shout13 kick 1 cut 6
+fx shout13 kick 4 drop 24 2
+fx shout13 kick 4 cut 6
+fx shout13 kick 9 drop 24 2
+fx shout13 kick 9 cut 6
+fx shout13 kick 11 drop 24 2
+fx shout13 kick 11 cut 6
+fx shout13 kick 6 arp 7 12
+fx shout13 kick 6 vol 69
+fx shout13 kick 6 cut 10
+fx shout13 kick 14 arp 7 12
+fx shout13 kick 14 vol 69
+fx shout13 kick 14 cut 10
+fx shout13 kit 1 vol 73
+fx shout13 kit 1 cut 2
+fx shout13 kit 3 vol 68
+fx shout13 kit 3 cut 2
+fx shout13 kit 5 cut 5
+fx shout13 kit 7 vol 68
+fx shout13 kit 7 cut 2
+fx shout13 kit 9 vol 73
+fx shout13 kit 9 cut 2
+fx shout13 kit 11 vol 68
+fx shout13 kit 11 cut 2
+fx shout13 kit 13 cut 5
+fx shout13 kit 15 vol 68
+fx shout13 kit 15 cut 4
+
+pattern shout14
+piano G4 . B4 D5 . E5 . B4 . G4 A4 B4 . D5 . E5
+stride E3 . E3 . B3 . E3 . E4 . B3 E4 . B3 . G3
+kick A4 . A4 . E3 . . A4 A4 . . A4 E3 . . .
+kit C5 . C5 . C4 . C5 C5 C5 . C5 . C4 . C5 C5
+end
+fx shout14 piano 3 cut 4
+fx shout14 piano 4 cut 4
+fx shout14 piano 10 cut 4
+fx shout14 piano 11 cut 4
+fx shout14 piano 12 cut 4
+fx shout14 stride 1 cut 9
+fx shout14 stride 3 cut 9
+fx shout14 stride 5 cut 9
+fx shout14 stride 7 cut 9
+fx shout14 stride 9 cut 9
+fx shout14 stride 11 cut 9
+fx shout14 stride 12 cut 9
+fx shout14 stride 14 cut 9
+fx shout14 stride 16 cut 5
+fx shout14 kick 1 drop 24 2
+fx shout14 kick 1 cut 6
+fx shout14 kick 3 drop 24 2
+fx shout14 kick 3 cut 6
+fx shout14 kick 8 drop 24 2
+fx shout14 kick 8 cut 6
+fx shout14 kick 9 drop 24 2
+fx shout14 kick 9 cut 6
+fx shout14 kick 12 drop 24 2
+fx shout14 kick 12 cut 6
+fx shout14 kick 5 arp 7 12
+fx shout14 kick 5 vol 69
+fx shout14 kick 5 cut 10
+fx shout14 kick 13 arp 7 12
+fx shout14 kick 13 vol 69
+fx shout14 kick 13 cut 10
+fx shout14 kit 1 vol 73
+fx shout14 kit 1 cut 2
+fx shout14 kit 3 vol 68
+fx shout14 kit 3 cut 2
+fx shout14 kit 5 cut 5
+fx shout14 kit 7 vol 68
+fx shout14 kit 7 cut 2
+fx shout14 kit 8 vol 68
+fx shout14 kit 8 cut 2
+fx shout14 kit 9 vol 73
+fx shout14 kit 9 cut 2
+fx shout14 kit 11 vol 68
+fx shout14 kit 11 cut 2
+fx shout14 kit 13 cut 5
+fx shout14 kit 15 vol 68
+fx shout14 kit 15 cut 4
+fx shout14 kit 16 vol 68
+fx shout14 kit 16 cut 2
+
+pattern shout15
+piano F#5 . F#5 E5 C#5 . F#5 - . F#5 E5 C#5 . Bb4 . C#5
+stride F#3 . F#3 . C#4 . F#3 . F#4 . C#4 . F#3 . F#3 .
+kick A4 . . . F#3 . A4 . A4 . . A4 F#3 . . .
+kit C5 . C5 . C4 . C5 . C5 . C5 . C4 . C5 .
+end
+fx shout15 piano 1 cut 4
+fx shout15 piano 3 cut 4
+fx shout15 piano 7 cut 4
+fx shout15 piano 10 cut 4
+fx shout15 piano 11 cut 4
+fx shout15 piano 12 cut 4
+fx shout15 stride 1 cut 9
+fx shout15 stride 3 cut 9
+fx shout15 stride 5 cut 9
+fx shout15 stride 7 cut 9
+fx shout15 stride 9 cut 9
+fx shout15 stride 11 cut 9
+fx shout15 stride 13 cut 9
+fx shout15 stride 15 cut 5
+fx shout15 kick 1 drop 24 2
+fx shout15 kick 1 cut 6
+fx shout15 kick 7 drop 24 2
+fx shout15 kick 7 cut 6
+fx shout15 kick 9 drop 24 2
+fx shout15 kick 9 cut 6
+fx shout15 kick 12 drop 24 2
+fx shout15 kick 12 cut 6
+fx shout15 kick 5 arp 7 12
+fx shout15 kick 5 vol 69
+fx shout15 kick 5 cut 10
+fx shout15 kick 13 arp 7 12
+fx shout15 kick 13 vol 69
+fx shout15 kick 13 cut 10
+fx shout15 kit 1 vol 73
+fx shout15 kit 1 cut 2
+fx shout15 kit 3 vol 68
+fx shout15 kit 3 cut 2
+fx shout15 kit 5 cut 5
+fx shout15 kit 7 vol 68
+fx shout15 kit 7 cut 2
+fx shout15 kit 9 vol 73
+fx shout15 kit 9 cut 2
+fx shout15 kit 11 vol 68
+fx shout15 kit 11 cut 2
+fx shout15 kit 13 cut 5
+fx shout15 kit 15 vol 68
+fx shout15 kit 15 cut 4
+
+pattern shout16
+piano C#5 . . - . C#5 Bb4 . F#4 . F#4 - A4 . Bb4 .
+stride F#3 . F#3 . C#4 . F#3 . F#4 . C#4 . F#3 . C#4 F#4
+kick A4 . A4 . F#3 . A4 . . A4 . . . . . .
+kit C5 . C5 . C4 . C5 . C5 . C3 . C4 C4 C3 C4
+end
+fx shout16 piano 1 glide F#5 5
+fx shout16 piano 6 cut 4
+fx shout16 piano 7 cut 4
+fx shout16 piano 9 cut 4
+fx shout16 piano 11 cut 4
+fx shout16 piano 15 cut 4
+fx shout16 stride 1 cut 9
+fx shout16 stride 3 cut 9
+fx shout16 stride 5 cut 9
+fx shout16 stride 7 cut 9
+fx shout16 stride 9 cut 9
+fx shout16 stride 11 cut 9
+fx shout16 stride 13 cut 9
+fx shout16 stride 15 cut 5
+fx shout16 stride 16 cut 5
+fx shout16 kick 1 drop 24 2
+fx shout16 kick 1 cut 6
+fx shout16 kick 3 drop 24 2
+fx shout16 kick 3 cut 6
+fx shout16 kick 7 drop 24 2
+fx shout16 kick 7 cut 6
+fx shout16 kick 10 drop 24 2
+fx shout16 kick 10 cut 6
+fx shout16 kick 5 arp 7 12
+fx shout16 kick 5 vol 69
+fx shout16 kick 5 cut 10
+fx shout16 kit 1 vol 73
+fx shout16 kit 1 cut 2
+fx shout16 kit 3 vol 68
+fx shout16 kit 3 cut 2
+fx shout16 kit 5 cut 4
+fx shout16 kit 7 vol 68
+fx shout16 kit 7 cut 2
+fx shout16 kit 9 vol 73
+fx shout16 kit 9 cut 2
+fx shout16 kit 11 vol 81
+fx shout16 kit 11 cut 4
+fx shout16 kit 13 cut 4
+fx shout16 kit 14 vol 81
+fx shout16 kit 14 cut 4
+fx shout16 kit 15 vol 81
+fx shout16 kit 15 cut 4
+fx shout16 kit 16 vol 81
+fx shout16 kit 16 cut 4
+fx shout16 kit 16 retrig 2 1
+
+play verse01 verse02 verse03 verse04 turn05 turn06 turn07 turn08 bridge09 bridge10 bridge11 bridge12 shout13 shout14 shout15 shout16
+
+sfx skid pulse 85 7 25
+A5 F#5 D5 B4 G#4 F4 D4 B3 A3 -
+end

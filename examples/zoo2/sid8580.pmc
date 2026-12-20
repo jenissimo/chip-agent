@@ -1,0 +1,515 @@
+// Star Relay
+chip sid 8580 pal
+tempo 154
+rows 16
+voice jet saw 67
+voice ray pulse 55
+voice flash noise 72
+sid jet 1920 0 3 11 1 0
+sid ray 790 0 2 10 2 0
+sid flash 1850 0 5 4 0 0
+sid link 1060 0 4 6 3 0
+filter 1 490 5 0 1 14
+filter 49 1080 4 4 1 14
+filter 53 1430 4 4 1 14
+filter 57 1690 4 0 1 14
+filter 113 1080 4 4 1 14
+filter 117 1430 4 4 1 14
+filter 121 1690 4 0 1 14
+filter 129 34 12 1 1 14
+filter 133 50 12 1 1 14
+filter 137 80 12 1 1 14
+filter 141 140 12 1 1 14
+filter 145 170 11 1 1 14
+filter 149 245 11 1 1 14
+filter 153 400 11 1 1 14
+filter 157 770 11 1 1 14
+filter 161 520 7 0 1 14
+filter 177 960 4 4 1 14
+filter 181 1250 4 4 1 14
+filter 185 1660 4 0 1 14
+filter 241 880 5 4 1 14
+filter 245 1160 5 4 1 14
+filter 249 1450 5 0 1 14
+
+pattern A1
+jet E4 B1 B2 F#2 E4 B1 B2 - E4 B1 F#2 B2 E4 B1 B2 F#2
+ray B4 . . . . D5 . B4 C#5 . - . . B4 . -
+flash C3 . D7 . D5 . D7 . C3 . D7 A7 D5 . D7 .
+end
+fx A1 jet 1 wave triangle
+fx A1 jet 1 vol 100
+fx A1 jet 1 drop 31 3
+fx A1 flash 1 cut 1
+fx A1 flash 3 cut 3
+fx A1 jet 5 wave triangle
+fx A1 jet 5 vol 100
+fx A1 jet 5 drop 31 3
+fx A1 flash 5 cut 5
+fx A1 flash 7 cut 3
+fx A1 jet 9 wave triangle
+fx A1 jet 9 vol 100
+fx A1 jet 9 drop 31 3
+fx A1 flash 9 cut 1
+fx A1 flash 11 cut 3
+fx A1 flash 12 cut 1
+fx A1 jet 13 wave triangle
+fx A1 jet 13 vol 100
+fx A1 jet 13 drop 31 3
+fx A1 flash 13 cut 5
+fx A1 flash 15 cut 3
+fx A1 ray 1 glide F#5 10
+fx A1 ray 9 glide D5 5
+fx A1 ray 14 arp 3 7
+
+pattern A2
+jet E4 G1 G2 D2 E4 G1 G2 - E4 G1 D2 G2 E4 G1 G2 D2
+ray B4 . . . . F#5 . D5 B4 . . . . - G4 -
+flash C3 . D7 . D5 . D7 F7 C3 . D7 . D5 . D7 A7
+end
+fx A2 jet 1 wave triangle
+fx A2 jet 1 vol 100
+fx A2 jet 1 drop 31 3
+fx A2 flash 1 cut 1
+fx A2 flash 3 cut 3
+fx A2 jet 5 wave triangle
+fx A2 jet 5 vol 100
+fx A2 jet 5 drop 31 3
+fx A2 flash 5 cut 5
+fx A2 flash 7 cut 3
+fx A2 flash 8 delay 1
+fx A2 flash 8 cut 2
+fx A2 jet 9 wave triangle
+fx A2 jet 9 vol 100
+fx A2 jet 9 drop 31 3
+fx A2 flash 9 cut 1
+fx A2 flash 11 cut 3
+fx A2 jet 13 wave triangle
+fx A2 jet 13 vol 100
+fx A2 jet 13 drop 31 3
+fx A2 flash 13 cut 5
+fx A2 flash 15 cut 3
+fx A2 flash 16 cut 1
+fx A2 ray 1 glide G5 10
+fx A2 ray 9 vib 26 9
+fx A2 ray 15 arp 4 7
+
+pattern A3
+jet E4 D2 D3 A2 E4 D2 D3 - E4 D2 A2 D3 E4 D2 D3 A2
+ray A4 . . . . A5 . F#5 E5 F#5 - . . D5 . -
+flash C3 . D7 . D5 . D7 . C3 . D7 A7 D5 . D7 .
+end
+fx A3 jet 1 wave triangle
+fx A3 jet 1 vol 100
+fx A3 jet 1 drop 31 3
+fx A3 flash 1 cut 1
+fx A3 flash 3 cut 3
+fx A3 jet 5 wave triangle
+fx A3 jet 5 vol 100
+fx A3 jet 5 drop 31 3
+fx A3 flash 5 cut 5
+fx A3 flash 7 cut 3
+fx A3 jet 9 wave triangle
+fx A3 jet 9 vol 100
+fx A3 jet 9 drop 31 3
+fx A3 flash 9 cut 1
+fx A3 flash 11 cut 3
+fx A3 flash 12 cut 1
+fx A3 jet 13 wave triangle
+fx A3 jet 13 vol 100
+fx A3 jet 13 drop 31 3
+fx A3 flash 13 cut 5
+fx A3 flash 15 cut 3
+fx A3 ray 1 glide D5 10
+fx A3 ray 14 arp 4 7
+
+pattern A4
+jet E4 A1 A2 E2 E4 A1 A2 - E4 A1 E2 A2 E4 A1 A2 E2
+ray E5 . . . . C#5 . B4 A4 - E5 - C#5 B4 A4 F#4
+flash C3 . D7 . D5 . D7 . C3 . D7 A7 F5 . G4 G5
+end
+fx A4 jet 1 wave triangle
+fx A4 jet 1 vol 100
+fx A4 jet 1 drop 31 3
+fx A4 flash 1 cut 1
+fx A4 flash 3 cut 3
+fx A4 jet 5 wave triangle
+fx A4 jet 5 vol 100
+fx A4 jet 5 drop 31 3
+fx A4 flash 5 cut 5
+fx A4 flash 7 cut 3
+fx A4 jet 9 wave triangle
+fx A4 jet 9 vol 100
+fx A4 jet 9 drop 31 3
+fx A4 flash 9 cut 1
+fx A4 flash 11 cut 3
+fx A4 flash 12 cut 1
+fx A4 jet 13 wave triangle
+fx A4 jet 13 vol 100
+fx A4 jet 13 drop 31 3
+fx A4 flash 13 retrig 2 2
+fx A4 flash 13 cut 5
+fx A4 flash 15 cut 2
+fx A4 flash 16 retrig 2 1
+fx A4 flash 16 cut 4
+fx A4 ray 1 vib 26 9
+fx A4 ray 9 cut 3
+fx A4 ray 11 cut 3
+
+pattern B1
+jet E4 G1 G2 D2 E4 G1 G2 - E4 G1 D2 G2 E4 G1 G2 D2
+ray G4 . . - D5 B4 G4 B4 F#5 . . . . . D5 .
+flash C3 . A7 A7 D5 . D7 . C3 . D7 A7 D5 . D7 A7
+end
+fx B1 jet 1 wave triangle
+fx B1 jet 1 vol 100
+fx B1 jet 1 drop 31 3
+fx B1 flash 1 cut 1
+fx B1 flash 3 cut 1
+fx B1 flash 4 cut 1
+fx B1 jet 5 wave triangle
+fx B1 jet 5 vol 100
+fx B1 jet 5 drop 31 3
+fx B1 flash 5 cut 5
+fx B1 flash 7 cut 3
+fx B1 jet 9 wave triangle
+fx B1 jet 9 vol 100
+fx B1 jet 9 drop 31 3
+fx B1 flash 9 cut 1
+fx B1 flash 11 cut 3
+fx B1 flash 12 cut 1
+fx B1 jet 13 wave triangle
+fx B1 jet 13 vol 100
+fx B1 jet 13 drop 31 3
+fx B1 flash 13 cut 5
+fx B1 flash 15 cut 3
+fx B1 flash 16 cut 1
+fx B1 ray 1 arp 4 7
+fx B1 ray 9 glide G5 10
+
+pattern B2
+jet E4 A1 A2 E2 E4 A1 A2 - E4 A1 E2 A2 E4 A1 A2 E2
+ray A4 . . - E5 C#5 A4 C#5 G5 . . . . . E5 .
+flash C3 . D7 . D5 . D7 . C3 . D7 A7 D5 . D7 .
+end
+fx B2 jet 1 wave triangle
+fx B2 jet 1 vol 100
+fx B2 jet 1 drop 31 3
+fx B2 flash 1 cut 1
+fx B2 flash 3 cut 3
+fx B2 jet 5 wave triangle
+fx B2 jet 5 vol 100
+fx B2 jet 5 drop 31 3
+fx B2 flash 5 cut 5
+fx B2 flash 7 cut 3
+fx B2 jet 9 wave triangle
+fx B2 jet 9 vol 100
+fx B2 jet 9 drop 31 3
+fx B2 flash 9 cut 1
+fx B2 flash 11 cut 3
+fx B2 flash 12 cut 1
+fx B2 jet 13 wave triangle
+fx B2 jet 13 vol 100
+fx B2 jet 13 drop 31 3
+fx B2 flash 13 cut 5
+fx B2 flash 15 cut 3
+fx B2 ray 1 arp 4 7
+fx B2 ray 9 glide A5 10
+
+pattern B3
+jet E4 B1 B2 F#2 E4 B1 B2 - E4 B1 F#2 B2 E4 B1 B2 F#2
+ray B4 . . - F#5 D5 B4 D5 A5 . . . . . A5 F#5
+flash C3 . D7 A7 D5 . D7 F7 C3 . D7 . D5 . A7 F7
+end
+fx B3 jet 1 wave triangle
+fx B3 jet 1 vol 100
+fx B3 jet 1 drop 31 3
+fx B3 flash 1 cut 1
+fx B3 flash 3 cut 3
+fx B3 flash 4 cut 1
+fx B3 jet 5 wave triangle
+fx B3 jet 5 vol 100
+fx B3 jet 5 drop 31 3
+fx B3 flash 5 cut 5
+fx B3 flash 7 cut 3
+fx B3 flash 8 delay 1
+fx B3 flash 8 cut 2
+fx B3 jet 9 wave triangle
+fx B3 jet 9 vol 100
+fx B3 jet 9 drop 31 3
+fx B3 flash 9 cut 1
+fx B3 flash 11 cut 3
+fx B3 jet 13 wave triangle
+fx B3 jet 13 vol 100
+fx B3 jet 13 drop 31 3
+fx B3 flash 13 cut 5
+fx B3 flash 15 cut 1
+fx B3 flash 16 delay 1
+fx B3 flash 16 cut 2
+fx B3 ray 1 arp 3 7
+fx B3 ray 9 glide B5 10
+
+pattern B4
+jet E4 E2 B2 E3 E4 E2 G2 B2 E4 F#2 C#3 F#3 G4 - D4 -
+ray G5 . F#5 E5 B4 . - . A#4 . . . F#5 . . -
+flash C3 . D7 . D5 . D7 . C3 . A7 A7 F5 . G4 F5
+end
+fx B4 jet 1 wave triangle
+fx B4 jet 1 vol 100
+fx B4 jet 1 drop 31 3
+fx B4 flash 1 cut 1
+fx B4 flash 3 cut 3
+fx B4 jet 5 wave triangle
+fx B4 jet 5 vol 100
+fx B4 jet 5 drop 31 3
+fx B4 flash 5 cut 5
+fx B4 flash 7 cut 3
+fx B4 jet 9 wave triangle
+fx B4 jet 9 vol 100
+fx B4 jet 9 drop 31 3
+fx B4 flash 9 cut 1
+fx B4 flash 11 cut 1
+fx B4 flash 12 cut 1
+fx B4 jet 13 wave triangle
+fx B4 jet 13 vol 100
+fx B4 jet 13 drop 18 4
+fx B4 flash 13 retrig 2 2
+fx B4 flash 13 cut 5
+fx B4 jet 15 wave triangle
+fx B4 jet 15 vol 100
+fx B4 jet 15 drop 20 4
+fx B4 flash 15 cut 2
+fx B4 flash 16 retrig 2 2
+fx B4 flash 16 cut 5
+fx B4 ray 5 arp 3 7
+fx B4 ray 9 glide C#5 10
+fx B4 ray 13 vib 26 9
+
+pattern C1
+jet G1 . . . D2 . G2 . B2 . D3 . G3 F#3 D3 B2
+ray G4 . . . . . . . . . . . D5 B4 G4 D4
+flash . . . . . . F7 . . . . . . . F7 .
+end
+fx C1 flash 7 delay 1
+fx C1 flash 7 cut 2
+fx C1 flash 15 delay 1
+fx C1 flash 15 cut 2
+fx C1 ray 1 wave saw
+fx C1 ray 1 arp 4 7
+
+pattern C2
+jet A1 . . . E2 . A2 . C#3 . E3 . A3 G3 E3 C#3
+ray A4 . . . . . . . . . . . E5 C#5 A4 E4
+flash . . . . . . F7 . G4 . . . . . F7 A7
+end
+fx C2 flash 7 delay 1
+fx C2 flash 7 cut 2
+fx C2 flash 9 cut 2
+fx C2 flash 15 delay 1
+fx C2 flash 15 cut 2
+fx C2 flash 16 cut 1
+fx C2 ray 1 wave saw
+fx C2 ray 1 arp 4 7
+
+pattern C3
+jet E4 E2 B2 E3 - E2 B2 E3 E4 E2 B2 E3 A4 E2 B2 E3
+ray G4 . . . E5 . . F#5 G5 . . . . . F#5 E5
+flash C3 . . F7 . . F7 A7 C3 . D7 A7 D5 . D7 A7
+end
+fx C3 jet 1 wave triangle
+fx C3 jet 1 vol 100
+fx C3 jet 1 drop 31 3
+fx C3 flash 1 cut 1
+fx C3 flash 4 delay 1
+fx C3 flash 4 cut 2
+fx C3 flash 7 delay 1
+fx C3 flash 7 cut 2
+fx C3 flash 8 cut 1
+fx C3 jet 9 wave triangle
+fx C3 jet 9 vol 100
+fx C3 jet 9 drop 31 3
+fx C3 flash 9 cut 1
+fx C3 flash 11 cut 3
+fx C3 flash 12 cut 1
+fx C3 jet 13 wave triangle
+fx C3 jet 13 vol 100
+fx C3 jet 13 drop 16 2
+fx C3 flash 13 cut 5
+fx C3 flash 15 cut 3
+fx C3 flash 16 cut 1
+fx C3 ray 1 glide B4 10
+fx C3 ray 9 vib 26 9
+
+pattern C4
+jet E4 F#2 C#3 F#3 E4 F#2 C#3 F#3 G4 G4 D4 D4 E4 - . -
+ray F#4 . . . A#4 C#5 F#5 A#5 C#6 . . . - . . F#4
+flash C3 . D7 . D5 . G4 G4 F5 G4 G4 F5 C3 . . .
+end
+fx C4 jet 1 wave triangle
+fx C4 jet 1 vol 100
+fx C4 jet 1 drop 31 3
+fx C4 flash 1 cut 1
+fx C4 flash 3 cut 3
+fx C4 jet 5 wave triangle
+fx C4 jet 5 vol 100
+fx C4 jet 5 drop 31 3
+fx C4 flash 5 cut 5
+fx C4 flash 7 cut 2
+fx C4 flash 8 cut 2
+fx C4 jet 9 wave triangle
+fx C4 jet 9 vol 100
+fx C4 jet 9 drop 18 4
+fx C4 flash 9 retrig 2 2
+fx C4 flash 9 cut 5
+fx C4 jet 10 wave triangle
+fx C4 jet 10 vol 100
+fx C4 jet 10 drop 18 4
+fx C4 flash 10 cut 2
+fx C4 jet 11 wave triangle
+fx C4 jet 11 vol 100
+fx C4 jet 11 drop 20 4
+fx C4 flash 11 cut 2
+fx C4 jet 12 wave triangle
+fx C4 jet 12 vol 100
+fx C4 jet 12 drop 20 4
+fx C4 flash 12 retrig 2 2
+fx C4 flash 12 cut 5
+fx C4 jet 13 wave triangle
+fx C4 jet 13 vol 100
+fx C4 jet 13 drop 31 3
+fx C4 flash 13 cut 1
+fx C4 ray 1 arp 4 7
+fx C4 ray 9 vib 26 9
+
+pattern D1
+jet E4 B1 B2 F#2 E4 B1 B2 - E4 B1 F#2 B2 E4 B1 B2 F#2
+ray B4 . . . . D5 . B4 C#5 . - . . B4 . -
+flash C3 . D7 . D5 . D7 . C3 . D7 A7 D5 . D7 .
+end
+fx D1 jet 1 wave triangle
+fx D1 jet 1 vol 100
+fx D1 jet 1 drop 31 3
+fx D1 flash 1 cut 1
+fx D1 flash 3 cut 3
+fx D1 jet 5 wave triangle
+fx D1 jet 5 vol 100
+fx D1 jet 5 drop 31 3
+fx D1 flash 5 cut 5
+fx D1 flash 7 cut 3
+fx D1 jet 9 wave triangle
+fx D1 jet 9 vol 100
+fx D1 jet 9 drop 31 3
+fx D1 flash 9 cut 1
+fx D1 flash 11 cut 3
+fx D1 flash 12 cut 1
+fx D1 jet 13 wave triangle
+fx D1 jet 13 vol 100
+fx D1 jet 13 drop 31 3
+fx D1 flash 13 cut 5
+fx D1 flash 15 cut 3
+fx D1 ray 1 glide F#5 10
+fx D1 ray 9 glide D5 5
+fx D1 ray 14 arp 3 7
+
+pattern D2
+jet E4 G1 G2 D2 E4 G1 G2 - E4 G1 D2 G2 E4 G1 G2 D2
+ray B4 . . . . F#5 . D5 B4 . . . . - G4 -
+flash C3 . D7 . D5 . D7 F7 C3 . D7 . D5 . D7 A7
+end
+fx D2 jet 1 wave triangle
+fx D2 jet 1 vol 100
+fx D2 jet 1 drop 31 3
+fx D2 flash 1 cut 1
+fx D2 flash 3 cut 3
+fx D2 jet 5 wave triangle
+fx D2 jet 5 vol 100
+fx D2 jet 5 drop 31 3
+fx D2 flash 5 cut 5
+fx D2 flash 7 cut 3
+fx D2 flash 8 delay 1
+fx D2 flash 8 cut 2
+fx D2 jet 9 wave triangle
+fx D2 jet 9 vol 100
+fx D2 jet 9 drop 31 3
+fx D2 flash 9 cut 1
+fx D2 flash 11 cut 3
+fx D2 jet 13 wave triangle
+fx D2 jet 13 vol 100
+fx D2 jet 13 drop 31 3
+fx D2 flash 13 cut 5
+fx D2 flash 15 cut 3
+fx D2 flash 16 cut 1
+fx D2 ray 1 glide G5 10
+fx D2 ray 9 vib 26 9
+fx D2 ray 15 arp 4 7
+
+pattern D3
+jet E4 D2 D3 A2 E4 D2 D3 - E4 D2 A2 D3 E4 D2 D3 A2
+ray A4 . . . . A5 . F#5 E5 F#5 A5 D6 . . A5 F#5
+flash C3 . D7 . D5 . D7 . C3 . D7 A7 D5 . D7 .
+end
+fx D3 jet 1 wave triangle
+fx D3 jet 1 vol 100
+fx D3 jet 1 drop 31 3
+fx D3 flash 1 cut 1
+fx D3 flash 3 cut 3
+fx D3 jet 5 wave triangle
+fx D3 jet 5 vol 100
+fx D3 jet 5 drop 31 3
+fx D3 flash 5 cut 5
+fx D3 flash 7 cut 3
+fx D3 jet 9 wave triangle
+fx D3 jet 9 vol 100
+fx D3 jet 9 drop 31 3
+fx D3 flash 9 cut 1
+fx D3 flash 11 cut 3
+fx D3 flash 12 cut 1
+fx D3 jet 13 wave triangle
+fx D3 jet 13 vol 100
+fx D3 jet 13 drop 31 3
+fx D3 flash 13 cut 5
+fx D3 flash 15 cut 3
+fx D3 ray 1 glide D5 10
+
+pattern D4
+jet E4 A1 A2 E2 E4 A1 E2 A2 E4 F#2 C#3 F#3 G4 D4 E4 -
+ray E5 . . . . C#5 . B4 A#4 . - . F#5 E5 C#5 A#4
+flash C3 . D7 . D5 . D7 A7 C3 . G4 G4 F5 . C3 .
+end
+fx D4 jet 1 wave triangle
+fx D4 jet 1 vol 100
+fx D4 jet 1 drop 31 3
+fx D4 flash 1 cut 1
+fx D4 flash 3 cut 3
+fx D4 jet 5 wave triangle
+fx D4 jet 5 vol 100
+fx D4 jet 5 drop 31 3
+fx D4 flash 5 cut 5
+fx D4 flash 7 cut 3
+fx D4 flash 8 cut 1
+fx D4 jet 9 wave triangle
+fx D4 jet 9 vol 100
+fx D4 jet 9 drop 31 3
+fx D4 flash 9 cut 1
+fx D4 flash 11 cut 2
+fx D4 flash 12 cut 2
+fx D4 jet 13 wave triangle
+fx D4 jet 13 vol 100
+fx D4 jet 13 drop 18 4
+fx D4 flash 13 retrig 2 2
+fx D4 flash 13 cut 5
+fx D4 jet 14 wave triangle
+fx D4 jet 14 vol 100
+fx D4 jet 14 drop 20 4
+fx D4 jet 15 wave triangle
+fx D4 jet 15 vol 100
+fx D4 jet 15 drop 31 3
+fx D4 flash 15 cut 1
+fx D4 ray 1 vib 26 9
+fx D4 ray 9 glide C#5 5
+
+play A1 A2 A3 A4 B1 B2 B3 B4 C1 C2 C3 C4 D1 D2 D3 D4
+
+sfx link pulse 86 6 38
+D5 G5 B5 D6 F#6 D6 B5 D6 -
+end

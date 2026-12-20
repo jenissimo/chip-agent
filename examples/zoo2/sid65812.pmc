@@ -1,0 +1,569 @@
+// Tar Pit
+chip sid 6581 pal
+tempo 141
+rows 16
+voice tar pulse 60
+voice claw saw 78
+voice chain noise 80
+sid tar 1740 0 4 11 1 0
+sid claw 940 0 5 11 4 0
+sid chain 1400 0 5 5 1 0
+sid sink 1600 0 5 8 3 0
+filter 1 860 5 0 1 14
+filter 49 1210 4 4 1 14
+filter 53 1350 4 4 1 14
+filter 57 1580 4 0 1 14
+filter 113 1210 4 4 1 14
+filter 117 1350 4 4 1 14
+filter 121 1580 4 0 1 14
+filter 129 300 10 2 1 14
+filter 133 450 10 2 1 14
+filter 137 620 10 2 1 14
+filter 141 890 10 2 1 14
+filter 145 860 6 0 1 14
+filter 177 960 5 4 1 14
+filter 181 1150 5 4 1 14
+filter 185 1620 5 0 1 14
+filter 241 1210 4 4 1 14
+filter 245 1350 4 4 1 14
+filter 249 1580 4 0 1 14
+
+pattern A1
+tar E4 C#2 . . - C#2 E4 C#2 A4 - C#2 - E4 C#2 D2 -
+claw G#4 . . . . . - . . . E4 D4 . C#4 . -
+chain C3 . A7 . D7 . C3 . D5 . A7 F7 C3 . A7 .
+end
+fx A1 tar 1 wave triangle
+fx A1 tar 1 vol 100
+fx A1 tar 1 drop 31 3
+fx A1 chain 1 cut 1
+fx A1 chain 3 cut 1
+fx A1 chain 5 cut 3
+fx A1 tar 7 wave triangle
+fx A1 tar 7 vol 100
+fx A1 tar 7 drop 31 3
+fx A1 chain 7 cut 1
+fx A1 tar 9 wave triangle
+fx A1 tar 9 vol 100
+fx A1 tar 9 drop 16 2
+fx A1 chain 9 cut 5
+fx A1 chain 11 cut 1
+fx A1 chain 12 delay 1
+fx A1 chain 12 cut 2
+fx A1 tar 13 wave triangle
+fx A1 tar 13 vol 100
+fx A1 tar 13 drop 31 3
+fx A1 chain 13 cut 1
+fx A1 chain 15 cut 1
+fx A1 tar 6 cut 3
+fx A1 tar 11 cut 3
+fx A1 claw 1 glide C#4 10
+fx A1 claw 11 cut 3
+fx A1 claw 14 vib 26 9
+
+pattern A2
+tar E4 C#2 . . - C#2 E4 C#2 A4 - . E4 A1 . . -
+claw G#4 . . . . . - . . . E4 G#4 . A4 . E4
+chain C3 . A7 . D7 . C3 G4 F5 . . C3 . . A7 F7
+end
+fx A2 tar 1 wave triangle
+fx A2 tar 1 vol 100
+fx A2 tar 1 drop 31 3
+fx A2 chain 1 cut 1
+fx A2 chain 3 cut 1
+fx A2 chain 5 cut 3
+fx A2 tar 7 wave triangle
+fx A2 tar 7 vol 100
+fx A2 tar 7 drop 31 3
+fx A2 chain 7 cut 1
+fx A2 chain 8 cut 2
+fx A2 tar 9 wave triangle
+fx A2 tar 9 vol 100
+fx A2 tar 9 drop 16 2
+fx A2 chain 9 retrig 2 2
+fx A2 chain 9 cut 5
+fx A2 tar 12 wave triangle
+fx A2 tar 12 vol 100
+fx A2 tar 12 drop 31 3
+fx A2 chain 12 cut 1
+fx A2 chain 15 cut 1
+fx A2 chain 16 delay 1
+fx A2 chain 16 cut 2
+fx A2 tar 6 cut 3
+fx A2 claw 1 glide C#4 10
+fx A2 claw 11 cut 3
+fx A2 claw 14 glide G#4 5
+
+pattern A3
+tar E4 D2 . . . . - A2 A4 D2 . . - E2 E4 D2
+claw F#4 . . . A4 . D5 . . . - . . G#4 F#4 E4
+chain C3 . A7 . A7 . A7 A7 D5 . D7 . . G4 C3 .
+end
+fx A3 tar 1 wave triangle
+fx A3 tar 1 vol 100
+fx A3 tar 1 drop 31 3
+fx A3 chain 1 cut 1
+fx A3 chain 3 cut 1
+fx A3 chain 5 cut 1
+fx A3 chain 7 cut 1
+fx A3 chain 8 cut 1
+fx A3 tar 9 wave triangle
+fx A3 tar 9 vol 100
+fx A3 tar 9 drop 16 2
+fx A3 chain 9 cut 5
+fx A3 chain 11 cut 3
+fx A3 chain 14 cut 2
+fx A3 tar 15 wave triangle
+fx A3 tar 15 vol 100
+fx A3 tar 15 drop 31 3
+fx A3 chain 15 cut 1
+fx A3 tar 8 cut 3
+fx A3 tar 14 cut 3
+fx A3 claw 1 vib 26 9
+fx A3 claw 7 glide C#5 10
+fx A3 claw 14 cut 3
+
+pattern A4
+tar E4 C#2 . C#2 E4 C#2 . - A4 - G4 D4 E4 - E4 -
+claw C#4 . . - . . G#3 - . . . D4 C#4 - . .
+chain C3 . A7 F7 C3 . A7 . D5 . G4 . C3 G5 C3 G4
+end
+fx A4 tar 1 wave triangle
+fx A4 tar 1 vol 100
+fx A4 tar 1 drop 31 3
+fx A4 chain 1 cut 1
+fx A4 chain 3 cut 1
+fx A4 chain 4 delay 1
+fx A4 chain 4 cut 2
+fx A4 tar 5 wave triangle
+fx A4 tar 5 vol 100
+fx A4 tar 5 drop 31 3
+fx A4 chain 5 cut 1
+fx A4 chain 7 cut 1
+fx A4 tar 9 wave triangle
+fx A4 tar 9 vol 100
+fx A4 tar 9 drop 16 2
+fx A4 chain 9 cut 5
+fx A4 tar 11 wave triangle
+fx A4 tar 11 vol 100
+fx A4 tar 11 drop 18 4
+fx A4 chain 11 cut 2
+fx A4 tar 12 wave triangle
+fx A4 tar 12 vol 100
+fx A4 tar 12 drop 20 4
+fx A4 tar 13 wave triangle
+fx A4 tar 13 vol 100
+fx A4 tar 13 drop 31 3
+fx A4 chain 13 cut 1
+fx A4 chain 14 retrig 2 1
+fx A4 chain 14 cut 4
+fx A4 tar 15 wave triangle
+fx A4 tar 15 vol 100
+fx A4 tar 15 drop 31 3
+fx A4 chain 15 cut 1
+fx A4 chain 16 cut 2
+fx A4 tar 4 cut 3
+fx A4 claw 1 arp 7 12
+fx A4 claw 7 arp 7 12
+fx A4 claw 12 cut 3
+fx A4 claw 13 cut 3
+
+pattern B1
+tar E4 A1 . E2 A2 . E4 A1 A4 A1 - E2 E4 A1 . -
+claw A4 . . . . . E5 . C#5 . . . - B4 A4 E4
+chain C3 . A7 . . G4 C3 . D5 . A7 . C3 . A7 F7
+end
+fx B1 tar 1 wave triangle
+fx B1 tar 1 vol 100
+fx B1 tar 1 drop 31 3
+fx B1 chain 1 cut 1
+fx B1 chain 3 cut 1
+fx B1 chain 6 cut 2
+fx B1 tar 7 wave triangle
+fx B1 tar 7 vol 100
+fx B1 tar 7 drop 31 3
+fx B1 chain 7 cut 1
+fx B1 tar 9 wave triangle
+fx B1 tar 9 vol 100
+fx B1 tar 9 drop 16 2
+fx B1 chain 9 cut 5
+fx B1 chain 11 cut 1
+fx B1 tar 13 wave triangle
+fx B1 tar 13 vol 100
+fx B1 tar 13 drop 31 3
+fx B1 chain 13 cut 1
+fx B1 chain 15 cut 1
+fx B1 chain 16 delay 1
+fx B1 chain 16 cut 2
+fx B1 claw 1 glide C#5 10
+fx B1 claw 9 vib 26 9
+
+pattern B2
+tar E4 B1 . . F#2 - E4 B1 A4 - B2 - A2 G#2 F#2 E2
+claw D#4 . . . . B4 . . D#5 . C#5 B4 F#4 . - .
+chain C3 . A7 . D7 . C3 . D5 . A7 . A7 . G4 G4
+end
+fx B2 tar 1 wave triangle
+fx B2 tar 1 vol 100
+fx B2 tar 1 drop 31 3
+fx B2 chain 1 cut 1
+fx B2 chain 3 cut 1
+fx B2 chain 5 cut 3
+fx B2 tar 7 wave triangle
+fx B2 tar 7 vol 100
+fx B2 tar 7 drop 31 3
+fx B2 chain 7 cut 1
+fx B2 tar 9 wave triangle
+fx B2 tar 9 vol 100
+fx B2 tar 9 drop 16 2
+fx B2 chain 9 cut 5
+fx B2 chain 11 cut 1
+fx B2 chain 13 cut 1
+fx B2 chain 15 cut 2
+fx B2 chain 16 cut 2
+fx B2 tar 5 cut 3
+fx B2 tar 11 cut 3
+fx B2 claw 1 glide F#4 10
+
+pattern B3
+tar E4 C#2 . . E2 - E4 C#2 A4 C#2 . . E4 G#1 B1 C#2
+claw G#4 . . . . . E5 . G#5 . . . E5 . C#5 -
+chain C3 . A7 . D7 . C3 . F5 . A7 A7 C3 . A7 F7
+end
+fx B3 tar 1 wave triangle
+fx B3 tar 1 vol 100
+fx B3 tar 1 drop 31 3
+fx B3 chain 1 cut 1
+fx B3 chain 3 cut 1
+fx B3 chain 5 cut 3
+fx B3 tar 7 wave triangle
+fx B3 tar 7 vol 100
+fx B3 tar 7 drop 31 3
+fx B3 chain 7 cut 1
+fx B3 tar 9 wave triangle
+fx B3 tar 9 vol 100
+fx B3 tar 9 drop 16 2
+fx B3 chain 9 retrig 2 2
+fx B3 chain 9 cut 5
+fx B3 chain 11 cut 1
+fx B3 chain 12 cut 1
+fx B3 tar 13 wave triangle
+fx B3 tar 13 vol 100
+fx B3 tar 13 drop 31 3
+fx B3 chain 13 cut 1
+fx B3 chain 15 cut 1
+fx B3 chain 16 delay 1
+fx B3 chain 16 cut 2
+fx B3 tar 5 cut 3
+fx B3 claw 1 glide C#5 10
+fx B3 claw 9 vib 26 9
+
+pattern B4
+tar E4 D2 . D3 E4 D2 . A1 A4 - G4 - D4 D4 E4 -
+claw F#5 . . . . A4 . . D4 . - . . . D5 -
+chain C3 . A7 . C3 . A7 G4 D5 . G4 . G5 G4 G4 F5
+end
+fx B4 tar 1 wave triangle
+fx B4 tar 1 vol 100
+fx B4 tar 1 drop 31 3
+fx B4 chain 1 cut 1
+fx B4 chain 3 cut 1
+fx B4 tar 5 wave triangle
+fx B4 tar 5 vol 100
+fx B4 tar 5 drop 31 3
+fx B4 chain 5 cut 1
+fx B4 chain 7 cut 1
+fx B4 chain 8 cut 2
+fx B4 tar 9 wave triangle
+fx B4 tar 9 vol 100
+fx B4 tar 9 drop 16 2
+fx B4 chain 9 cut 5
+fx B4 tar 11 wave triangle
+fx B4 tar 11 vol 100
+fx B4 tar 11 drop 18 4
+fx B4 chain 11 cut 2
+fx B4 tar 13 wave triangle
+fx B4 tar 13 vol 100
+fx B4 tar 13 drop 20 4
+fx B4 chain 13 retrig 2 1
+fx B4 chain 13 cut 4
+fx B4 tar 14 wave triangle
+fx B4 tar 14 vol 100
+fx B4 tar 14 drop 20 4
+fx B4 chain 14 cut 2
+fx B4 tar 15 wave triangle
+fx B4 tar 15 vol 100
+fx B4 tar 15 drop 31 3
+fx B4 chain 15 cut 2
+fx B4 chain 16 retrig 2 2
+fx B4 chain 16 cut 5
+fx B4 tar 4 cut 3
+fx B4 claw 1 glide D5 10
+fx B4 claw 9 arp 7 12
+fx B4 claw 15 cut 3
+
+pattern C1
+tar E4 C#2 . . . . - . A4 - . E4 C#2 . . .
+claw C#3 . . - . . . . - . . . . . . D4
+chain C3 . . . . . . . D5 . . C3 . . A7 .
+end
+fx C1 tar 1 wave triangle
+fx C1 tar 1 vol 100
+fx C1 tar 1 drop 31 3
+fx C1 chain 1 cut 1
+fx C1 tar 9 wave triangle
+fx C1 tar 9 vol 100
+fx C1 tar 9 drop 16 2
+fx C1 chain 9 cut 5
+fx C1 tar 12 wave triangle
+fx C1 tar 12 vol 100
+fx C1 tar 12 drop 31 3
+fx C1 chain 12 cut 1
+fx C1 chain 15 cut 1
+fx C1 claw 1 arp 7 12
+fx C1 claw 16 cut 3
+
+pattern C2
+tar E4 C#2 . . - . E4 C#2 A4 - . . G#2 . . .
+claw C#4 - . . . . . D4 C#4 - . . E4 . . .
+chain C3 . . . . . C3 . F5 . . . D7 . A7 A7
+end
+fx C2 tar 1 wave triangle
+fx C2 tar 1 vol 100
+fx C2 tar 1 drop 31 3
+fx C2 chain 1 cut 1
+fx C2 tar 7 wave triangle
+fx C2 tar 7 vol 100
+fx C2 tar 7 drop 31 3
+fx C2 chain 7 cut 1
+fx C2 tar 9 wave triangle
+fx C2 tar 9 vol 100
+fx C2 tar 9 drop 16 2
+fx C2 chain 9 retrig 2 2
+fx C2 chain 9 cut 5
+fx C2 chain 13 cut 3
+fx C2 chain 15 cut 1
+fx C2 chain 16 cut 1
+fx C2 tar 13 glide G#1 10
+fx C2 claw 1 cut 3
+fx C2 claw 8 cut 3
+fx C2 claw 9 cut 3
+fx C2 claw 13 glide C#4 10
+
+pattern C3
+tar E4 D2 . . . . E4 D2 A4 - A2 . F#2 E2 D2 -
+claw D4 . . . - . D4 . - A4 . G#4 F#4 . E4 -
+chain C3 . . F7 A7 . C3 . D5 . G4 F7 D7 . G4 G4
+end
+fx C3 tar 1 wave triangle
+fx C3 tar 1 vol 100
+fx C3 tar 1 drop 31 3
+fx C3 chain 1 cut 1
+fx C3 chain 4 delay 1
+fx C3 chain 4 cut 2
+fx C3 chain 5 cut 1
+fx C3 tar 7 wave triangle
+fx C3 tar 7 vol 100
+fx C3 tar 7 drop 31 3
+fx C3 chain 7 cut 1
+fx C3 tar 9 wave triangle
+fx C3 tar 9 vol 100
+fx C3 tar 9 drop 16 2
+fx C3 chain 9 cut 5
+fx C3 chain 11 cut 2
+fx C3 chain 12 delay 1
+fx C3 chain 12 cut 2
+fx C3 chain 13 cut 3
+fx C3 chain 15 cut 2
+fx C3 chain 16 cut 2
+fx C3 claw 1 arp 7 12
+fx C3 claw 7 arp 7 12
+
+pattern C4
+tar E4 G#1 . - E4 G#1 . - A4 G4 D4 D4 E4 - G4 D4
+claw D#4 . . . D#4 . . . - . . . G#4 . - .
+chain C3 . A7 . C3 . A7 . D5 G4 G4 G4 C3 . F5 G5
+end
+fx C4 tar 1 wave triangle
+fx C4 tar 1 vol 100
+fx C4 tar 1 drop 31 3
+fx C4 chain 1 cut 1
+fx C4 chain 3 cut 1
+fx C4 tar 5 wave triangle
+fx C4 tar 5 vol 100
+fx C4 tar 5 drop 31 3
+fx C4 chain 5 cut 1
+fx C4 chain 7 cut 1
+fx C4 tar 9 wave triangle
+fx C4 tar 9 vol 100
+fx C4 tar 9 drop 16 2
+fx C4 chain 9 cut 5
+fx C4 tar 10 wave triangle
+fx C4 tar 10 vol 100
+fx C4 tar 10 drop 18 4
+fx C4 chain 10 cut 2
+fx C4 tar 11 wave triangle
+fx C4 tar 11 vol 100
+fx C4 tar 11 drop 20 4
+fx C4 chain 11 cut 2
+fx C4 tar 12 wave triangle
+fx C4 tar 12 vol 100
+fx C4 tar 12 drop 20 4
+fx C4 chain 12 cut 2
+fx C4 tar 13 wave triangle
+fx C4 tar 13 vol 100
+fx C4 tar 13 drop 31 3
+fx C4 chain 13 cut 1
+fx C4 tar 15 wave triangle
+fx C4 tar 15 vol 100
+fx C4 tar 15 drop 18 4
+fx C4 chain 15 retrig 2 2
+fx C4 chain 15 cut 5
+fx C4 tar 16 wave triangle
+fx C4 tar 16 vol 100
+fx C4 tar 16 drop 20 4
+fx C4 chain 16 retrig 2 1
+fx C4 chain 16 cut 4
+fx C4 claw 1 glide G#4 10
+fx C4 claw 5 glide G#4 10
+fx C4 claw 13 retrig 2 2
+
+pattern D1
+tar E4 C#2 . . - C#2 E4 C#2 A4 - C#2 - E4 C#2 D2 -
+claw G#4 . . . . . - . . . E4 D4 . C#4 . -
+chain C3 . A7 . D7 . C3 . D5 . A7 F7 C3 . A7 .
+end
+fx D1 tar 1 wave triangle
+fx D1 tar 1 vol 100
+fx D1 tar 1 drop 31 3
+fx D1 chain 1 cut 1
+fx D1 chain 3 cut 1
+fx D1 chain 5 cut 3
+fx D1 tar 7 wave triangle
+fx D1 tar 7 vol 100
+fx D1 tar 7 drop 31 3
+fx D1 chain 7 cut 1
+fx D1 tar 9 wave triangle
+fx D1 tar 9 vol 100
+fx D1 tar 9 drop 16 2
+fx D1 chain 9 cut 5
+fx D1 chain 11 cut 1
+fx D1 chain 12 delay 1
+fx D1 chain 12 cut 2
+fx D1 tar 13 wave triangle
+fx D1 tar 13 vol 100
+fx D1 tar 13 drop 31 3
+fx D1 chain 13 cut 1
+fx D1 chain 15 cut 1
+fx D1 tar 6 cut 3
+fx D1 tar 11 cut 3
+fx D1 claw 1 glide C#4 10
+fx D1 claw 11 cut 3
+fx D1 claw 14 vib 26 9
+
+pattern D2
+tar E4 C#2 . . - C#2 E4 C#2 A4 - . E4 A1 . . -
+claw G#5 . . . . . - . . . E5 G#5 . A5 . E5
+chain C3 . A7 . D7 . C3 G4 F5 . . C3 . . A7 F7
+end
+fx D2 tar 1 wave triangle
+fx D2 tar 1 vol 100
+fx D2 tar 1 drop 31 3
+fx D2 chain 1 cut 1
+fx D2 chain 3 cut 1
+fx D2 chain 5 cut 3
+fx D2 tar 7 wave triangle
+fx D2 tar 7 vol 100
+fx D2 tar 7 drop 31 3
+fx D2 chain 7 cut 1
+fx D2 chain 8 cut 2
+fx D2 tar 9 wave triangle
+fx D2 tar 9 vol 100
+fx D2 tar 9 drop 16 2
+fx D2 chain 9 retrig 2 2
+fx D2 chain 9 cut 5
+fx D2 tar 12 wave triangle
+fx D2 tar 12 vol 100
+fx D2 tar 12 drop 31 3
+fx D2 chain 12 cut 1
+fx D2 chain 15 cut 1
+fx D2 chain 16 delay 1
+fx D2 chain 16 cut 2
+fx D2 tar 6 cut 3
+fx D2 claw 1 glide C#5 10
+fx D2 claw 11 cut 3
+fx D2 claw 14 glide G#5 5
+
+pattern D3
+tar E4 D2 . . . . - A2 A4 D2 . . - E2 E4 D2
+claw F#5 . . . A5 . D5 . . . - . . G#4 F#4 E4
+chain C3 . A7 . A7 . A7 A7 D5 . D7 . . G4 C3 .
+end
+fx D3 tar 1 wave triangle
+fx D3 tar 1 vol 100
+fx D3 tar 1 drop 31 3
+fx D3 chain 1 cut 1
+fx D3 chain 3 cut 1
+fx D3 chain 5 cut 1
+fx D3 chain 7 cut 1
+fx D3 chain 8 cut 1
+fx D3 tar 9 wave triangle
+fx D3 tar 9 vol 100
+fx D3 tar 9 drop 16 2
+fx D3 chain 9 cut 5
+fx D3 chain 11 cut 3
+fx D3 chain 14 cut 2
+fx D3 tar 15 wave triangle
+fx D3 tar 15 vol 100
+fx D3 tar 15 drop 31 3
+fx D3 chain 15 cut 1
+fx D3 tar 8 cut 3
+fx D3 tar 14 cut 3
+fx D3 claw 1 vib 26 9
+fx D3 claw 7 glide C#5 10
+fx D3 claw 14 cut 3
+
+pattern D4
+tar E4 C#2 . C#2 E4 C#2 . - A4 - G4 D4 E4 - . -
+claw C#4 . . - . . G#3 - . . E4 D4 C#4 - . .
+chain C3 . A7 F7 C3 . A7 . D5 . G4 . C3 . . .
+end
+fx D4 tar 1 wave triangle
+fx D4 tar 1 vol 100
+fx D4 tar 1 drop 31 3
+fx D4 chain 1 cut 1
+fx D4 chain 3 cut 1
+fx D4 chain 4 delay 1
+fx D4 chain 4 cut 2
+fx D4 tar 5 wave triangle
+fx D4 tar 5 vol 100
+fx D4 tar 5 drop 31 3
+fx D4 chain 5 cut 1
+fx D4 chain 7 cut 1
+fx D4 tar 9 wave triangle
+fx D4 tar 9 vol 100
+fx D4 tar 9 drop 16 2
+fx D4 chain 9 cut 5
+fx D4 tar 11 wave triangle
+fx D4 tar 11 vol 100
+fx D4 tar 11 drop 18 4
+fx D4 chain 11 cut 2
+fx D4 tar 12 wave triangle
+fx D4 tar 12 vol 100
+fx D4 tar 12 drop 20 4
+fx D4 tar 13 wave triangle
+fx D4 tar 13 vol 100
+fx D4 tar 13 drop 31 3
+fx D4 chain 13 cut 1
+fx D4 tar 4 cut 3
+fx D4 claw 1 arp 7 12
+fx D4 claw 7 arp 7 12
+fx D4 claw 11 cut 3
+fx D4 claw 12 cut 3
+fx D4 claw 13 cut 3
+
+play A1 A2 A3 A4 B1 B2 B3 B4 C1 C2 C3 C4 D1 D2 D3 D4
+
+sfx sink saw 94 7 43
+C5 B4 A4 G4 E4 C4 A3 F3 C3 A2 -
+end

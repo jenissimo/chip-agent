@@ -1,0 +1,16 @@
+{
+  "format": "gbm-song",
+  "version": 2,
+  "name": "fixture",
+  "rows": 4,
+  "loop": 0,
+  "grooves": [[6]],
+  "instruments": [{"name": "p", "kind": "pulse", "osc": "pulse", "volume": 12, "envDir": -1, "envPace": 0, "duty": 2, "length": 0, "table": -1, "tableSpeed": 0, "vibSpeed": 0, "vibDepth": 0, "vibDelay": 0, "sweep": 0, "width": 128}],
+  "tables": [],
+  "waves": [],
+  "patterns": [{"cells": [{"note": 36, "inst": 0}, {}, {"note": -1}, {}]}],
+  "orders": [{"pat": [0], "tr": [0]}],
+  "sfx": [],
+  "voices": 1,
+  "filter": {"cutoff": 255, "resonance": 0, "mode": 1}
+}

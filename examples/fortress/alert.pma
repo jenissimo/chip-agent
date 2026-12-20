@@ -1,0 +1,43 @@
+tempo 120
+rows 16
+key D4 dorian
+instrument torch 12
+  step 1 triangle 12 70
+  step 6 triangle 0 100
+  step 9 triangle 0 75
+  step 12 triangle 0 40
+  step 12 triangle 0 18
+  step 1 triangle 0 0
+  release 7
+  step 2 triangle 0 5
+end
+instrument drum 10
+  step 1 noise 0 52
+  step 2 triangle 12 94
+  step 5 triangle 0 86
+  step 5 triangle -6 28
+  step 1 triangle 0 0
+end
+voice torch @torch 95
+voice strings triangle 65
+voice steps triangle 88
+voice drums @drum 76
+voice alarm pulse 19
+motif signal 1:3 3:1 5:2 6:2 5:3 3:1 2:4
+
+motif reply 4:2 6:2 1+:2 7:2 6:2 5:2 3:2 2:2
+composition alert
+line torch motif signal
+line strings arp i7 i7 VII7 VII7 inversion 1 range D3 D5 step 1 duration 1
+line steps chord i V i V VII IV VII IV inversion 0 range D2 D3 duration 2
+line drums motif signal transpose -24
+line alarm motif signal transpose 12
+end
+composition rise
+line torch motif reply
+line strings arp IV7 IV7 v7 v7 inversion 1 range D3 D5 step 1 duration 1
+line steps chord IV i IV i V ii V ii inversion 0 range D2 D3 duration 2
+line drums motif signal transpose -24
+line alarm motif reply
+end
+play alert rise

@@ -1,0 +1,1278 @@
+// Chrome Rush | Arcade speed funk. Split brass, slapped octaves and a PSG pit crew.
+chip genesis ntsc
+tempo 156
+rows 16
+route lead fm1
+route bass fm2
+route left fm3
+route right fm4
+route kick fm5
+route snare fm6
+route spark psg1
+route hat noise
+sfxroute nitro psg2
+
+fm kick 4 7 lr 0 0
+op kick 1 8 12 31 30 19 15 15 0 0 0
+op kick 2 1 6 31 23 19 15 15 0 0 0
+op kick 3 1 22 31 27 16 14 15 0 0 0
+op kick 4 1 0 31 15 13 15 15 0 0 0
+fm snare 4 7 lr 0 0
+op snare 1 13 0 31 14 10 5 15 0 0 0
+op snare 2 7 4 31 17 13 15 15 0 0 0
+op snare 3 3 21 31 22 14 15 15 0 0 0
+op snare 4 1 2 31 18 16 15 15 0 0 0
+fm bass 4 6 lr 0 0
+op bass 1 3 25 31 19 2 6 13 0 0 0
+op bass 2 1 9 31 13 2 5 13 0 0 0
+op bass 3 1 20 31 14 0 5 12 0 0 0
+op bass 4 1 4 31 11 0 4 12 0 0 0
+fm lead 5 4 lr 0 0
+op lead 1 1 30 31 11 0 4 11 0 0 0
+op lead 2 2 19 31 10 0 5 10 1 0 0
+op lead 3 1 11 30 10 0 5 10 -2 0 0
+op lead 4 1 7 31 10 0 3 11 2 0 0
+fm left 4 5 l 0 0
+op left 1 2 24 31 15 0 5 12 0 0 0
+op left 2 1 10 31 13 1 7 12 0 0 0
+op left 3 1 33 31 13 0 7 12 0 0 0
+op left 4 1 5 31 10 0 5 12 1 0 0
+fm right 4 4 r 0 0
+op right 1 3 25 31 17 1 6 12 0 0 0
+op right 2 1 11 31 13 2 7 12 0 0 0
+op right 3 2 34 31 14 0 7 12 0 0 0
+op right 4 1 5 31 10 0 5 12 -1 0 0
+
+voice lead saw 68
+voice bass saw 78
+voice left saw 49
+voice right saw 46
+voice kick saw 100
+voice snare noise 90
+voice spark pulse 68
+voice hat noise 73
+
+pattern drive01
+lead . C#5 C#5 E5 E5 . . - . A5 . F#5 E5 . C#5 -
+bass F#2 . F#3 F#2 . . F#2 . C#3 . F#3 F#2 . . E3 F#3
+left . . A3 . . . A3 . . . . A3 . . A3 .
+right . . C#4 . . . C#4 . . . . C#4 . . C#4 .
+kick G4 . . G4 . . G4 . G4 . . G4 . . . .
+snare . . . . G4 . . . . . . . G4 . . .
+spark . . . . F#4 . . C#5 . . . . A4 . . C#5
+hat C5 . C5 . C4 . C5 . C5 . C5 . C4 . C5 .
+end
+fx drive01 lead 2 cut 4
+fx drive01 lead 3 cut 4
+fx drive01 lead 5 glide F#5 5
+fx drive01 lead 15 cut 4
+fx drive01 left 3 cut 7
+fx drive01 right 3 cut 7
+fx drive01 left 7 cut 7
+fx drive01 right 7 cut 7
+fx drive01 left 12 cut 7
+fx drive01 right 12 cut 7
+fx drive01 left 15 cut 7
+fx drive01 right 15 cut 7
+fx drive01 bass 1 cut 10
+fx drive01 bass 3 cut 10
+fx drive01 bass 3 vol 62
+fx drive01 bass 4 cut 10
+fx drive01 bass 7 cut 10
+fx drive01 bass 9 cut 10
+fx drive01 bass 11 cut 10
+fx drive01 bass 11 vol 62
+fx drive01 bass 12 cut 10
+fx drive01 bass 15 cut 10
+fx drive01 bass 16 cut 10
+fx drive01 bass 16 vol 62
+fx drive01 kick 1 drop 32 3
+fx drive01 kick 1 cut 11
+fx drive01 kick 4 drop 32 3
+fx drive01 kick 4 cut 11
+fx drive01 kick 4 vol 81
+fx drive01 kick 7 drop 32 3
+fx drive01 kick 7 cut 11
+fx drive01 kick 9 drop 32 3
+fx drive01 kick 9 cut 11
+fx drive01 kick 12 drop 32 3
+fx drive01 kick 12 cut 11
+fx drive01 kick 12 vol 81
+fx drive01 snare 5 drop 13 2
+fx drive01 snare 5 cut 9
+fx drive01 snare 13 drop 13 2
+fx drive01 snare 13 cut 9
+fx drive01 hat 1 cut 2
+fx drive01 hat 3 cut 2
+fx drive01 hat 5 vol 96
+fx drive01 hat 5 cut 7
+fx drive01 hat 7 cut 5
+fx drive01 hat 9 cut 2
+fx drive01 hat 11 cut 2
+fx drive01 hat 13 vol 96
+fx drive01 hat 13 cut 7
+fx drive01 hat 15 cut 5
+fx drive01 spark 5 cut 5
+fx drive01 spark 5 delay 1
+fx drive01 spark 8 cut 5
+fx drive01 spark 8 delay 1
+fx drive01 spark 13 cut 5
+fx drive01 spark 13 delay 1
+fx drive01 spark 16 cut 5
+fx drive01 spark 16 delay 1
+
+pattern drive02
+lead D5 . . - . A4 B4 C#5 . D5 . A4 . F#4 . A4
+bass D2 . D2 . . D3 A2 . . D2 . D2 . . A2 .
+left . F#3 . . F#3 . . F#3 . . F#3 . . F#3 . .
+right . A3 . . A3 . . A3 . . A3 . . A3 . .
+kick G4 . G4 . . . G4 . . G4 . G4 . . G4 .
+snare . . . . G4 . . F4 . . . . G4 . . .
+spark . . . . D4 . . A4 . . . . F#4 . . A4
+hat C5 . C5 C5 C4 . C5 C4 C5 . C5 C5 C4 . C5 C5
+end
+fx drive02 lead 1 vib 24 10
+fx drive02 lead 6 cut 4
+fx drive02 lead 7 cut 4
+fx drive02 left 2 cut 7
+fx drive02 right 2 cut 7
+fx drive02 left 5 cut 7
+fx drive02 right 5 cut 7
+fx drive02 left 8 cut 7
+fx drive02 right 8 cut 7
+fx drive02 left 11 cut 7
+fx drive02 right 11 cut 7
+fx drive02 left 14 cut 7
+fx drive02 right 14 cut 7
+fx drive02 bass 1 cut 10
+fx drive02 bass 3 cut 10
+fx drive02 bass 6 cut 10
+fx drive02 bass 6 vol 62
+fx drive02 bass 7 cut 10
+fx drive02 bass 10 cut 10
+fx drive02 bass 12 cut 10
+fx drive02 bass 15 cut 10
+fx drive02 kick 1 drop 32 3
+fx drive02 kick 1 cut 11
+fx drive02 kick 3 drop 32 3
+fx drive02 kick 3 cut 11
+fx drive02 kick 7 drop 32 3
+fx drive02 kick 7 cut 11
+fx drive02 kick 10 drop 32 3
+fx drive02 kick 10 cut 11
+fx drive02 kick 12 drop 32 3
+fx drive02 kick 12 cut 11
+fx drive02 kick 12 vol 81
+fx drive02 kick 15 drop 32 3
+fx drive02 kick 15 cut 11
+fx drive02 snare 5 drop 13 2
+fx drive02 snare 5 cut 9
+fx drive02 snare 13 drop 13 2
+fx drive02 snare 13 cut 9
+fx drive02 snare 8 drop 13 2
+fx drive02 snare 8 vol 36
+fx drive02 snare 8 cut 5
+fx drive02 hat 1 cut 2
+fx drive02 hat 3 cut 2
+fx drive02 hat 4 cut 2
+fx drive02 hat 4 vol 60
+fx drive02 hat 5 vol 96
+fx drive02 hat 5 cut 7
+fx drive02 hat 7 cut 5
+fx drive02 hat 8 vol 77
+fx drive02 hat 8 cut 3
+fx drive02 hat 9 cut 2
+fx drive02 hat 11 cut 2
+fx drive02 hat 12 cut 2
+fx drive02 hat 12 vol 60
+fx drive02 hat 13 vol 96
+fx drive02 hat 13 cut 7
+fx drive02 hat 15 cut 5
+fx drive02 hat 16 cut 2
+fx drive02 hat 16 vol 60
+fx drive02 spark 5 cut 5
+fx drive02 spark 5 delay 1
+fx drive02 spark 8 cut 5
+fx drive02 spark 8 delay 1
+fx drive02 spark 13 cut 5
+fx drive02 spark 13 delay 1
+fx drive02 spark 16 cut 5
+fx drive02 spark 16 delay 1
+
+pattern drive03
+lead Ab4 . . - . B4 E5 B4 . Ab5 . . - F#5 . E5
+bass E3 . E3 E2 . . E2 . B2 . E3 E2 . . D3 E3
+left . . Ab3 . . . Ab3 . . . . Ab3 . . Ab3 .
+right . . B3 . . . B3 . . . . B3 . . B3 .
+kick G4 . . G4 . . . G4 . . G4 G4 . . . .
+snare . . . . G4 . . . . . . . G4 . . .
+spark . . . . E4 . . B4 . . . . Ab4 . . B4
+hat C5 . C5 . C4 . C5 . C5 . C5 . C4 . C5 .
+end
+fx drive03 lead 1 glide B4 5
+fx drive03 lead 6 cut 4
+fx drive03 lead 7 cut 4
+fx drive03 lead 8 cut 4
+fx drive03 lead 10 vib 24 10
+fx drive03 left 3 cut 7
+fx drive03 right 3 cut 7
+fx drive03 left 7 cut 7
+fx drive03 right 7 cut 7
+fx drive03 left 12 cut 7
+fx drive03 right 12 cut 7
+fx drive03 left 15 cut 7
+fx drive03 right 15 cut 7
+fx drive03 bass 1 glide E2 4
+fx drive03 bass 1 cut 10
+fx drive03 bass 3 cut 10
+fx drive03 bass 3 vol 62
+fx drive03 bass 4 cut 10
+fx drive03 bass 7 cut 10
+fx drive03 bass 9 cut 10
+fx drive03 bass 11 cut 10
+fx drive03 bass 11 vol 62
+fx drive03 bass 12 cut 10
+fx drive03 bass 15 cut 10
+fx drive03 bass 16 cut 10
+fx drive03 bass 16 vol 62
+fx drive03 kick 1 drop 32 3
+fx drive03 kick 1 cut 11
+fx drive03 kick 4 drop 32 3
+fx drive03 kick 4 cut 11
+fx drive03 kick 4 vol 81
+fx drive03 kick 8 drop 32 3
+fx drive03 kick 8 cut 11
+fx drive03 kick 8 vol 81
+fx drive03 kick 11 drop 32 3
+fx drive03 kick 11 cut 11
+fx drive03 kick 12 drop 32 3
+fx drive03 kick 12 cut 11
+fx drive03 kick 12 vol 81
+fx drive03 snare 5 drop 13 2
+fx drive03 snare 5 cut 9
+fx drive03 snare 13 drop 13 2
+fx drive03 snare 13 cut 9
+fx drive03 hat 1 cut 2
+fx drive03 hat 3 cut 2
+fx drive03 hat 5 vol 96
+fx drive03 hat 5 cut 7
+fx drive03 hat 7 cut 5
+fx drive03 hat 9 cut 2
+fx drive03 hat 11 cut 2
+fx drive03 hat 13 vol 96
+fx drive03 hat 13 cut 7
+fx drive03 hat 15 cut 5
+fx drive03 spark 5 cut 5
+fx drive03 spark 5 delay 1
+fx drive03 spark 8 cut 5
+fx drive03 spark 8 delay 1
+fx drive03 spark 13 cut 5
+fx drive03 spark 13 delay 1
+fx drive03 spark 16 cut 5
+fx drive03 spark 16 delay 1
+
+pattern drive04
+lead F5 . . C#5 . Ab4 . B4 Ab4 . . - . C#5 B4 Ab4
+bass C#2 . C#2 . . C#3 Ab2 . . C#2 . C#2 . C#3 . Ab2
+left F3 . . F3 . . F3 . F3 . . . . . . .
+right Ab3 . . Ab3 . . Ab3 . Ab3 . . . . . . .
+kick G4 . . . . . G4 . G4 . G4 . . . . .
+snare . . . . G4 . . F4 . . F4 . G4 . D4 F4
+spark . . . . C#4 . . Ab4 . . . . F4 . . Ab4
+hat C5 . C5 C5 C4 . C5 C4 C5 . C4 C5 C4 . C4 C4
+end
+fx drive04 lead 6 cut 4
+fx drive04 lead 9 glide C#5 5
+fx drive04 lead 14 cut 4
+fx drive04 lead 15 cut 4
+fx drive04 lead 16 cut 4
+fx drive04 left 1 cut 7
+fx drive04 right 1 cut 7
+fx drive04 left 4 cut 7
+fx drive04 right 4 cut 7
+fx drive04 left 7 cut 7
+fx drive04 right 7 cut 7
+fx drive04 left 9 cut 7
+fx drive04 right 9 cut 7
+fx drive04 bass 1 cut 10
+fx drive04 bass 3 cut 10
+fx drive04 bass 6 cut 10
+fx drive04 bass 6 vol 62
+fx drive04 bass 7 cut 10
+fx drive04 bass 10 cut 10
+fx drive04 bass 12 cut 10
+fx drive04 bass 14 cut 10
+fx drive04 bass 14 vol 62
+fx drive04 bass 16 cut 10
+fx drive04 kick 1 drop 32 3
+fx drive04 kick 1 cut 11
+fx drive04 kick 7 drop 32 3
+fx drive04 kick 7 cut 11
+fx drive04 kick 9 drop 32 3
+fx drive04 kick 9 cut 11
+fx drive04 kick 11 drop 32 3
+fx drive04 kick 11 cut 11
+fx drive04 snare 5 drop 13 2
+fx drive04 snare 5 cut 9
+fx drive04 snare 13 drop 13 2
+fx drive04 snare 13 cut 9
+fx drive04 snare 8 drop 13 2
+fx drive04 snare 8 vol 63
+fx drive04 snare 8 cut 5
+fx drive04 snare 11 drop 13 2
+fx drive04 snare 11 vol 63
+fx drive04 snare 11 cut 5
+fx drive04 snare 15 drop 13 2
+fx drive04 snare 15 vol 63
+fx drive04 snare 15 cut 5
+fx drive04 snare 16 drop 13 2
+fx drive04 snare 16 vol 63
+fx drive04 snare 16 retrig 3 1
+fx drive04 snare 16 cut 5
+fx drive04 hat 1 cut 2
+fx drive04 hat 3 cut 2
+fx drive04 hat 4 cut 2
+fx drive04 hat 4 vol 60
+fx drive04 hat 5 vol 96
+fx drive04 hat 5 cut 7
+fx drive04 hat 7 cut 5
+fx drive04 hat 8 vol 77
+fx drive04 hat 8 cut 3
+fx drive04 hat 9 cut 2
+fx drive04 hat 11 vol 77
+fx drive04 hat 11 cut 3
+fx drive04 hat 12 cut 2
+fx drive04 hat 12 vol 60
+fx drive04 hat 13 vol 96
+fx drive04 hat 13 cut 7
+fx drive04 hat 15 vol 77
+fx drive04 hat 15 cut 3
+fx drive04 hat 16 vol 77
+fx drive04 hat 16 cut 3
+fx drive04 spark 5 cut 5
+fx drive04 spark 5 delay 1
+fx drive04 spark 8 cut 5
+fx drive04 spark 8 delay 1
+fx drive04 spark 13 cut 5
+fx drive04 spark 13 delay 1
+fx drive04 spark 16 cut 5
+fx drive04 spark 16 delay 1
+
+pattern swerve05
+lead . C#5 C#5 E5 E5 . . - . A5 . F#5 E5 . C#5 -
+bass F#2 . F#3 F#2 . . F#2 . C#3 . F#3 F#2 . . E3 F#3
+left . . A3 . . . A3 . . . . A3 . . A3 .
+right . . C#4 . . . C#4 . . . . C#4 . . C#4 .
+kick G4 . . G4 . . G4 . G4 . . G4 . . . .
+snare . . . . G4 . . . . . . . G4 . . .
+spark . . . . F#4 . . C#5 . . . . A4 . . C#5
+hat C5 . C5 . C4 . C5 . C5 . C5 . C4 . C5 .
+end
+fx swerve05 lead 2 cut 4
+fx swerve05 lead 3 cut 4
+fx swerve05 lead 5 glide F#5 5
+fx swerve05 lead 15 cut 4
+fx swerve05 left 3 cut 7
+fx swerve05 right 3 cut 7
+fx swerve05 left 7 cut 7
+fx swerve05 right 7 cut 7
+fx swerve05 left 12 cut 7
+fx swerve05 right 12 cut 7
+fx swerve05 left 15 cut 7
+fx swerve05 right 15 cut 7
+fx swerve05 bass 1 cut 10
+fx swerve05 bass 3 cut 10
+fx swerve05 bass 3 vol 62
+fx swerve05 bass 4 cut 10
+fx swerve05 bass 7 cut 10
+fx swerve05 bass 9 cut 10
+fx swerve05 bass 11 cut 10
+fx swerve05 bass 11 vol 62
+fx swerve05 bass 12 cut 10
+fx swerve05 bass 15 cut 10
+fx swerve05 bass 16 cut 10
+fx swerve05 bass 16 vol 62
+fx swerve05 kick 1 drop 32 3
+fx swerve05 kick 1 cut 11
+fx swerve05 kick 4 drop 32 3
+fx swerve05 kick 4 cut 11
+fx swerve05 kick 4 vol 81
+fx swerve05 kick 7 drop 32 3
+fx swerve05 kick 7 cut 11
+fx swerve05 kick 9 drop 32 3
+fx swerve05 kick 9 cut 11
+fx swerve05 kick 12 drop 32 3
+fx swerve05 kick 12 cut 11
+fx swerve05 kick 12 vol 81
+fx swerve05 snare 5 drop 13 2
+fx swerve05 snare 5 cut 9
+fx swerve05 snare 13 drop 13 2
+fx swerve05 snare 13 cut 9
+fx swerve05 hat 1 cut 2
+fx swerve05 hat 3 cut 2
+fx swerve05 hat 5 vol 96
+fx swerve05 hat 5 cut 7
+fx swerve05 hat 7 cut 5
+fx swerve05 hat 9 cut 2
+fx swerve05 hat 11 cut 2
+fx swerve05 hat 13 vol 96
+fx swerve05 hat 13 cut 7
+fx swerve05 hat 15 cut 5
+fx swerve05 spark 5 cut 5
+fx swerve05 spark 5 delay 1
+fx swerve05 spark 8 cut 5
+fx swerve05 spark 8 delay 1
+fx swerve05 spark 13 cut 5
+fx swerve05 spark 13 delay 1
+fx swerve05 spark 16 cut 5
+fx swerve05 spark 16 delay 1
+
+pattern swerve06
+lead E5 . . - . C#5 D5 E5 . A5 . E5 . C#5 . A4
+bass A2 . A2 . . A3 E3 . . A2 . A2 . . E3 .
+left . C#4 . . C#4 . . C#4 . . C#4 . . C#4 . .
+right . E4 . . E4 . . E4 . . E4 . . E4 . .
+kick G4 . G4 . . . G4 . . G4 . G4 . . G4 .
+snare . . . . G4 . . F4 . . . . G4 . . .
+spark . . . . A4 . . E5 . . . . C#5 . . E5
+hat C5 . C5 C5 C4 . C5 C4 C5 . C5 C5 C4 . C5 C5
+end
+fx swerve06 lead 1 vib 24 10
+fx swerve06 lead 6 cut 4
+fx swerve06 lead 7 cut 4
+fx swerve06 left 2 cut 7
+fx swerve06 right 2 cut 7
+fx swerve06 left 5 cut 7
+fx swerve06 right 5 cut 7
+fx swerve06 left 8 cut 7
+fx swerve06 right 8 cut 7
+fx swerve06 left 11 cut 7
+fx swerve06 right 11 cut 7
+fx swerve06 left 14 cut 7
+fx swerve06 right 14 cut 7
+fx swerve06 bass 1 cut 10
+fx swerve06 bass 3 cut 10
+fx swerve06 bass 6 cut 10
+fx swerve06 bass 6 vol 62
+fx swerve06 bass 7 cut 10
+fx swerve06 bass 10 cut 10
+fx swerve06 bass 12 cut 10
+fx swerve06 bass 15 cut 10
+fx swerve06 kick 1 drop 32 3
+fx swerve06 kick 1 cut 11
+fx swerve06 kick 3 drop 32 3
+fx swerve06 kick 3 cut 11
+fx swerve06 kick 7 drop 32 3
+fx swerve06 kick 7 cut 11
+fx swerve06 kick 10 drop 32 3
+fx swerve06 kick 10 cut 11
+fx swerve06 kick 12 drop 32 3
+fx swerve06 kick 12 cut 11
+fx swerve06 kick 12 vol 81
+fx swerve06 kick 15 drop 32 3
+fx swerve06 kick 15 cut 11
+fx swerve06 snare 5 drop 13 2
+fx swerve06 snare 5 cut 9
+fx swerve06 snare 13 drop 13 2
+fx swerve06 snare 13 cut 9
+fx swerve06 snare 8 drop 13 2
+fx swerve06 snare 8 vol 36
+fx swerve06 snare 8 cut 5
+fx swerve06 hat 1 cut 2
+fx swerve06 hat 3 cut 2
+fx swerve06 hat 4 cut 2
+fx swerve06 hat 4 vol 60
+fx swerve06 hat 5 vol 96
+fx swerve06 hat 5 cut 7
+fx swerve06 hat 7 cut 5
+fx swerve06 hat 8 vol 77
+fx swerve06 hat 8 cut 3
+fx swerve06 hat 9 cut 2
+fx swerve06 hat 11 cut 2
+fx swerve06 hat 12 cut 2
+fx swerve06 hat 12 vol 60
+fx swerve06 hat 13 vol 96
+fx swerve06 hat 13 cut 7
+fx swerve06 hat 15 cut 5
+fx swerve06 hat 16 cut 2
+fx swerve06 hat 16 vol 60
+fx swerve06 spark 5 cut 5
+fx swerve06 spark 5 delay 1
+fx swerve06 spark 8 cut 5
+fx swerve06 spark 8 delay 1
+fx swerve06 spark 13 cut 5
+fx swerve06 spark 13 delay 1
+fx swerve06 spark 16 cut 5
+fx swerve06 spark 16 delay 1
+
+pattern swerve07
+lead B4 . D5 . F#5 . . - . B5 . A5 F#5 . D5 -
+bass B3 . B3 B2 . . B2 . F#3 . B3 B2 . . A3 B3
+left . . D4 . . . D4 . . . . D4 . . D4 .
+right . . F#4 . . . F#4 . . . . F#4 . . F#4 .
+kick G4 . . G4 . . . G4 . . G4 G4 . . . .
+snare . . . . G4 . . . . . . . G4 . . .
+spark . . . . B4 . . F#5 . . . . D5 . . F#5
+hat C5 . C5 . C4 . C5 . C5 . C5 . C4 . C5 .
+end
+fx swerve07 lead 5 glide A5 5
+fx swerve07 lead 15 cut 4
+fx swerve07 left 3 cut 7
+fx swerve07 right 3 cut 7
+fx swerve07 left 7 cut 7
+fx swerve07 right 7 cut 7
+fx swerve07 left 12 cut 7
+fx swerve07 right 12 cut 7
+fx swerve07 left 15 cut 7
+fx swerve07 right 15 cut 7
+fx swerve07 bass 1 glide B2 4
+fx swerve07 bass 1 cut 10
+fx swerve07 bass 3 cut 10
+fx swerve07 bass 3 vol 62
+fx swerve07 bass 4 cut 10
+fx swerve07 bass 7 cut 10
+fx swerve07 bass 9 cut 10
+fx swerve07 bass 11 cut 10
+fx swerve07 bass 11 vol 62
+fx swerve07 bass 12 cut 10
+fx swerve07 bass 15 cut 10
+fx swerve07 bass 16 cut 10
+fx swerve07 bass 16 vol 62
+fx swerve07 kick 1 drop 32 3
+fx swerve07 kick 1 cut 11
+fx swerve07 kick 4 drop 32 3
+fx swerve07 kick 4 cut 11
+fx swerve07 kick 4 vol 81
+fx swerve07 kick 8 drop 32 3
+fx swerve07 kick 8 cut 11
+fx swerve07 kick 8 vol 81
+fx swerve07 kick 11 drop 32 3
+fx swerve07 kick 11 cut 11
+fx swerve07 kick 12 drop 32 3
+fx swerve07 kick 12 cut 11
+fx swerve07 kick 12 vol 81
+fx swerve07 snare 5 drop 13 2
+fx swerve07 snare 5 cut 9
+fx swerve07 snare 13 drop 13 2
+fx swerve07 snare 13 cut 9
+fx swerve07 hat 1 cut 2
+fx swerve07 hat 3 cut 2
+fx swerve07 hat 5 vol 96
+fx swerve07 hat 5 cut 7
+fx swerve07 hat 7 cut 5
+fx swerve07 hat 9 cut 2
+fx swerve07 hat 11 cut 2
+fx swerve07 hat 13 vol 96
+fx swerve07 hat 13 cut 7
+fx swerve07 hat 15 cut 5
+fx swerve07 spark 5 cut 5
+fx swerve07 spark 5 delay 1
+fx swerve07 spark 8 cut 5
+fx swerve07 spark 8 delay 1
+fx swerve07 spark 13 cut 5
+fx swerve07 spark 13 delay 1
+fx swerve07 spark 16 cut 5
+fx swerve07 spark 16 delay 1
+
+pattern swerve08
+lead C#5 . . . . Ab4 . C#5 F5 . Ab5 - C#6 . B5 Ab5
+bass C#2 . C#2 . . C#3 Ab2 . . C#2 . C#2 . C#3 . Ab2
+left F3 . . F3 . . F3 . F3 . . . . . . .
+right Ab3 . . Ab3 . . Ab3 . Ab3 . . . . . . .
+kick G4 . . . . . G4 . G4 . G4 . . . . .
+snare . . . . G4 . . F4 . . F4 . G4 . D4 F4
+spark . . . . C#4 . . Ab4 . . . . F4 . . Ab4
+hat C5 . C5 C5 C4 . C5 C4 C5 . C4 C5 C4 . C4 C4
+end
+fx swerve08 lead 1 vib 24 10
+fx swerve08 lead 6 cut 4
+fx swerve08 lead 8 cut 4
+fx swerve08 left 1 cut 7
+fx swerve08 right 1 cut 7
+fx swerve08 left 4 cut 7
+fx swerve08 right 4 cut 7
+fx swerve08 left 7 cut 7
+fx swerve08 right 7 cut 7
+fx swerve08 left 9 cut 7
+fx swerve08 right 9 cut 7
+fx swerve08 bass 1 cut 10
+fx swerve08 bass 3 cut 10
+fx swerve08 bass 6 cut 10
+fx swerve08 bass 6 vol 62
+fx swerve08 bass 7 cut 10
+fx swerve08 bass 10 cut 10
+fx swerve08 bass 12 cut 10
+fx swerve08 bass 14 cut 10
+fx swerve08 bass 14 vol 62
+fx swerve08 bass 16 cut 10
+fx swerve08 kick 1 drop 32 3
+fx swerve08 kick 1 cut 11
+fx swerve08 kick 7 drop 32 3
+fx swerve08 kick 7 cut 11
+fx swerve08 kick 9 drop 32 3
+fx swerve08 kick 9 cut 11
+fx swerve08 kick 11 drop 32 3
+fx swerve08 kick 11 cut 11
+fx swerve08 snare 5 drop 13 2
+fx swerve08 snare 5 cut 9
+fx swerve08 snare 13 drop 13 2
+fx swerve08 snare 13 cut 9
+fx swerve08 snare 8 drop 13 2
+fx swerve08 snare 8 vol 63
+fx swerve08 snare 8 cut 5
+fx swerve08 snare 11 drop 13 2
+fx swerve08 snare 11 vol 63
+fx swerve08 snare 11 cut 5
+fx swerve08 snare 15 drop 13 2
+fx swerve08 snare 15 vol 63
+fx swerve08 snare 15 cut 5
+fx swerve08 snare 16 drop 13 2
+fx swerve08 snare 16 vol 63
+fx swerve08 snare 16 retrig 3 1
+fx swerve08 snare 16 cut 5
+fx swerve08 hat 1 cut 2
+fx swerve08 hat 3 cut 2
+fx swerve08 hat 4 cut 2
+fx swerve08 hat 4 vol 60
+fx swerve08 hat 5 vol 96
+fx swerve08 hat 5 cut 7
+fx swerve08 hat 7 cut 5
+fx swerve08 hat 8 vol 77
+fx swerve08 hat 8 cut 3
+fx swerve08 hat 9 cut 2
+fx swerve08 hat 11 vol 77
+fx swerve08 hat 11 cut 3
+fx swerve08 hat 12 cut 2
+fx swerve08 hat 12 vol 60
+fx swerve08 hat 13 vol 96
+fx swerve08 hat 13 cut 7
+fx swerve08 hat 15 vol 77
+fx swerve08 hat 15 cut 3
+fx swerve08 hat 16 vol 77
+fx swerve08 hat 16 cut 3
+fx swerve08 spark 5 cut 5
+fx swerve08 spark 5 delay 1
+fx swerve08 spark 8 cut 5
+fx swerve08 spark 8 delay 1
+fx swerve08 spark 13 cut 5
+fx swerve08 spark 13 delay 1
+fx swerve08 spark 16 cut 5
+fx swerve08 spark 16 delay 1
+
+pattern float09
+lead A5 . . . . . . F#5 . D5 . A4 . B4 . C#5
+bass D2 . . A2 . . D3 . . D2 . A2 . . D3 .
+left F#3 . . . . . F#3 . . . . . F#3 . . .
+right A3 . . . . . A3 . . . . . A3 . . .
+kick G4 . . . . . G4 . . . G4 . . . G4 .
+snare . . . . G4 . . . . . . . G4 . . .
+spark D4 . F#4 . A4 . D5 . A4 . F#4 . D4 . A3 .
+hat C5 . C5 . C4 . C5 . C5 . C5 . C4 . C5 .
+end
+fx float09 lead 1 vib 24 10
+fx float09 left 1 cut 22
+fx float09 right 1 cut 22
+fx float09 left 7 cut 22
+fx float09 right 7 cut 22
+fx float09 left 13 cut 22
+fx float09 right 13 cut 22
+fx float09 bass 1 cut 10
+fx float09 bass 4 cut 10
+fx float09 bass 7 cut 10
+fx float09 bass 7 vol 62
+fx float09 bass 10 cut 10
+fx float09 bass 12 cut 10
+fx float09 bass 15 cut 10
+fx float09 bass 15 vol 62
+fx float09 kick 1 drop 32 3
+fx float09 kick 1 cut 11
+fx float09 kick 7 drop 32 3
+fx float09 kick 7 cut 11
+fx float09 kick 11 drop 32 3
+fx float09 kick 11 cut 11
+fx float09 kick 15 drop 32 3
+fx float09 kick 15 cut 11
+fx float09 snare 5 drop 13 2
+fx float09 snare 5 cut 9
+fx float09 snare 13 drop 13 2
+fx float09 snare 13 cut 9
+fx float09 hat 1 cut 2
+fx float09 hat 3 cut 2
+fx float09 hat 5 vol 96
+fx float09 hat 5 cut 7
+fx float09 hat 7 cut 5
+fx float09 hat 9 cut 2
+fx float09 hat 11 cut 2
+fx float09 hat 13 vol 96
+fx float09 hat 13 cut 7
+fx float09 hat 15 cut 5
+fx float09 spark 1 cut 5
+fx float09 spark 1 delay 1
+fx float09 spark 3 cut 5
+fx float09 spark 3 delay 1
+fx float09 spark 5 cut 5
+fx float09 spark 5 delay 1
+fx float09 spark 7 cut 5
+fx float09 spark 7 delay 1
+fx float09 spark 9 cut 5
+fx float09 spark 9 delay 1
+fx float09 spark 11 cut 5
+fx float09 spark 11 delay 1
+fx float09 spark 13 cut 5
+fx float09 spark 13 delay 1
+fx float09 spark 15 cut 5
+fx float09 spark 15 delay 1
+
+pattern float10
+lead D5 . . . . . - B4 E5 . F#5 . Ab5 . E5 -
+bass E3 . . B2 . . E3 . . E2 . B2 . . E3 .
+left Ab3 . . . . . Ab3 . . . . . Ab3 . . .
+right B3 . . . . . B3 . . . . . B3 . . .
+kick G4 . . G4 . . . . G4 . . G4 . . . .
+snare . . . . G4 . . F4 . . . . G4 . . .
+spark E4 . Ab4 . B4 . E5 . B4 . Ab4 . E4 . B3 .
+hat C5 . C5 C5 C4 . C5 C4 C5 . C5 C5 C4 . C5 C5
+end
+fx float10 lead 1 glide E5 5
+fx float10 lead 15 cut 4
+fx float10 left 1 cut 22
+fx float10 right 1 cut 22
+fx float10 left 7 cut 22
+fx float10 right 7 cut 22
+fx float10 left 13 cut 22
+fx float10 right 13 cut 22
+fx float10 bass 1 glide E2 4
+fx float10 bass 1 cut 10
+fx float10 bass 4 cut 10
+fx float10 bass 7 cut 10
+fx float10 bass 7 vol 62
+fx float10 bass 10 cut 10
+fx float10 bass 12 cut 10
+fx float10 bass 15 cut 10
+fx float10 bass 15 vol 62
+fx float10 kick 1 drop 32 3
+fx float10 kick 1 cut 11
+fx float10 kick 4 drop 32 3
+fx float10 kick 4 cut 11
+fx float10 kick 4 vol 81
+fx float10 kick 9 drop 32 3
+fx float10 kick 9 cut 11
+fx float10 kick 12 drop 32 3
+fx float10 kick 12 cut 11
+fx float10 kick 12 vol 81
+fx float10 snare 5 drop 13 2
+fx float10 snare 5 cut 9
+fx float10 snare 13 drop 13 2
+fx float10 snare 13 cut 9
+fx float10 snare 8 drop 13 2
+fx float10 snare 8 vol 36
+fx float10 snare 8 cut 5
+fx float10 hat 1 cut 2
+fx float10 hat 3 cut 2
+fx float10 hat 4 cut 2
+fx float10 hat 4 vol 60
+fx float10 hat 5 vol 96
+fx float10 hat 5 cut 7
+fx float10 hat 7 cut 5
+fx float10 hat 8 vol 77
+fx float10 hat 8 cut 3
+fx float10 hat 9 cut 2
+fx float10 hat 11 cut 2
+fx float10 hat 12 cut 2
+fx float10 hat 12 vol 60
+fx float10 hat 13 vol 96
+fx float10 hat 13 cut 7
+fx float10 hat 15 cut 5
+fx float10 hat 16 cut 2
+fx float10 hat 16 vol 60
+fx float10 spark 1 cut 5
+fx float10 spark 1 delay 1
+fx float10 spark 3 cut 5
+fx float10 spark 3 delay 1
+fx float10 spark 5 cut 5
+fx float10 spark 5 delay 1
+fx float10 spark 7 cut 5
+fx float10 spark 7 delay 1
+fx float10 spark 9 cut 5
+fx float10 spark 9 delay 1
+fx float10 spark 11 cut 5
+fx float10 spark 11 delay 1
+fx float10 spark 13 cut 5
+fx float10 spark 13 delay 1
+fx float10 spark 15 cut 5
+fx float10 spark 15 delay 1
+
+pattern float11
+lead C#5 . . . . . . Ab4 . B4 . C#5 . E5 . Ab5
+bass C#2 . . Ab2 . . C#3 . . C#2 . Ab2 . . C#3 .
+left E3 . . . . . E3 . . . . . E3 . . .
+right Ab3 . . . . . Ab3 . . . . . Ab3 . . .
+kick G4 . . . . . G4 . . . G4 . . . G4 .
+snare . . . . G4 . . . . . . . G4 . . .
+spark C#4 . E4 . Ab4 . C#5 . Ab4 . E4 . C#4 . Ab3 .
+hat C5 . C5 . C4 . C5 . C5 . C5 . C4 . C5 .
+end
+fx float11 lead 1 vib 24 10
+fx float11 left 1 cut 22
+fx float11 right 1 cut 22
+fx float11 left 7 cut 22
+fx float11 right 7 cut 22
+fx float11 left 13 cut 22
+fx float11 right 13 cut 22
+fx float11 bass 1 cut 10
+fx float11 bass 4 cut 10
+fx float11 bass 7 cut 10
+fx float11 bass 7 vol 62
+fx float11 bass 10 cut 10
+fx float11 bass 12 cut 10
+fx float11 bass 15 cut 10
+fx float11 bass 15 vol 62
+fx float11 kick 1 drop 32 3
+fx float11 kick 1 cut 11
+fx float11 kick 7 drop 32 3
+fx float11 kick 7 cut 11
+fx float11 kick 11 drop 32 3
+fx float11 kick 11 cut 11
+fx float11 kick 15 drop 32 3
+fx float11 kick 15 cut 11
+fx float11 snare 5 drop 13 2
+fx float11 snare 5 cut 9
+fx float11 snare 13 drop 13 2
+fx float11 snare 13 cut 9
+fx float11 hat 1 cut 2
+fx float11 hat 3 cut 2
+fx float11 hat 5 vol 96
+fx float11 hat 5 cut 7
+fx float11 hat 7 cut 5
+fx float11 hat 9 cut 2
+fx float11 hat 11 cut 2
+fx float11 hat 13 vol 96
+fx float11 hat 13 cut 7
+fx float11 hat 15 cut 5
+fx float11 spark 1 cut 5
+fx float11 spark 1 delay 1
+fx float11 spark 3 cut 5
+fx float11 spark 3 delay 1
+fx float11 spark 5 cut 5
+fx float11 spark 5 delay 1
+fx float11 spark 7 cut 5
+fx float11 spark 7 delay 1
+fx float11 spark 9 cut 5
+fx float11 spark 9 delay 1
+fx float11 spark 11 cut 5
+fx float11 spark 11 delay 1
+fx float11 spark 13 cut 5
+fx float11 spark 13 delay 1
+fx float11 spark 15 cut 5
+fx float11 spark 15 delay 1
+
+pattern float12
+lead A5 . . . - F#5 E5 C#5 . B4 . A4 . Ab4 . F#4
+bass F#2 . . C#3 . . F#3 . . F#2 . C#3 . F#3 . C#3
+left A3 . . A3 . . A3 . A3 . . . . . . .
+right C#4 . . C#4 . . C#4 . C#4 . . . . . . .
+kick G4 . . G4 . . . . G4 . . G4 . . . .
+snare . . . . G4 . . F4 . . F4 . G4 . D4 F4
+spark F#4 . A4 . C#5 . F#5 . C#5 . A4 . F#4 . C#4 .
+hat C5 . C5 C5 C4 . C5 C4 C5 . C4 C5 C4 . C4 C4
+end
+fx float12 lead 1 vib 24 10
+fx float12 lead 6 cut 4
+fx float12 lead 7 cut 4
+fx float12 lead 8 cut 4
+fx float12 left 1 cut 22
+fx float12 right 1 cut 22
+fx float12 left 4 cut 22
+fx float12 right 4 cut 22
+fx float12 left 7 cut 22
+fx float12 right 7 cut 22
+fx float12 left 9 cut 22
+fx float12 right 9 cut 22
+fx float12 bass 1 cut 10
+fx float12 bass 4 cut 10
+fx float12 bass 7 cut 10
+fx float12 bass 7 vol 62
+fx float12 bass 10 cut 10
+fx float12 bass 12 cut 10
+fx float12 bass 14 cut 10
+fx float12 bass 14 vol 62
+fx float12 bass 16 cut 10
+fx float12 kick 1 drop 32 3
+fx float12 kick 1 cut 11
+fx float12 kick 4 drop 32 3
+fx float12 kick 4 cut 11
+fx float12 kick 4 vol 81
+fx float12 kick 9 drop 32 3
+fx float12 kick 9 cut 11
+fx float12 kick 12 drop 32 3
+fx float12 kick 12 cut 11
+fx float12 kick 12 vol 81
+fx float12 snare 5 drop 13 2
+fx float12 snare 5 cut 9
+fx float12 snare 13 drop 13 2
+fx float12 snare 13 cut 9
+fx float12 snare 8 drop 13 2
+fx float12 snare 8 vol 63
+fx float12 snare 8 cut 5
+fx float12 snare 11 drop 13 2
+fx float12 snare 11 vol 63
+fx float12 snare 11 cut 5
+fx float12 snare 15 drop 13 2
+fx float12 snare 15 vol 63
+fx float12 snare 15 cut 5
+fx float12 snare 16 drop 13 2
+fx float12 snare 16 vol 63
+fx float12 snare 16 retrig 3 1
+fx float12 snare 16 cut 5
+fx float12 hat 1 cut 2
+fx float12 hat 3 cut 2
+fx float12 hat 4 cut 2
+fx float12 hat 4 vol 60
+fx float12 hat 5 vol 96
+fx float12 hat 5 cut 7
+fx float12 hat 7 cut 5
+fx float12 hat 8 vol 77
+fx float12 hat 8 cut 3
+fx float12 hat 9 cut 2
+fx float12 hat 11 vol 77
+fx float12 hat 11 cut 3
+fx float12 hat 12 cut 2
+fx float12 hat 12 vol 60
+fx float12 hat 13 vol 96
+fx float12 hat 13 cut 7
+fx float12 hat 15 vol 77
+fx float12 hat 15 cut 3
+fx float12 hat 16 vol 77
+fx float12 hat 16 cut 3
+fx float12 spark 1 cut 5
+fx float12 spark 1 delay 1
+fx float12 spark 3 cut 5
+fx float12 spark 3 delay 1
+fx float12 spark 5 cut 5
+fx float12 spark 5 delay 1
+fx float12 spark 7 cut 5
+fx float12 spark 7 delay 1
+fx float12 spark 9 cut 5
+fx float12 spark 9 delay 1
+fx float12 spark 11 cut 5
+fx float12 spark 11 delay 1
+fx float12 spark 13 cut 5
+fx float12 spark 13 delay 1
+fx float12 spark 15 cut 5
+fx float12 spark 15 delay 1
+
+pattern return13
+lead . F#4 F#4 A4 A4 . . - . D5 . B4 A4 . F#4 -
+bass B2 . B3 B2 . . B2 . F#3 . B3 B2 . . A3 B3
+left . . D4 . . . D4 . . . . D4 . . D4 .
+right . . F#4 . . . F#4 . . . . F#4 . . F#4 .
+kick G4 . . G4 . . G4 . G4 . . G4 . . . .
+snare . . . . G4 . . . . . . . G4 . . .
+spark . . . . B4 . . F#5 . . . . D5 . . F#5
+hat C5 . C5 . C4 . C5 . C5 . C5 . C4 . C5 .
+end
+fx return13 lead 2 cut 4
+fx return13 lead 3 cut 4
+fx return13 lead 5 glide B4 5
+fx return13 lead 15 cut 4
+fx return13 left 3 cut 7
+fx return13 right 3 cut 7
+fx return13 left 7 cut 7
+fx return13 right 7 cut 7
+fx return13 left 12 cut 7
+fx return13 right 12 cut 7
+fx return13 left 15 cut 7
+fx return13 right 15 cut 7
+fx return13 bass 1 cut 10
+fx return13 bass 3 cut 10
+fx return13 bass 3 vol 62
+fx return13 bass 4 cut 10
+fx return13 bass 7 cut 10
+fx return13 bass 9 cut 10
+fx return13 bass 11 cut 10
+fx return13 bass 11 vol 62
+fx return13 bass 12 cut 10
+fx return13 bass 15 cut 10
+fx return13 bass 16 cut 10
+fx return13 bass 16 vol 62
+fx return13 kick 1 drop 32 3
+fx return13 kick 1 cut 11
+fx return13 kick 4 drop 32 3
+fx return13 kick 4 cut 11
+fx return13 kick 4 vol 81
+fx return13 kick 7 drop 32 3
+fx return13 kick 7 cut 11
+fx return13 kick 9 drop 32 3
+fx return13 kick 9 cut 11
+fx return13 kick 12 drop 32 3
+fx return13 kick 12 cut 11
+fx return13 kick 12 vol 81
+fx return13 snare 5 drop 13 2
+fx return13 snare 5 cut 9
+fx return13 snare 13 drop 13 2
+fx return13 snare 13 cut 9
+fx return13 hat 1 cut 2
+fx return13 hat 3 cut 2
+fx return13 hat 5 vol 96
+fx return13 hat 5 cut 7
+fx return13 hat 7 cut 5
+fx return13 hat 9 cut 2
+fx return13 hat 11 cut 2
+fx return13 hat 13 vol 96
+fx return13 hat 13 cut 7
+fx return13 hat 15 cut 5
+fx return13 spark 5 cut 5
+fx return13 spark 5 delay 1
+fx return13 spark 8 cut 5
+fx return13 spark 8 delay 1
+fx return13 spark 13 cut 5
+fx return13 spark 13 delay 1
+fx return13 spark 16 cut 5
+fx return13 spark 16 delay 1
+
+pattern return14
+lead D5 . F#5 A5 . B5 . A5 . F#5 . E5 D5 . C#5 -
+bass D3 . D2 . . D3 A2 . . D2 . D2 . . A2 .
+left . F#3 . . F#3 . . F#3 . . F#3 . . F#3 . .
+right . A3 . . A3 . . A3 . . A3 . . A3 . .
+kick G4 . G4 . . . G4 . . G4 . G4 . . G4 .
+snare . . . . G4 . . F4 . . . . G4 . . .
+spark . . . . D4 . . A4 . . . . F#4 . . A4
+hat C5 . C5 C5 C4 . C5 C4 C5 . C5 C5 C4 . C5 C5
+end
+fx return14 lead 3 cut 4
+fx return14 lead 4 cut 4
+fx return14 lead 15 cut 4
+fx return14 left 2 cut 7
+fx return14 right 2 cut 7
+fx return14 left 5 cut 7
+fx return14 right 5 cut 7
+fx return14 left 8 cut 7
+fx return14 right 8 cut 7
+fx return14 left 11 cut 7
+fx return14 right 11 cut 7
+fx return14 left 14 cut 7
+fx return14 right 14 cut 7
+fx return14 bass 1 glide D2 4
+fx return14 bass 1 cut 10
+fx return14 bass 3 cut 10
+fx return14 bass 6 cut 10
+fx return14 bass 6 vol 62
+fx return14 bass 7 cut 10
+fx return14 bass 10 cut 10
+fx return14 bass 12 cut 10
+fx return14 bass 15 cut 10
+fx return14 kick 1 drop 32 3
+fx return14 kick 1 cut 11
+fx return14 kick 3 drop 32 3
+fx return14 kick 3 cut 11
+fx return14 kick 7 drop 32 3
+fx return14 kick 7 cut 11
+fx return14 kick 10 drop 32 3
+fx return14 kick 10 cut 11
+fx return14 kick 12 drop 32 3
+fx return14 kick 12 cut 11
+fx return14 kick 12 vol 81
+fx return14 kick 15 drop 32 3
+fx return14 kick 15 cut 11
+fx return14 snare 5 drop 13 2
+fx return14 snare 5 cut 9
+fx return14 snare 13 drop 13 2
+fx return14 snare 13 cut 9
+fx return14 snare 8 drop 13 2
+fx return14 snare 8 vol 36
+fx return14 snare 8 cut 5
+fx return14 hat 1 cut 2
+fx return14 hat 3 cut 2
+fx return14 hat 4 cut 2
+fx return14 hat 4 vol 60
+fx return14 hat 5 vol 96
+fx return14 hat 5 cut 7
+fx return14 hat 7 cut 5
+fx return14 hat 8 vol 77
+fx return14 hat 8 cut 3
+fx return14 hat 9 cut 2
+fx return14 hat 11 cut 2
+fx return14 hat 12 cut 2
+fx return14 hat 12 vol 60
+fx return14 hat 13 vol 96
+fx return14 hat 13 cut 7
+fx return14 hat 15 cut 5
+fx return14 hat 16 cut 2
+fx return14 hat 16 vol 60
+fx return14 spark 5 cut 5
+fx return14 spark 5 delay 1
+fx return14 spark 8 cut 5
+fx return14 spark 8 delay 1
+fx return14 spark 13 cut 5
+fx return14 spark 13 delay 1
+fx return14 spark 16 cut 5
+fx return14 spark 16 delay 1
+
+pattern return15
+lead B4 . . - . B4 E5 B4 . Ab5 . . - F#5 . E5
+bass E2 . E3 E2 . . E2 . B2 . E3 E2 . . D3 E3
+left . . Ab3 . . . Ab3 . . . . Ab3 . . Ab3 .
+right . . B3 . . . B3 . . . . B3 . . B3 .
+kick G4 . . G4 . . . G4 . . G4 G4 . . . .
+snare . . . . G4 . . . . . . . G4 . . .
+spark . . . . E4 . . B4 . . . . Ab4 . . B4
+hat C5 . C5 . C4 . C5 . C5 . C5 . C4 . C5 .
+end
+fx return15 lead 1 glide E5 5
+fx return15 lead 6 cut 4
+fx return15 lead 7 cut 4
+fx return15 lead 8 cut 4
+fx return15 lead 10 vib 24 10
+fx return15 left 3 cut 7
+fx return15 right 3 cut 7
+fx return15 left 7 cut 7
+fx return15 right 7 cut 7
+fx return15 left 12 cut 7
+fx return15 right 12 cut 7
+fx return15 left 15 cut 7
+fx return15 right 15 cut 7
+fx return15 bass 1 cut 10
+fx return15 bass 3 cut 10
+fx return15 bass 3 vol 62
+fx return15 bass 4 cut 10
+fx return15 bass 7 cut 10
+fx return15 bass 9 cut 10
+fx return15 bass 11 cut 10
+fx return15 bass 11 vol 62
+fx return15 bass 12 cut 10
+fx return15 bass 15 cut 10
+fx return15 bass 16 cut 10
+fx return15 bass 16 vol 62
+fx return15 kick 1 drop 32 3
+fx return15 kick 1 cut 11
+fx return15 kick 4 drop 32 3
+fx return15 kick 4 cut 11
+fx return15 kick 4 vol 81
+fx return15 kick 8 drop 32 3
+fx return15 kick 8 cut 11
+fx return15 kick 8 vol 81
+fx return15 kick 11 drop 32 3
+fx return15 kick 11 cut 11
+fx return15 kick 12 drop 32 3
+fx return15 kick 12 cut 11
+fx return15 kick 12 vol 81
+fx return15 snare 5 drop 13 2
+fx return15 snare 5 cut 9
+fx return15 snare 13 drop 13 2
+fx return15 snare 13 cut 9
+fx return15 hat 1 cut 2
+fx return15 hat 3 cut 2
+fx return15 hat 5 vol 96
+fx return15 hat 5 cut 7
+fx return15 hat 7 cut 5
+fx return15 hat 9 cut 2
+fx return15 hat 11 cut 2
+fx return15 hat 13 vol 96
+fx return15 hat 13 cut 7
+fx return15 hat 15 cut 5
+fx return15 spark 5 cut 5
+fx return15 spark 5 delay 1
+fx return15 spark 8 cut 5
+fx return15 spark 8 delay 1
+fx return15 spark 13 cut 5
+fx return15 spark 13 delay 1
+fx return15 spark 16 cut 5
+fx return15 spark 16 delay 1
+
+pattern return16
+lead C#5 . . - . F5 C#5 . Ab4 . B4 C#5 . E5 F5 Ab5
+bass C#2 . C#2 . . C#3 Ab2 . . C#2 . C#2 . C#3 . Ab2
+left F3 . . F3 . . F3 . F3 . . . . . . .
+right Ab3 . . Ab3 . . Ab3 . Ab3 . . . . . . .
+kick G4 . . . . . G4 . G4 . G4 . . . . .
+snare . . . . G4 . . F4 . . F4 . G4 . D4 F4
+spark . . . . C#4 . . Ab4 . . . . F4 . . Ab4
+hat C5 . C5 C5 C4 . C5 C4 C5 . C4 C5 C4 . C4 C4
+end
+fx return16 lead 1 glide Ab5 5
+fx return16 lead 6 cut 4
+fx return16 lead 7 cut 4
+fx return16 lead 9 cut 4
+fx return16 lead 11 cut 4
+fx return16 lead 12 cut 4
+fx return16 lead 14 cut 4
+fx return16 lead 15 cut 4
+fx return16 lead 16 cut 4
+fx return16 left 1 cut 7
+fx return16 right 1 cut 7
+fx return16 left 4 cut 7
+fx return16 right 4 cut 7
+fx return16 left 7 cut 7
+fx return16 right 7 cut 7
+fx return16 left 9 cut 7
+fx return16 right 9 cut 7
+fx return16 bass 1 cut 10
+fx return16 bass 3 cut 10
+fx return16 bass 6 cut 10
+fx return16 bass 6 vol 62
+fx return16 bass 7 cut 10
+fx return16 bass 10 cut 10
+fx return16 bass 12 cut 10
+fx return16 bass 14 cut 10
+fx return16 bass 14 vol 62
+fx return16 bass 16 cut 10
+fx return16 kick 1 drop 32 3
+fx return16 kick 1 cut 11
+fx return16 kick 7 drop 32 3
+fx return16 kick 7 cut 11
+fx return16 kick 9 drop 32 3
+fx return16 kick 9 cut 11
+fx return16 kick 11 drop 32 3
+fx return16 kick 11 cut 11
+fx return16 snare 5 drop 13 2
+fx return16 snare 5 cut 9
+fx return16 snare 13 drop 13 2
+fx return16 snare 13 cut 9
+fx return16 snare 8 drop 13 2
+fx return16 snare 8 vol 63
+fx return16 snare 8 cut 5
+fx return16 snare 11 drop 13 2
+fx return16 snare 11 vol 63
+fx return16 snare 11 cut 5
+fx return16 snare 15 drop 13 2
+fx return16 snare 15 vol 63
+fx return16 snare 15 cut 5
+fx return16 snare 16 drop 13 2
+fx return16 snare 16 vol 63
+fx return16 snare 16 retrig 3 1
+fx return16 snare 16 cut 5
+fx return16 hat 1 cut 2
+fx return16 hat 3 cut 2
+fx return16 hat 4 cut 2
+fx return16 hat 4 vol 60
+fx return16 hat 5 vol 96
+fx return16 hat 5 cut 7
+fx return16 hat 7 cut 5
+fx return16 hat 8 vol 77
+fx return16 hat 8 cut 3
+fx return16 hat 9 cut 2
+fx return16 hat 11 vol 77
+fx return16 hat 11 cut 3
+fx return16 hat 12 cut 2
+fx return16 hat 12 vol 60
+fx return16 hat 13 vol 96
+fx return16 hat 13 cut 7
+fx return16 hat 15 vol 77
+fx return16 hat 15 cut 3
+fx return16 hat 16 vol 77
+fx return16 hat 16 cut 3
+fx return16 spark 5 cut 5
+fx return16 spark 5 delay 1
+fx return16 spark 8 cut 5
+fx return16 spark 8 delay 1
+fx return16 spark 13 cut 5
+fx return16 spark 13 delay 1
+fx return16 spark 16 cut 5
+fx return16 spark 16 delay 1
+
+play drive01 drive02 drive03 drive04 swerve05 swerve06 swerve07 swerve08 float09 float10 float11 float12 return13 return14 return15 return16
+
+sfx nitro pulse 100 7 23
+A3 A4 E5 A5 B5 C#6 E6 A6 -
+end

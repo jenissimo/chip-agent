@@ -1,0 +1,104 @@
+// Overpass · original 16-bit street-race loop and a lane-change SFX.
+chip genesis ntsc
+tempo 132
+rows 16
+route bass fm1
+route lead fm2
+route chord fm3
+route counter fm4
+route square psg1
+route shimmer psg2
+route hats noise
+route kick fm5
+sfxroute shift fm6
+
+fm bass 4 4 lr 0 0
+op bass 1 2 27 31 15 0 4 12 0 0 0
+op bass 2 1 9 31 12 0 3 12 0 0 0
+op bass 3 1 26 31 18 0 4 12 0 0 0
+op bass 4 1 6 31 9 0 3 12 0 0 0
+fm lead 5 2 lr 0 2
+op lead 1 2 30 31 13 0 6 10 0 0 0
+op lead 2 3 21 31 11 2 8 10 0 0 0
+op lead 3 2 16 31 10 2 6 10 0 0 0
+op lead 4 1 5 31 9 1 4 10 0 0 0
+fm chord 7 1 lr 0 0
+op chord 1 1 14 22 12 0 5 9 0 0 0
+op chord 2 2 19 22 11 0 5 9 0 0 0
+op chord 3 3 17 24 13 0 6 9 0 0 0
+op chord 4 4 23 25 12 0 7 9 0 0 0
+fm counter 3 2 r 0 1
+op counter 1 3 64 29 9 0 8 6 0 1 0
+op counter 2 1 44 25 8 0 7 7 0 1 0
+op counter 3 1 28 21 8 0 7 7 0 1 0
+op counter 4 1 8 27 9 0 8 6 0 1 0
+fm kick 4 6 lr 0 0
+op kick 1 7 14 31 24 16 15 15 0 0 0
+op kick 2 1 12 31 21 16 15 15 0 0 0
+op kick 3 1 16 31 18 12 15 15 0 0 0
+op kick 4 1 0 31 13 12 15 15 0 0 0
+fm shift 6 2 lr 0 3
+op shift 1 2 56 31 14 0 8 5 0 1 0
+op shift 2 3 48 31 12 0 8 5 0 1 0
+op shift 3 1 30 31 10 0 7 6 0 1 0
+op shift 4 1 0 31 8 0 7 7 0 1 0
+raw 1 0x22 0x0b
+
+voice bass saw 79
+voice lead triangle 70
+voice chord triangle 42
+voice counter saw 55
+voice square pulse 62
+voice shimmer pulse 46
+voice hats noise 64
+voice kick saw 91
+
+pattern east
+bass E2 - E3 E2 - B1 . E2 C2 - C3 C2 - D2 . -
+lead B4 . D5 E5 . - B4 - G4 . A4 B4 . . - .
+chord E3 . . . . . . . C3 . . . D3 . . .
+counter . . G4 . . . F#4 . . . E4 . . . D4 .
+square E5 . B4 . E5 . B4 . C5 . G4 . D5 . A4 .
+shimmer . B5 . . . A5 . . . G5 . . . F#5 . .
+hats - . C5 - C3 - C5 - - C6 C5 - C3 - C5 -
+kick A1 - - A1 - . A1 - A1 - - . A1 - - .
+end
+
+pattern west
+bass C2 - C3 C2 - G1 . C2 A1 - A2 A1 - B1 . -
+lead G4 . B4 C5 . - G4 - E4 . F#4 G4 . . - .
+chord C3 . . . . . . . A2 . . . B2 . . .
+counter . . E4 . . . D4 . . . C4 . . . B3 .
+square C5 . G4 . C5 . G4 . A4 . E4 . B4 . F#4 .
+shimmer . G5 . . . F#5 . . . E5 . . . D5 . .
+hats - . C5 - C3 - C5 - - C6 C5 - C3 - C5 -
+kick A1 - - A1 - . A1 - A1 - - . A1 - - .
+end
+
+pattern tunnel
+bass G2 - G3 G2 - D2 . G2 D2 - D3 D2 - A2 . -
+lead D5 . G5 A5 . - G5 - F#5 . E5 D5 . B4 A4 -
+chord G3 . . - B3 . . - D3 . . - A3 . . -
+counter B4 . - . D5 . - . A4 . - . F#4 . - .
+square B4 - D5 - G5 - D5 - A4 - D5 - F#5 - D5 -
+shimmer . D6 - . . B5 - . . A5 - . . F#5 - .
+hats - . C5 - C3 - C5 - - C6 C5 - C3 - C5 -
+kick A1 - - A1 - . A1 - A1 - - . A1 - - .
+end
+
+pattern exit
+bass A1 - A2 A1 - E2 . A2 B1 - B2 B1 - F#2 B1 D#2
+lead E5 . C5 . - A4 C5 E5 D#5 . F#5 . B4 . - .
+chord A3 . . - C4 . . - B3 . . - F#3 . . -
+counter . . E4 . . . A4 . . . B4 . D#5 - F#5 -
+square E5 - E4 - A4 - C5 - D#5 - B4 - F#4 - D#4 -
+shimmer . A5 . - . G5 . - . F#5 . - . B5 . -
+hats - . C5 - C3 - C5 - - C6 C5 - C3 C4 C5 -
+kick A1 - - A1 - . A1 - A1 - A1 - A1 - A1 -
+end
+
+play east west tunnel exit
+
+sfx shift saw 65 3 36
+E4 B4 E5 . B5 -
+end

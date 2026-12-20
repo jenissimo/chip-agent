@@ -1,0 +1,52 @@
+// Breakwater · D minor, 3 voices. The high chime borrows the noise lane.
+chip sid 8580 pal
+tempo 120
+rows 16
+voice keel saw 100
+voice beacon pulse 84
+voice spray noise 32
+// pulse width, attack, decay, sustain, release, sync/ring bits
+sid keel 2048 1 7 10 5 0
+sid beacon 1420 2 5 4 4 0
+sid spray 2048 0 4 0 1 0
+sid buoy 2048 1 4 7 3 0
+// order row, cutoff, resonance, routes, modes, master
+filter 1 155 7 3 1 11
+filter 5 228 7 3 1 11
+filter 9 330 7 3 1 11
+filter 13 490 7 3 1 11
+filter 17 680 7 3 1 11
+filter 21 900 7 3 1 11
+filter 25 1120 7 3 1 11
+filter 29 1350 7 3 1 11
+filter 33 1500 5 3 1 11
+filter 41 1200 5 3 1 11
+filter 49 750 5 3 1 11
+filter 57 450 5 3 1 11
+filter 61 240 6 3 1 11
+
+pattern swell
+keel D2 . - D3 . - A2 - D2 . F2 - A2 . C3 -
+beacon D4 F4 A4 D5 - A4 F4 - E5 . D5 - A4 F4 E4 -
+spray - . C6 - G4 - E6 - - . C6 - G4 - D6?65 -
+end
+pattern crest
+keel Bb1 . - Bb2 . - F2 - Bb1 . D2 - F2 . A2 -
+beacon D4 F4 Bb4 D5 - F5 D5 - C5 . Bb4 - F4 A4 C5 -
+spray - . C6 - G4 - E6 - - . C6 - G4 - D6 -
+end
+pattern drift
+keel F2 . - F3 . - C3 - F2 . A2 - C3 . E3 -
+beacon A4 C5 F5 A5 - G5 F5 - E5 . C5 - A4 C5 D5 -
+spray - . C6 - G4 - E6 - - . C6 - G4 - D6?65 -
+end
+pattern home
+keel C2 . - C3 . - G2 - A1 . E2 - A2 . C#3 -
+beacon E4 G4 C5 E5 - D5 C5 - C#5 . A4 - G4 E4 C#4 -
+spray - . C6 - G4 - E6 - - . C6 - G4 - G4 -
+end
+play swell crest drift home
+
+sfx buoy triangle 78 4 60
+D5 A5 D6 . A5 -
+end

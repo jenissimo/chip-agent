@@ -1,0 +1,103 @@
+// Glass Circuit · bright 8580 demoscene flight, original composition.
+chip sid 8580 pal
+tempo 148
+rows 16
+voice floor saw 92
+voice prism pulse 84
+voice star triangle 72
+sid floor 2048 1 6 9 4 0
+sid prism 1120 1 3 7 3 1
+sid star 1900 0 4 8 4 2
+sid zap 1400 1 3 7 3 0
+filter 1 420 4 3 1 13
+filter 33 680 5 3 1 13
+filter 65 980 6 3 1 14
+filter 129 1420 7 3 1 14
+filter 193 480 5 3 1 13
+filter 225 1220 7 3 1 14
+
+pattern boot
+floor E2 . B1 . E2 . B1 . C2 . G1 . D2 . A1 .
+prism E5 B5 G#5 B5 E6 B5 G#5 B5 C6 G5 E5 G5 D6 A5 F#5 A5
+star . . B4 . . E5 . . . . G4 . . A4 . .
+end
+pattern glide
+floor E2 . B1 . E2 . B1 . A1 . E2 . B1 . E2 .
+prism B5 G#5 E5 G#5 B5 E6 B5 G#5 A5 E5 C#5 E5 G#5 B5 E6 B5
+star E5 . . . B4 . . . C#5 . . . B4 . . .
+end
+pattern blue
+floor C2 . G1 . C2 . G1 . D2 . A1 . B1 . F#1 .
+prism G5 E5 C5 E5 G5 C6 G5 E5 A5 F#5 D5 F#5 B5 F#5 D5 F#5
+star . C5 . . . . E5 . . D5 . . . B4 . .
+end
+pattern lift
+floor A1 . E2 . A2 . E2 . B1 . F#2 . B2 . F#2 .
+prism A5 E5 C#5 E5 A5 C#6 A5 E5 B5 F#5 D#5 F#5 B5 D#6 B5 F#5
+star E5 . . A5 . . . C#6 . . F#5 . . B5 . .
+end
+pattern mirror
+floor C2 . G1 . C2 . G1 . A1 . E2 . A2 . E2 .
+prism C6 G5 E5 G5 C6 E6 C6 G5 A5 E5 C5 E5 A5 C6 A5 E5
+star . . G4 . C5 . . . . E5 . . A4 . . .
+end
+pattern spark
+floor D2 . A1 . D2 . A1 . E2 . B1 . F#2 . C#2 .
+prism D5 A4 F#4 A4 D5 F#5 D5 A4 E5 B4 G#4 B4 F#5 C#5 A4 C#5
+star A4 . . . D5 . . . B4 . . . F#5 . . .
+end
+pattern cable
+floor E2 . B1 . G#1 . B1 . C#2 . G#1 . A1 . E2 .
+prism E5 B4 G#4 B4 E5 G#5 E5 B4 C#5 G#4 E4 G#4 A4 E4 C#5 E4
+star . E5 . . B4 . . . G#4 . . . C#5 . . .
+end
+pattern beam
+floor F#2 . C#2 . F#2 . C#2 . A1 . E2 . B1 . F#2 .
+prism F#4 C#5 A4 C#5 F#5 A5 F#5 C#5 E5 B4 G#4 B4 F#4 C#5 A4 C#5
+star C#5 . . F#5 . . . A5 . . E5 . . B4 . .
+end
+pattern pulse
+floor E2 . E3 B2 . E3 . B2 C3 . C2 G2 . D3 . A2
+prism E5 B4 G#4 - B4 G#5 E5 - C5 G4 E4 - G4 D5 A4 -
+star E5 . B5 . E6 . B5 . C6 . G5 . D6 . A5 .
+end
+pattern chase
+floor A1 . A2 E2 . A2 . E2 B2 . B1 F#2 . B2 . F#2
+prism A4 E4 C#5 - A5 E5 C#5 - B4 F#4 D#5 - B5 F#5 D#5 -
+star A4 . E5 . A5 . E5 . B4 . F#5 . B5 . F#5 .
+end
+pattern comet
+floor C2 . C3 G2 . C3 . G2 D3 . D2 A2 . D3 . A2
+prism C5 G4 E5 - C6 G5 E5 - D5 A4 F#5 - D6 A5 F#5 -
+star C5 . G5 . C6 . G5 . D5 . A5 . D6 . A5 .
+end
+pattern orbit
+floor E2 . B1 . E2 . B1 . D2 . A1 . C2 . G1 .
+prism E5 G#5 B5 - B5 G#5 E5 - D5 F#5 A5 - A5 F#5 D5 -
+star E5 . B5 . E6 . B5 . D5 . A5 . C5 . G5 .
+end
+pattern cache
+floor F#2 . C#2 . D2 . A1 . E2 . B1 . C#2 . G#1 .
+prism F#5 C#5 A4 C#5 D5 A4 F#4 A4 E5 B4 G#4 B4 C#5 G#4 E4 G#4
+star F#5 . C#5 . D5 . A4 . E5 . B4 . C#5 . G#4 .
+end
+pattern glow
+floor A1 . E2 . C2 . G1 . D2 . A1 . B1 . F#1 .
+prism A5 E5 C#5 E5 C5 G4 E4 G4 D5 A4 F#4 A4 B4 F#4 D4 F#4
+star A5 . E5 . C5 . G4 . D5 . A4 . B4 . F#4 .
+end
+pattern stack
+floor E2 . B1 . E2 . B1 . A1 . E2 . C2 . G1 .
+prism E5 B4 G#4 B4 E5 G#5 B5 E6 A5 E5 C#5 E5 C5 G4 E4 G4
+star E5 . B5 . E6 . B5 . A5 . E5 . C5 . G4 .
+end
+pattern land
+floor E2 . B1 . E2 . . . A1 . E2 . B1 . E2 -
+prism E5 B4 G#4 B4 E6 B5 G#5 E5 A4 C#5 E5 A5 G#5 E5 B4 -
+star E5 . B5 . E6 . . . A4 . E5 . B4 . E5 -
+end
+play boot glide blue lift mirror spark cable beam pulse chase comet orbit cache glow stack land
+
+sfx zap pulse 95 6 36
+E5 B5 E6 B6 E7 -
+end

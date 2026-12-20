@@ -1,0 +1,649 @@
+// Brass Tacks
+chip sid 6581 pal
+tempo 112
+rows 16
+voice slap saw 70
+voice horn pulse 63
+voice rim noise 70
+sid slap 1550 0 4 12 2 0
+sid horn 1020 0 3 9 2 0
+sid rim 2048 0 4 4 0 0
+sid tip 850 0 3 4 1 0
+filter 1 820 4 0 1 14
+filter 49 740 6 4 1 14
+filter 53 1540 6 4 1 14
+filter 57 1070 6 0 1 14
+filter 113 740 6 4 1 14
+filter 117 1540 6 4 1 14
+filter 121 1070 6 0 1 14
+filter 129 320 13 1 1 14
+filter 133 730 13 1 1 14
+filter 137 420 13 1 1 14
+filter 141 810 13 1 1 14
+filter 145 420 12 1 1 14
+filter 149 850 12 1 1 14
+filter 153 1120 12 1 1 14
+filter 157 760 12 1 1 14
+filter 161 760 10 1 1 14
+filter 165 470 10 1 1 14
+filter 169 1070 10 1 1 14
+filter 173 1350 10 1 1 14
+filter 177 1040 5 4 1 14
+filter 181 1470 5 4 1 14
+filter 185 1590 5 0 1 14
+filter 241 740 6 4 1 14
+filter 245 1540 6 4 1 14
+filter 249 1070 6 0 1 14
+
+pattern A1
+slap E4 F2 - C3 A4 F2 E4 F2 . - Eb3 E4 A4 F2 - E2
+horn - . C5 Eb5 . - . Ab5 G5 F5 - C5 . Bb4 - .
+rim C3 . A7 A7 D5 . A7 C3 A7 . A7 G4 D5 . A7 F7
+end
+fx A1 slap 1 wave triangle
+fx A1 slap 1 vol 100
+fx A1 slap 1 drop 31 3
+fx A1 rim 1 cut 1
+fx A1 rim 3 cut 1
+fx A1 rim 4 cut 1
+fx A1 slap 5 wave triangle
+fx A1 slap 5 vol 100
+fx A1 slap 5 drop 16 2
+fx A1 rim 5 cut 5
+fx A1 slap 7 wave triangle
+fx A1 slap 7 vol 100
+fx A1 slap 7 drop 31 3
+fx A1 rim 7 cut 1
+fx A1 rim 8 cut 1
+fx A1 rim 9 cut 1
+fx A1 rim 11 cut 1
+fx A1 slap 12 wave triangle
+fx A1 slap 12 vol 100
+fx A1 slap 12 drop 31 3
+fx A1 rim 12 cut 2
+fx A1 slap 13 wave triangle
+fx A1 slap 13 vol 100
+fx A1 slap 13 drop 16 2
+fx A1 rim 13 cut 5
+fx A1 rim 15 cut 1
+fx A1 rim 16 delay 1
+fx A1 rim 16 cut 2
+fx A1 slap 4 cut 3
+fx A1 slap 6 cut 3
+fx A1 slap 11 cut 3
+fx A1 horn 3 cut 3
+fx A1 horn 4 glide F5 5
+fx A1 horn 8 cut 3
+fx A1 horn 10 cut 3
+fx A1 horn 12 cut 3
+fx A1 horn 14 glide C5 5
+
+pattern A2
+slap E4 F2 . F3 A4 C3 E4 F2 - Eb2 E4 Bb1 A4 C2 Eb2 E2
+horn - . C5 Eb5 . - . Ab5 G5 . Eb5 C5 - . F4 -
+rim C3 . A7 F7 D5 . C3 . A7 . C3 A7 D5 . G4 F7
+end
+fx A2 slap 1 wave triangle
+fx A2 slap 1 vol 100
+fx A2 slap 1 drop 31 3
+fx A2 rim 1 cut 1
+fx A2 rim 3 cut 1
+fx A2 rim 4 delay 1
+fx A2 rim 4 cut 2
+fx A2 slap 5 wave triangle
+fx A2 slap 5 vol 100
+fx A2 slap 5 drop 16 2
+fx A2 rim 5 cut 5
+fx A2 slap 7 wave triangle
+fx A2 slap 7 vol 100
+fx A2 slap 7 drop 31 3
+fx A2 rim 7 cut 1
+fx A2 rim 9 cut 1
+fx A2 slap 11 wave triangle
+fx A2 slap 11 vol 100
+fx A2 slap 11 drop 31 3
+fx A2 rim 11 cut 1
+fx A2 rim 12 cut 1
+fx A2 slap 13 wave triangle
+fx A2 slap 13 vol 100
+fx A2 slap 13 drop 16 2
+fx A2 rim 13 cut 5
+fx A2 rim 15 cut 2
+fx A2 rim 16 delay 1
+fx A2 rim 16 cut 2
+fx A2 slap 4 cut 3
+fx A2 slap 10 cut 3
+fx A2 slap 14 cut 3
+fx A2 horn 3 cut 3
+fx A2 horn 4 glide F5 5
+fx A2 horn 8 cut 3
+fx A2 horn 15 arp 3 7
+
+pattern A3
+slap E4 Bb1 - Bb2 A4 D2 E4 F2 Bb2 - Ab2 E4 A4 F2 - Ab1
+horn D5 . - Ab5 . F5 D5 C5 Bb4 . . - Ab4 Bb4 D5 -
+rim C3 . A7 . D5 . A7 C3 D7 . A7 C3 D5 . A7 F7
+end
+fx A3 slap 1 wave triangle
+fx A3 slap 1 vol 100
+fx A3 slap 1 drop 31 3
+fx A3 rim 1 cut 1
+fx A3 rim 3 cut 1
+fx A3 slap 5 wave triangle
+fx A3 slap 5 vol 100
+fx A3 slap 5 drop 16 2
+fx A3 rim 5 cut 5
+fx A3 slap 7 wave triangle
+fx A3 slap 7 vol 100
+fx A3 slap 7 drop 31 3
+fx A3 rim 7 cut 1
+fx A3 rim 8 cut 1
+fx A3 rim 9 cut 3
+fx A3 rim 11 cut 1
+fx A3 slap 12 wave triangle
+fx A3 slap 12 vol 100
+fx A3 slap 12 drop 31 3
+fx A3 rim 12 cut 1
+fx A3 slap 13 wave triangle
+fx A3 slap 13 vol 100
+fx A3 slap 13 drop 16 2
+fx A3 rim 13 cut 5
+fx A3 rim 15 cut 1
+fx A3 rim 16 delay 1
+fx A3 rim 16 cut 2
+fx A3 slap 4 cut 3
+fx A3 slap 11 cut 3
+fx A3 horn 1 glide F5 5
+fx A3 horn 4 cut 3
+fx A3 horn 6 cut 3
+fx A3 horn 9 vib 26 9
+
+pattern A4
+slap E4 C2 - G2 A4 C3 E4 C2 Eb2 E2 F2 - G4 - D4 E4
+horn C5 . Eb5 - . G5 C5 - Bb4 . - . . . G4 C5
+rim C3 . A7 C3 D5 . A7 F7 A7 . D7 G4 D5 . G4 G5
+end
+fx A4 slap 1 wave triangle
+fx A4 slap 1 vol 100
+fx A4 slap 1 drop 31 3
+fx A4 rim 1 cut 1
+fx A4 rim 3 cut 1
+fx A4 rim 4 cut 1
+fx A4 slap 5 wave triangle
+fx A4 slap 5 vol 100
+fx A4 slap 5 drop 16 2
+fx A4 rim 5 cut 5
+fx A4 slap 7 wave triangle
+fx A4 slap 7 vol 100
+fx A4 slap 7 drop 31 3
+fx A4 rim 7 cut 1
+fx A4 rim 8 delay 1
+fx A4 rim 8 cut 2
+fx A4 rim 9 cut 1
+fx A4 rim 11 cut 3
+fx A4 rim 12 cut 2
+fx A4 slap 13 wave triangle
+fx A4 slap 13 vol 100
+fx A4 slap 13 drop 18 4
+fx A4 rim 13 cut 5
+fx A4 slap 15 wave triangle
+fx A4 slap 15 vol 100
+fx A4 slap 15 drop 20 4
+fx A4 rim 15 cut 2
+fx A4 slap 16 wave triangle
+fx A4 slap 16 vol 100
+fx A4 slap 16 drop 31 3
+fx A4 rim 16 retrig 2 1
+fx A4 rim 16 cut 4
+fx A4 slap 2 cut 3
+fx A4 slap 6 cut 3
+fx A4 horn 3 glide E5 5
+fx A4 horn 6 cut 3
+fx A4 horn 7 cut 3
+fx A4 horn 9 arp 4 7
+
+pattern B1
+slap E4 Ab1 . Eb2 A4 Ab2 - G2 E4 F2 . C3 A4 F2 E4 G2
+horn Ab4 . . - C5 Eb5 F5 . - . Ab5 G5 F5 . - .
+rim C3 . A7 A7 D5 . F7 A7 C3 . D7 . D5 . C3 A7
+end
+fx B1 slap 1 wave triangle
+fx B1 slap 1 vol 100
+fx B1 slap 1 drop 31 3
+fx B1 rim 1 cut 1
+fx B1 rim 3 cut 1
+fx B1 rim 4 cut 1
+fx B1 slap 5 wave triangle
+fx B1 slap 5 vol 100
+fx B1 slap 5 drop 16 2
+fx B1 rim 5 cut 5
+fx B1 rim 7 delay 1
+fx B1 rim 7 cut 2
+fx B1 rim 8 cut 1
+fx B1 slap 9 wave triangle
+fx B1 slap 9 vol 100
+fx B1 slap 9 drop 31 3
+fx B1 rim 9 cut 1
+fx B1 rim 11 cut 3
+fx B1 slap 13 wave triangle
+fx B1 slap 13 vol 100
+fx B1 slap 13 drop 16 2
+fx B1 rim 13 cut 5
+fx B1 slap 15 wave triangle
+fx B1 slap 15 vol 100
+fx B1 slap 15 drop 31 3
+fx B1 rim 15 cut 1
+fx B1 rim 16 cut 1
+fx B1 slap 12 cut 3
+fx B1 horn 1 arp 4 7
+fx B1 horn 7 glide G5 5
+fx B1 horn 13 vib 26 9
+
+pattern B2
+slap E4 Bb1 . F2 A4 D2 E4 Bb1 - D2 F2 Bb2 A4 A2 Ab2 -
+horn F5 . - D5 - . F5 G5 Ab5 . . . - . D5 .
+rim C3 . A7 F7 D5 . C3 . A7 . A7 A7 F5 . A7 F7
+end
+fx B2 slap 1 wave triangle
+fx B2 slap 1 vol 100
+fx B2 slap 1 drop 31 3
+fx B2 rim 1 cut 1
+fx B2 rim 3 cut 1
+fx B2 rim 4 delay 1
+fx B2 rim 4 cut 2
+fx B2 slap 5 wave triangle
+fx B2 slap 5 vol 100
+fx B2 slap 5 drop 16 2
+fx B2 rim 5 cut 5
+fx B2 slap 7 wave triangle
+fx B2 slap 7 vol 100
+fx B2 slap 7 drop 31 3
+fx B2 rim 7 cut 1
+fx B2 rim 9 cut 1
+fx B2 rim 11 cut 1
+fx B2 rim 12 cut 1
+fx B2 slap 13 wave triangle
+fx B2 slap 13 vol 100
+fx B2 slap 13 drop 16 2
+fx B2 rim 13 retrig 2 2
+fx B2 rim 13 cut 5
+fx B2 rim 15 cut 1
+fx B2 rim 16 delay 1
+fx B2 rim 16 cut 2
+fx B2 horn 1 cut 3
+fx B2 horn 4 cut 3
+fx B2 horn 9 glide C6 10
+fx B2 horn 15 cut 3
+
+pattern B3
+slap E4 Ab1 . Eb2 A4 C2 - E4 F2 . - F3 A4 Eb2 C2 Eb2
+horn Ab4 . - . . C5 Eb5 F5 C6 . Bb5 Ab5 G5 . C5 .
+rim C3 . A7 . D5 . A7 G4 . D7 A7 A7 D5 . A7 F7
+end
+fx B3 slap 1 wave triangle
+fx B3 slap 1 vol 100
+fx B3 slap 1 drop 31 3
+fx B3 rim 1 cut 1
+fx B3 rim 3 cut 1
+fx B3 slap 5 wave triangle
+fx B3 slap 5 vol 100
+fx B3 slap 5 drop 16 2
+fx B3 rim 5 cut 5
+fx B3 rim 7 cut 1
+fx B3 slap 8 wave triangle
+fx B3 slap 8 vol 100
+fx B3 slap 8 drop 31 3
+fx B3 rim 8 cut 2
+fx B3 rim 10 cut 3
+fx B3 rim 11 cut 1
+fx B3 rim 12 cut 1
+fx B3 slap 13 wave triangle
+fx B3 slap 13 vol 100
+fx B3 slap 13 drop 16 2
+fx B3 rim 13 cut 5
+fx B3 rim 15 cut 1
+fx B3 rim 16 delay 1
+fx B3 rim 16 cut 2
+fx B3 slap 6 cut 3
+fx B3 slap 12 cut 3
+fx B3 horn 1 arp 4 7
+fx B3 horn 13 glide F5 5
+fx B3 horn 15 cut 3
+
+pattern B4
+slap E4 Db2 - Ab2 A4 C2 E4 C3 . Bb2 G2 E2 G4 G4 D4 -
+horn F5 . . - . E5 . . C5 - . G4 C5 - . .
+rim C3 . A7 A7 D5 . A7 C3 A7 . D7 G4 D5 G4 G4 F5
+end
+fx B4 slap 1 wave triangle
+fx B4 slap 1 vol 100
+fx B4 slap 1 drop 31 3
+fx B4 rim 1 cut 1
+fx B4 rim 3 cut 1
+fx B4 rim 4 cut 1
+fx B4 slap 5 wave triangle
+fx B4 slap 5 vol 100
+fx B4 slap 5 drop 16 2
+fx B4 rim 5 cut 5
+fx B4 slap 7 wave triangle
+fx B4 slap 7 vol 100
+fx B4 slap 7 drop 31 3
+fx B4 rim 7 cut 1
+fx B4 rim 8 cut 1
+fx B4 rim 9 cut 1
+fx B4 rim 11 cut 3
+fx B4 rim 12 cut 2
+fx B4 slap 13 wave triangle
+fx B4 slap 13 vol 100
+fx B4 slap 13 drop 18 4
+fx B4 rim 13 cut 5
+fx B4 slap 14 wave triangle
+fx B4 slap 14 vol 100
+fx B4 slap 14 drop 18 4
+fx B4 rim 14 cut 2
+fx B4 slap 15 wave triangle
+fx B4 slap 15 vol 100
+fx B4 slap 15 drop 20 4
+fx B4 rim 15 cut 2
+fx B4 rim 16 retrig 2 2
+fx B4 rim 16 cut 5
+fx B4 horn 1 glide Ab5 10
+fx B4 horn 6 vib 26 9
+fx B4 horn 13 cut 3
+
+pattern C1
+slap E4 F2 . . . - F3 - E4 F2 - C2 A4 Eb2 E2 -
+horn - . . . . . . . . . Ab4 C5 . - . .
+rim C3 . . . . . F7 . C3 . D7 . D5 . . F7
+end
+fx C1 slap 1 wave triangle
+fx C1 slap 1 vol 100
+fx C1 slap 1 drop 31 3
+fx C1 rim 1 cut 1
+fx C1 rim 7 delay 1
+fx C1 rim 7 cut 2
+fx C1 slap 9 wave triangle
+fx C1 slap 9 vol 100
+fx C1 slap 9 drop 31 3
+fx C1 rim 9 cut 1
+fx C1 rim 11 cut 3
+fx C1 slap 13 wave triangle
+fx C1 slap 13 vol 100
+fx C1 slap 13 drop 16 2
+fx C1 rim 13 cut 5
+fx C1 rim 16 delay 1
+fx C1 rim 16 cut 2
+fx C1 slap 7 cut 3
+fx C1 horn 11 cut 3
+fx C1 horn 12 cut 3
+
+pattern C2
+slap E4 F2 . Eb2 A4 F2 . C3 E4 F2 . F3 - C3 Ab2 G2
+horn - . . . . . C5 Eb5 . - . . Ab4 C5 Eb5 F5
+rim C3 . . A7 D5 . . F7 C3 . G4 . . . A7 D7
+end
+fx C2 slap 1 wave triangle
+fx C2 slap 1 vol 100
+fx C2 slap 1 drop 31 3
+fx C2 rim 1 cut 1
+fx C2 rim 4 cut 1
+fx C2 slap 5 wave triangle
+fx C2 slap 5 vol 100
+fx C2 slap 5 drop 16 2
+fx C2 rim 5 cut 5
+fx C2 rim 8 delay 1
+fx C2 rim 8 cut 2
+fx C2 slap 9 wave triangle
+fx C2 slap 9 vol 100
+fx C2 slap 9 drop 31 3
+fx C2 rim 9 cut 1
+fx C2 rim 11 cut 2
+fx C2 rim 15 cut 1
+fx C2 rim 16 cut 3
+fx C2 slap 8 cut 3
+fx C2 horn 7 cut 3
+fx C2 horn 8 glide F5 5
+
+pattern C3
+slap E4 Bb1 . . . D2 F2 Ab2 E4 Bb1 . D2 A4 Bb2 - F2
+horn Ab5 . . . - . . . . D5 F5 G5 Ab5 . - .
+rim C3 . D7 . . . G4 F7 C3 . A7 F7 D5 . . A7
+end
+fx C3 slap 1 wave triangle
+fx C3 slap 1 vol 100
+fx C3 slap 1 drop 31 3
+fx C3 rim 1 cut 1
+fx C3 rim 3 cut 3
+fx C3 rim 7 cut 2
+fx C3 rim 8 delay 1
+fx C3 rim 8 cut 2
+fx C3 slap 9 wave triangle
+fx C3 slap 9 vol 100
+fx C3 slap 9 drop 31 3
+fx C3 rim 9 cut 1
+fx C3 rim 11 cut 1
+fx C3 rim 12 delay 1
+fx C3 rim 12 cut 2
+fx C3 slap 13 wave triangle
+fx C3 slap 13 vol 100
+fx C3 slap 13 drop 16 2
+fx C3 rim 13 cut 5
+fx C3 rim 16 cut 1
+fx C3 slap 14 cut 3
+fx C3 horn 1 glide G5 10
+fx C3 horn 10 cut 3
+
+pattern C4
+slap E4 C2 - G2 A4 C3 E4 C2 G4 - G4 D4 D4 E4 C2 -
+horn G5 . . . - . C5 - . . G4 - . . C5 Eb5
+rim C3 . A7 . D5 . C3 . F5 . G4 . G4 G5 C3 G4
+end
+fx C4 slap 1 wave triangle
+fx C4 slap 1 vol 100
+fx C4 slap 1 drop 31 3
+fx C4 rim 1 cut 1
+fx C4 rim 3 cut 1
+fx C4 slap 5 wave triangle
+fx C4 slap 5 vol 100
+fx C4 slap 5 drop 16 2
+fx C4 rim 5 cut 5
+fx C4 slap 7 wave triangle
+fx C4 slap 7 vol 100
+fx C4 slap 7 drop 31 3
+fx C4 rim 7 cut 1
+fx C4 slap 9 wave triangle
+fx C4 slap 9 vol 100
+fx C4 slap 9 drop 18 4
+fx C4 rim 9 retrig 2 2
+fx C4 rim 9 cut 5
+fx C4 slap 11 wave triangle
+fx C4 slap 11 vol 100
+fx C4 slap 11 drop 18 4
+fx C4 rim 11 cut 2
+fx C4 slap 12 wave triangle
+fx C4 slap 12 vol 100
+fx C4 slap 12 drop 20 4
+fx C4 slap 13 wave triangle
+fx C4 slap 13 vol 100
+fx C4 slap 13 drop 20 4
+fx C4 rim 13 cut 2
+fx C4 slap 14 wave triangle
+fx C4 slap 14 vol 100
+fx C4 slap 14 drop 31 3
+fx C4 rim 14 retrig 2 1
+fx C4 rim 14 cut 4
+fx C4 rim 15 cut 1
+fx C4 rim 16 cut 2
+fx C4 horn 1 glide E5 10
+fx C4 horn 7 retrig 2 2
+fx C4 horn 11 cut 3
+
+pattern D1
+slap E4 F2 - C3 A4 F2 E4 F2 . - Eb3 E4 A4 F2 - E2
+horn - . C5 Eb5 . - . Ab5 G5 F5 - C5 . Bb4 - .
+rim C3 . A7 A7 D5 . A7 C3 A7 . A7 G4 D5 . A7 F7
+end
+fx D1 slap 1 wave triangle
+fx D1 slap 1 vol 100
+fx D1 slap 1 drop 31 3
+fx D1 rim 1 cut 1
+fx D1 rim 3 cut 1
+fx D1 rim 4 cut 1
+fx D1 slap 5 wave triangle
+fx D1 slap 5 vol 100
+fx D1 slap 5 drop 16 2
+fx D1 rim 5 cut 5
+fx D1 slap 7 wave triangle
+fx D1 slap 7 vol 100
+fx D1 slap 7 drop 31 3
+fx D1 rim 7 cut 1
+fx D1 rim 8 cut 1
+fx D1 rim 9 cut 1
+fx D1 rim 11 cut 1
+fx D1 slap 12 wave triangle
+fx D1 slap 12 vol 100
+fx D1 slap 12 drop 31 3
+fx D1 rim 12 cut 2
+fx D1 slap 13 wave triangle
+fx D1 slap 13 vol 100
+fx D1 slap 13 drop 16 2
+fx D1 rim 13 cut 5
+fx D1 rim 15 cut 1
+fx D1 rim 16 delay 1
+fx D1 rim 16 cut 2
+fx D1 slap 4 cut 3
+fx D1 slap 6 cut 3
+fx D1 slap 11 cut 3
+fx D1 horn 3 cut 3
+fx D1 horn 4 glide F5 5
+fx D1 horn 8 cut 3
+fx D1 horn 10 cut 3
+fx D1 horn 12 cut 3
+fx D1 horn 14 glide C5 5
+
+pattern D2
+slap E4 F2 . F3 A4 C3 E4 F2 - Eb2 E4 Bb1 A4 C2 Eb2 E2
+horn - . C5 Eb5 . - . Ab5 C6 . . Bb5 Ab5 G5 F5 C5
+rim C3 . A7 F7 D5 . C3 . A7 . C3 A7 F5 . G4 F7
+end
+fx D2 slap 1 wave triangle
+fx D2 slap 1 vol 100
+fx D2 slap 1 drop 31 3
+fx D2 rim 1 cut 1
+fx D2 rim 3 cut 1
+fx D2 rim 4 delay 1
+fx D2 rim 4 cut 2
+fx D2 slap 5 wave triangle
+fx D2 slap 5 vol 100
+fx D2 slap 5 drop 16 2
+fx D2 rim 5 cut 5
+fx D2 slap 7 wave triangle
+fx D2 slap 7 vol 100
+fx D2 slap 7 drop 31 3
+fx D2 rim 7 cut 1
+fx D2 rim 9 cut 1
+fx D2 slap 11 wave triangle
+fx D2 slap 11 vol 100
+fx D2 slap 11 drop 31 3
+fx D2 rim 11 cut 1
+fx D2 rim 12 cut 1
+fx D2 slap 13 wave triangle
+fx D2 slap 13 vol 100
+fx D2 slap 13 drop 16 2
+fx D2 rim 13 retrig 2 2
+fx D2 rim 13 cut 5
+fx D2 rim 15 cut 2
+fx D2 rim 16 delay 1
+fx D2 rim 16 cut 2
+fx D2 slap 4 cut 3
+fx D2 slap 10 cut 3
+fx D2 slap 14 cut 3
+fx D2 horn 3 cut 3
+fx D2 horn 4 glide F5 5
+fx D2 horn 8 cut 3
+fx D2 horn 9 vib 26 9
+
+pattern D3
+slap E4 Bb1 - Bb2 A4 D2 E4 F2 Bb2 - Ab2 E4 A4 F2 - Ab1
+horn D5 . - Ab5 . F5 D5 C5 Bb4 . . - D5 F5 Ab5 Bb5
+rim C3 . A7 . D5 . A7 C3 D7 . A7 C3 D5 . A7 F7
+end
+fx D3 slap 1 wave triangle
+fx D3 slap 1 vol 100
+fx D3 slap 1 drop 31 3
+fx D3 rim 1 cut 1
+fx D3 rim 3 cut 1
+fx D3 slap 5 wave triangle
+fx D3 slap 5 vol 100
+fx D3 slap 5 drop 16 2
+fx D3 rim 5 cut 5
+fx D3 slap 7 wave triangle
+fx D3 slap 7 vol 100
+fx D3 slap 7 drop 31 3
+fx D3 rim 7 cut 1
+fx D3 rim 8 cut 1
+fx D3 rim 9 cut 3
+fx D3 rim 11 cut 1
+fx D3 slap 12 wave triangle
+fx D3 slap 12 vol 100
+fx D3 slap 12 drop 31 3
+fx D3 rim 12 cut 1
+fx D3 slap 13 wave triangle
+fx D3 slap 13 vol 100
+fx D3 slap 13 drop 16 2
+fx D3 rim 13 cut 5
+fx D3 rim 15 cut 1
+fx D3 rim 16 delay 1
+fx D3 rim 16 cut 2
+fx D3 slap 4 cut 3
+fx D3 slap 11 cut 3
+fx D3 horn 1 glide F5 5
+fx D3 horn 4 cut 3
+fx D3 horn 6 cut 3
+fx D3 horn 9 vib 26 9
+
+pattern D4
+slap E4 C2 . - G4 - D4 E4 F2 . - F3 - . E4 C2
+horn G5 . - C5 - . . Eb5 . - . F4 - . C5 -
+rim C3 . D7 F7 D5 . G4 C3 A7 . . D7 F5 . C3 G4
+end
+fx D4 slap 1 wave triangle
+fx D4 slap 1 vol 100
+fx D4 slap 1 drop 31 3
+fx D4 rim 1 cut 1
+fx D4 rim 3 cut 3
+fx D4 rim 4 delay 1
+fx D4 rim 4 cut 2
+fx D4 slap 5 wave triangle
+fx D4 slap 5 vol 100
+fx D4 slap 5 drop 18 4
+fx D4 rim 5 cut 5
+fx D4 slap 7 wave triangle
+fx D4 slap 7 vol 100
+fx D4 slap 7 drop 20 4
+fx D4 rim 7 cut 2
+fx D4 slap 8 wave triangle
+fx D4 slap 8 vol 100
+fx D4 slap 8 drop 31 3
+fx D4 rim 8 cut 1
+fx D4 rim 9 cut 1
+fx D4 rim 12 cut 3
+fx D4 rim 13 retrig 2 2
+fx D4 rim 13 cut 5
+fx D4 slap 15 wave triangle
+fx D4 slap 15 vol 100
+fx D4 slap 15 drop 31 3
+fx D4 rim 15 cut 1
+fx D4 rim 16 cut 2
+fx D4 slap 12 cut 3
+fx D4 horn 1 glide E5 5
+fx D4 horn 4 cut 3
+fx D4 horn 8 glide F5 5
+fx D4 horn 12 arp 3 7
+fx D4 horn 15 cut 3
+
+play A1 A2 A3 A4 B1 B2 B3 B4 C1 C2 C3 C4 D1 D2 D3 D4
+
+sfx tip pulse 74 6 36
+C5 Eb5 F5 Ab5 C6 - F6 -
+end

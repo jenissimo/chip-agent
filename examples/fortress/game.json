@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "rate": 48000,
+  "seed": 41,
+  "frames": 1080000,
+  "parameters": ["danger", "won"],
+  "sections": {
+    "watch": {"score": "watch.pma", "mask": 7},
+    "alert": {"score": "alert.pma", "mask": 15},
+    "battle": {"score": "battle.pma"},
+    "victory": {"score": "victory.pma", "mask": 23}
+  },
+  "edges": [
+    {"from":"watch","to":"alert","param":"danger","low":25,"high":40,"direction":"up","priority":2,"hold":4,"grid":"bar"},
+    {"from":"alert","to":"battle","param":"danger","low":60,"high":76,"direction":"up","priority":5,"hold":4,"grid":"bar"},
+    {"from":"alert","to":"watch","param":"danger","low":25,"high":40,"direction":"down","priority":2,"hold":4,"grid":"bar"},
+    {"from":"battle","to":"alert","param":"danger","low":50,"high":76,"direction":"down","priority":3,"hold":8,"grid":"beat"},
+    {"from":"battle","to":"victory","param":"won","low":10,"high":90,"direction":"up","priority":10,"hold":4,"grid":"bar"}
+  ],
+  "bank": "effects.pm",
+  "effects": {
+    "strike": {"priority":6,"cooldown":3600,"limit":2,"layers":[
+      {"name":"chip","gain":64,"pan":-12},
+      {"name":"body","delay":420,"gain":88},
+      {"name":"steel","delay":1200,"gain":63,"pan":27}
+    ]},
+    "march": {"priority":2,"period":12000,"layers":[
+      {"name":"hoof","gain":88,"pan":-28},
+      {"name":"grit","delay":1200,"gain":60,"pan":32}
+    ]},
+    "banner": {"priority":10,"layers":[
+      {"name":"spark","gain":85,"pan":-33},
+      {"name":"spark","delay":6800,"gain":48,"pan":45}
+    ]}
+  },
+  "events": [
+    [36000,"set","danger",42],
+    [38000,"set","danger",38],
+    [87000,"set","danger",48],
+    [104000,"play","march",76,-12],
+    [161000,"set","danger",86],
+    [192000,"stop","march"],
+    [204400,"play","strike",89,-33],
+    [205000,"play","strike",89,-33],
+    [257000,"play","strike",83,27],
+    [282000,"mask",15],
+    [300000,"mask",255],
+    [367000,"set","danger",42],
+    [402000,"set","danger",20],
+    [528000,"pause"],
+    [552000,"resume"],
+    [560000,"set","danger",46],
+    [607000,"play","march",80,22],
+    [669000,"set","danger",88],
+    [696000,"stop","march"],
+    [698000,"play","strike",91,10],
+    [788000,"play","strike",80,-42],
+    [888000,"set","danger",0],
+    [888000,"set","won",100],
+    [888000,"play","strike",68,45],
+    [888000,"play","banner",100,0]
+  ]
+}

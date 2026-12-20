@@ -1,0 +1,86 @@
+{
+  "bpm": 154,
+  "gain": 4.15,
+  "lanes": {
+    "guitar_chug": 15,
+    "guitar_rhythm": 15,
+    "bass_driven": 7,
+    "kick_punch": 12,
+    "snare_crack": 13,
+    "hat_bright": 7,
+    "@pulse": 4,
+    "@triangle": 2
+  },
+  "play": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "A",
+    "B",
+    "E",
+    "F"
+  ],
+  "patterns": {
+    "A": {
+      "guitar_chug": "A2 . A2 . - . A2 A2 . . A2 . - . E2 .",
+      "guitar_rhythm": "- . . . C3 . - . . . . . G2 . - .",
+      "bass_driven": "A1 . . A1 C2 . A1 . A1 . A1 . G1 . E1 .",
+      "kick_punch": "C5 . . C5 . . C5 . C5 . C5 . . . C5 .",
+      "snare_crack": ". . . . C5 . . . . . . . C5 . . .",
+      "hat_bright": "C5 . C5 . C5 . C5 . C5 . C5 . C5 . C5 C5",
+      "@pulse": "E5 . - . A5 . G5 E5 . . - . D5 . C5 .",
+      "@triangle": "A2 . . . C3 . A2 . A2 . . . G2 . E2 ."
+    },
+    "B": {
+      "guitar_chug": "F2 . F2 - . . C3 . F2 . . F2 . . G2 .",
+      "guitar_rhythm": "- . . . F2 . . . - . . . G2 . . -",
+      "bass_driven": "F1 . . F1 . . F2 . F1 . . F1 . . F2 -",
+      "kick_punch": "C5 . . . . . C5 . C5 C5 . . . . C5 .",
+      "snare_crack": ". . . . C5 . . . . . . . C5 . . .",
+      "hat_bright": "C5 . C5 . C5 . C5 . C5 . C5 . C5 . C5 C5",
+      "@pulse": "C5 . . D5 E5 . - . G5 A5 . G5 E5 . . -",
+      "@triangle": "F2 . . . - . F2 . F2 . - . F2 . - ."
+    },
+    "C": {
+      "guitar_chug": "G2 . . G2 - . G2 . . G2 G2 . - . D3 .",
+      "guitar_rhythm": "G2 . . - . . . . D3 . - . G2 . . -",
+      "bass_driven": "G1 . . G1 . . G2 . G1 . . G1 . . G2 -",
+      "kick_punch": "C5 . . C5 . . C5 . . C5 C5 . . . C5 .",
+      "snare_crack": ". . . . C5 . . . . . . . C5 . . .",
+      "hat_bright": "C5 . C5 . C5 . C5 . C5 . C5 . C5 . C5 C5",
+      "@pulse": "B4 . D5 . G5 . . A5 B5 . A5 G5 . E5 D5 .",
+      "@triangle": "G2 . . . - . G2 . G2 . - . G2 . - ."
+    },
+    "D": {
+      "guitar_chug": "E2 E2 . E2 . . E2 . - . E2 - . . . .",
+      "guitar_rhythm": "- . . . E3 . . . E2 . - . . . . .",
+      "bass_driven": "E1 . . E1 . . E2 . E1 . . E1 . . E2 -",
+      "kick_punch": "C5 C5 . C5 . . C5 . C5 . . . C5 . . C5",
+      "snare_crack": ". . . . C5 . . . . . C5 . C5 C5 C5 C5",
+      "hat_bright": "C5 . C5 . C5 . C5 . C5 . - . . . . .",
+      "@pulse": "E5 . - . B4 . D5 . E5 . . - G#5 A5 B5 G#5",
+      "@triangle": "E2 . . . - . E2 . E2 . - . E2 . - ."
+    },
+    "E": {
+      "guitar_chug": "D3 . A2 - D3 . . A2 . . D3 . A2 . . -",
+      "guitar_rhythm": "D3 . . . . . - . A2 . . . . . . -",
+      "bass_driven": "D2 . . D2 . . D3 . D2 . . D2 . . D3 -",
+      "kick_punch": "C5 . C5 . . . . C5 C5 . . . . . C5 .",
+      "snare_crack": ". . . . C5 . . . . . . . C5 . . .",
+      "hat_bright": "C5 . C5 . C5 . C5 . C5 . C5 . C5 . C5 C5",
+      "@pulse": "A5 . . . F5 . E5 D5 . . - . C5 . A4 .",
+      "@triangle": "D3 . . . - . D3 . D3 . - . D3 . - ."
+    },
+    "F": {
+      "guitar_chug": "E2 . E2 . E2 . E2 . - . . . E2 E2 E2 -",
+      "guitar_rhythm": "- . . . E3 . . . E2 . . . - . . .",
+      "bass_driven": "E1 . . E1 . . E2 . E1 . . E1 . . E2 -",
+      "kick_punch": "C5 . C5 . C5 . . . C5 . . C5 . . C5 C5",
+      "snare_crack": ". . . . C5 . . . . . C5 . C5 C5 C5 C5",
+      "hat_bright": "C5 . C5 . C5 . C5 . C5 . - . . . . .",
+      "@pulse": "B4 . . C5 D5 . E5 . G#5 . . . - . E5 .",
+      "@triangle": "E2 . . . - . E2 . E2 . - . E2 . - ."
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "bank": "iron",
+  "bpm": 158,
+  "gain": 3.9,
+  "lanes": {
+    "kick": 14,
+    "snare": 12,
+    "hat": 6,
+    "bass": 9,
+    "chug": 15,
+    "power": 14,
+    "lead": 9,
+    "crash": 8
+  },
+  "play": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H"
+  ],
+  "patterns": {
+    "A": {
+      "kick": "C5 . . C5 . . C5 C5 . . C5 . . . C5 .",
+      "snare": ". . . . C5 . . . . . . . C5",
+      "hat": "C5 . D5 . C5 . D5 . C5 . D5 . C5 . D5 .",
+      "bass": "A1 . . A1 . . A1 A1 . . C2 . . . B1",
+      "chug": "A2 . . A2 . . A2 A2 . . C3 . . . B2",
+      "power": "A2 . . - . . . . . . C3 . . - B2",
+      "lead": "-",
+      "crash": "C5"
+    },
+    "B": {
+      "kick": "C5 . C5 . . . C5 . C5 C5 . . C5 . . C5",
+      "snare": ". . . . C5 . . . . . . . C5 . . A4",
+      "hat": "C5 . D5 . C5 . D5 . C5 . D5 . C5 . D5 D5",
+      "bass": "A1 . A1 . . . A1 . E2 D2 . . C2 . . B1",
+      "chug": "A2 . A2 . . . A2 . E3 D3 . . C3 . . B2",
+      "power": "A2 . . . - . . . E3 . - . C3 . -",
+      "lead": ". . . . . . . . E4 . . G4 A4 . C5"
+    },
+    "C": {
+      "kick": "C5 . . C5 . . C5 . C5 . . C5 . . C5 C5",
+      "snare": ". . . . C5 . . . . . . . C5",
+      "hat": "C5 . D5 . C5 . D5 . C5 . D5 . C5 . D5 .",
+      "bass": "F1 . . F1 . . F1 . F1 . . A1 . . C2 B1",
+      "chug": "F2 . . F2 . . F2 . F2 . . A2 . . C3 B2",
+      "power": "F2 . . . . . - . . . . A2 . -",
+      "lead": "A4 . . . . . G4 . F4 . . E4 . -",
+      "crash": "C5"
+    },
+    "D": {
+      "kick": "C5 C5 . C5 . . C5 . C5 . C5 . . C5 . .",
+      "snare": ". . . . C5 . . . . . A4 . C5 . C5 D5",
+      "hat": "C5 . D5 . C5 . D5 . C5 .",
+      "bass": "E1 E1 . E1 . . E1 . G1 . G1 . . G#1",
+      "chug": "E2 E2 . E2 . . E2 . G2 . G2 . . G#2",
+      "power": "E2 . . . - . . . G2 . . . - G#2",
+      "lead": "G#4 . . B4 . . E5 . . . D5 . B4 . G#4"
+    },
+    "E": {
+      "kick": "C5 . C5 . C5 . C5 C5 . . C5 . C5 . C5 .",
+      "snare": ". . . . C5 . . . . . . . C5",
+      "hat": "C5 . C5 . C5 . C5 . C5 . C5 . C5 . C5 .",
+      "bass": "A1 . A1 . A1 . A1 A1 . . A1 . C2 . D2",
+      "chug": "A2 . A2 . A2 . A2 A2 . . A2 . C3 . D3",
+      "power": "A2 . . . . . . . . . - . C3 . D3",
+      "lead": "A4 . . C5 . . E5 . . - E5 . D5 . C5",
+      "crash": "C5"
+    },
+    "F": {
+      "kick": "C5 . . C5 . C5 . . C5 . . C5 . . C5 C5",
+      "snare": ". . . . C5 . . . . . . . C5 . . A4",
+      "hat": "C5 . D5 . C5 . D5 . C5 . D5 . C5 . D5 .",
+      "bass": "C2 . . C2 . C2 . . G1 . . G1 . . B1 G1",
+      "chug": "C3 . . C3 . C3 . . G2 . . G2 . . B2 G2",
+      "power": "C3 . . . . . . - G2 . . . . . -",
+      "lead": "G4 . . C5 . . D5 . B4 . . G4 . . D5"
+    },
+    "G": {
+      "kick": "C5 . . C5 . . C5 C5 . . C5 . . . C5 .",
+      "snare": ". . . . C5 . . . . . . . C5",
+      "hat": "C5 . D5 . C5 . D5 . C5 . D5 . C5 . D5 .",
+      "bass": "D2 . . D2 . . D2 D2 . . F2 . . . D2",
+      "chug": "D3 . . D3 . . D3 D3 . . F3 . . . D3",
+      "power": "D3 . . . . . . . . . F3 . . . D3",
+      "lead": "F5 . . . E5 . D5 . . . A4 . C5 . D5",
+      "crash": "C5"
+    },
+    "H": {
+      "kick": "C5 C5 C5 C5 . . C5 . C5 C5 . . . . . .",
+      "snare": ". . . . C5 . . . . . C5 . C5 D5 C5 D5",
+      "hat": "C5 . . . C5 . . . C5",
+      "bass": "E1 E1 E1 E1 . . E1 . E1 E1 . -",
+      "chug": "E2 E2 E2 E2 . . E2 . E2 E2 . -",
+      "power": "E2 . . . - . E2 . . . . -",
+      "lead": "E5 . . . . . B4 . G#4 . - . E4 G#4 B4 D5",
+      "crash": ". . . . . . C5"
+    }
+  }
+}

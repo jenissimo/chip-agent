@@ -1,0 +1,132 @@
+// Copper Alley · original DOS detective jazz, 16-bar case file.
+chip opl2
+tempo 118
+rows 16
+route bass ch1
+route sax ch2
+route keys ch3
+route brush ch4
+sfxroute clue ch5
+
+opl bass 2 4 lr
+op bass 1 1 30 14 5 5 5 0
+op bass 2 1 4 14 4 3 6 0
+opl sax 2 6 lr
+op sax 1 2 31 13 5 5 6 0
+op sax 2 1 8 14 4 4 6 1
+opl keys 2 2 lr
+op keys 1 3 38 12 5 6 5 0
+op keys 2 1 12 13 4 4 5 0
+opl brush 2 1 lr
+op brush 1 13 12 15 9 9 7 3
+op brush 2 7 9 15 10 15 10 0
+opl clue 2 3 lr
+op clue 1 5 45 15 7 7 6 1
+op clue 2 1 7 14 5 5 6 0
+
+voice bass triangle 82
+voice sax saw 72
+voice keys pulse 56
+voice brush noise 56
+
+pattern case01
+bass D2 . . A1 . . D2 . G1 . . A1 . . C2 .
+sax . . F4 A4 . . C5 . . E5 D5 . C5 A4 . .
+keys D4 . F4 . A4 . C5 . D4 . F4 . A4 . C5 .
+brush C4 . . C4 . C4 . . C4 . C4 . . C4 . C4
+end
+pattern case02
+bass D2 . . A1 . D2 . . G1 . . A1 . C2 . .
+sax . F4 . A4 C5 . A4 . E5 . D5 C5 . A4 . F4
+keys D4 . F4 . A4 . C5 . C4 . E4 . G4 . Bb4 .
+brush C4 . C4 . . C4 . C4 C4 . . C4 . C4 . .
+end
+pattern case03
+bass G1 . . D2 . . G1 . C2 . . D2 . . F2 .
+sax . . Bb4 D5 . F5 . D5 C5 . Bb4 A4 . G4 . .
+keys G3 . Bb3 . D4 . F4 . C4 . E4 . G4 . Bb4 .
+brush C4 . . C4 . C4 . . C4 . C4 . C4 . . C4
+end
+pattern case04
+bass A1 . . E2 . A1 . . D2 . . A1 . E2 . .
+sax . A4 C5 . E5 . G5 . F5 E5 . D5 C5 . A4 .
+keys A3 . C4 . E4 . G4 . D4 . F4 . A4 . C5 .
+brush C4 . C4 . C4 . . C4 . C4 . C4 . . C4 .
+end
+pattern case05
+bass D2 . F2 . A1 . C2 . D2 . A1 . G1 . A1 .
+sax F4 . A4 C5 . A4 F4 . E4 . G4 Bb4 . A4 F4 .
+keys D4 . F4 . A4 . C5 . G3 . Bb3 . D4 . F4 .
+brush C4 . . C4 C4 . C4 . . C4 . C4 C4 . . C4
+end
+pattern case06
+bass Bb1 . . F2 . Bb1 . . E2 . . F2 . . D2 .
+sax D5 . F5 A5 . F5 D5 . C5 . Eb5 G5 . F5 D5 .
+keys Bb3 . D4 . F4 . A4 . Eb4 . G4 . Bb4 . D5 .
+brush C4 . C4 . . C4 C4 . C4 . . C4 . C4 C4 .
+end
+pattern case07
+bass G1 . B1 . D2 . G1 . C2 . E2 . A1 . D2 .
+sax Bb4 . D5 F5 . D5 Bb4 . A4 . C5 E5 . D5 C5 .
+keys G3 . Bb3 . D4 . F4 . C4 . E4 . G4 . C5 .
+brush C4 . . C4 . C4 . C4 C4 . C4 . . C4 . C4
+end
+pattern case08
+bass A1 . . E2 . A1 . F2 . E2 . D2 . C2 . A1
+sax A4 C5 . E5 G5 . E5 . D5 . C5 A4 . G4 A4 .
+keys A3 . C4 . E4 . G4 . F4 . A4 . C5 . E5 .
+brush C4 . C4 C4 . C4 . . C4 . C4 . C4 C4 . .
+end
+pattern case09
+bass D2 . . A1 D2 . . A1 G1 . . D2 A1 . C2 .
+sax D5 . C5 A4 F4 . A4 C5 E5 . D5 C5 . A4 F4 .
+keys D4 . F4 . A4 . C5 . D4 . E4 . G4 . Bb4 .
+brush C4 . . C4 . C4 C4 . C4 . . C4 . C4 . C4
+end
+pattern case10
+bass F2 . . C2 F2 . A1 . Bb1 . . F2 E2 . D2 .
+sax A4 . C5 F5 . C5 A4 . G4 . Bb4 D5 . C5 A4 .
+keys F3 . A3 . C4 . F4 . Bb3 . D4 . F4 . A4 .
+brush C4 C4 . . C4 . C4 . C4 . . C4 C4 . C4 .
+end
+pattern case11
+bass G1 . . D2 G1 . B1 . C2 . . G1 D2 . A1 .
+sax G4 . Bb4 D5 . F5 D5 . C5 . A4 C5 . D5 Bb4 .
+keys G3 . Bb3 . D4 . F4 . C4 . E4 . G4 . Bb4 .
+brush C4 . C4 . . C4 . C4 C4 . C4 . C4 . . C4
+end
+pattern case12
+bass A1 . C2 . E2 . A1 . D2 . F2 . E2 . C2 .
+sax A4 . C5 E5 . G5 E5 . F5 . A5 G5 . E5 C5 .
+keys A3 . C4 . E4 . G4 . D4 . F4 . A4 . C5 .
+brush C4 . . C4 C4 . . C4 . C4 . C4 C4 . C4 .
+end
+pattern case13
+bass D2 . A1 . D2 . F2 . G1 . D2 . A1 . C2 .
+sax F4 A4 C5 . D5 . F5 E5 D5 . C5 A4 F4 . E4 .
+keys D4 . F4 . A4 . C5 . G3 . Bb3 . D4 . F4 .
+brush C4 . C4 . C4 C4 . . C4 . C4 . . C4 C4 .
+end
+pattern case14
+bass Bb1 . F2 . Bb1 . D2 . Eb2 . Bb1 . F2 . A1 .
+sax D5 . F5 A5 Bb5 . A5 F5 Eb5 . D5 C5 . Bb4 D5
+keys Bb3 . D4 . F4 . A4 . Eb4 . G4 . Bb4 . D5 .
+brush C4 C4 . C4 . . C4 . C4 . C4 . C4 . . C4
+end
+pattern case15
+bass G1 . D2 . G1 . B1 . C2 . G1 . D2 . A1 .
+sax Bb4 D5 . F5 G5 . F5 D5 C5 . Bb4 A4 . G4 Bb4
+keys G3 . Bb3 . D4 . F4 . C4 . E4 . G4 . Bb4 .
+brush C4 . . C4 . C4 . C4 C4 C4 . . C4 . C4 .
+end
+pattern case16
+bass D2 . A1 . D2 . F2 . G1 . A1 . D2 . . -
+sax D5 . F5 A5 C6 . A5 F5 E5 . D5 C5 A4 . D5 -
+keys D4 . F4 . A4 . C5 . G3 . Bb3 . D4 . A3 -
+brush C4 . C4 . . C4 C4 . C4 . C4 . . C4 C4 -
+end
+play case01 case02 case03 case04 case05 case06 case07 case08 case09 case10 case11 case12 case13 case14 case15 case16
+
+sfx clue saw 74 5 48
+D5 F5 A5 D6 . A5 F5 -
+end

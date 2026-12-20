@@ -1,0 +1,43 @@
+// Switchyard · NTSC 2A03, four tracker lanes and a one-shot DPCM latch.
+chip nes ntsc
+tempo 144
+rows 16
+apu spark pulse1 1
+apu echo pulse2 2
+apu rail triangle
+apu sand noise 0
+voice spark pulse 32
+voice echo pulse 13
+voice rail triangle 100
+voice sand noise 22
+
+pattern green
+spark A4 - C5 E5 . - D5 - C5 B4 A4 - E4 . - -
+echo - . E4 - A4 - E4 - C4 . - . G4 - B4 -
+rail A2 . A3 - E3 . A2 - G2 . G3 - E3 . G2 -
+sand - . B4 - D4 - B4 - - . B4 - D4 - B4 -
+end
+pattern blue
+spark F4 - A4 C5 . - B4 - A4 G4 F4 - C5 . - -
+echo C4 . - . F4 - C4 - G4 . - . E4 - G4 -
+rail F2 . F3 - C3 . F2 - E2 . E3 - B2 . E2 -
+sand - . B4 - D4 - B4 - - B4 B4 - D4 - B4 -
+end
+pattern turn
+spark A4 - C5 E5 . - G5 - E5 D5 C5 - G4 . - -
+echo - . E4 - C5 - E4 - G4 . - . D4 - G4 -
+rail A2 . A3 - E3 . A2 - C3 . C4 - G3 . C3 -
+sand - . B4 - D4 - B4 - - . B4 - D4 - B4 -
+end
+pattern red
+spark F5 . E5 D5 - A4 D5 F5 E5 . - B4 G#4 - E4 -
+echo A4 - F4 - D4 - F4 - G#4 - B4 - E5 - B4 -
+rail D3 . D4 - A3 . D3 - E3 . E4 - B2 . E3 -
+sand - . B4 - D4 - B4 - - . B4 - D4 B4 B4 B4
+end
+play green blue turn red
+
+dpcm latch 9 dab6554994f6ffff020040fdffbf0000d0ffff130000ffff0f0000ffff0700e0ff7f0000feff0700e0ff3f00c0ff3f00c0ff3f00e0ff0f00f8ff0300fe7f00e0ff0700fe3f00f8ff01c0ff0700ff0f00fe1f00fe3f00fc3f00fe1f00fe0f80ff03c0ff01f07f00fe0f80ff01f07f00fe07e07f00fe07e07f00fe07f03f00ff01fc0fe03f00ff01fc07f01fc07f00ff00fe03fc07f00ff01fc03fc03fc07f807f807f807f807f807f803fc01fe01fe00ff007f803fc007fc01fe0077a83baa25aaa
+sfx latch noise 100 6 180
+C4 -
+end

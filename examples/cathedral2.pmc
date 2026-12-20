@@ -1,0 +1,60 @@
+// Cathedral: original OPL2 procession and a short bell seal.
+chip opl2
+tempo 92
+rows 16
+route pedal ch1
+route choir ch3
+route bell ch5
+route air ch2
+sfxroute seal ch4
+
+opl pedal 2 5 lr
+op pedal 1 1 28 12 5 6 6 0
+op pedal 2 1 3 13 3 3 6 0
+opl choir 2 3 lr
+op choir 1 1 28 11 5 5 5 0
+op choir 2 1 1 11 3 4 6 0
+opl bell 2 1 lr
+op bell 1 6 31 15 7 10 7 0
+op bell 2 1 6 14 6 8 6 0
+opl seal 2 2 lr
+op seal 1 3 32 15 6 9 7 1
+op seal 2 1 7 15 5 9 7 0
+
+voice pedal triangle 82
+voice choir saw 78
+voice bell triangle 64
+voice air pulse 40
+
+pattern nave
+pedal D2 . . . A1 . . . D2 . . . F2 . . -
+choir D4 . F4 . A4 . D5 . C5 . A4 . F4 . - .
+bell D5 . . A5 . . F5 . E5 . . C6 . A5 . -
+air D5 . A4 . D5 . A4 . C5 . G4 . A4 . E5 .
+end
+
+pattern arch
+pedal Bb1 . . . F2 . . . Bb1 . . . C2 . . -
+choir F4 . D5 . Bb4 . F5 . E5 . D5 . Bb4 . - .
+bell F5 . . D6 . . Bb5 . A5 . . F6 . D6 . -
+air F5 . C5 . F5 . C5 . Eb5 . Bb4 . C5 . F5 .
+end
+
+pattern vault
+pedal G1 . . . D2 . . . G1 . . . A1 . . -
+choir G4 . B4 . D5 . G5 . F5 . D5 . B4 . - .
+bell G5 . . D6 . . B5 . A5 . . G6 . D6 . -
+air G5 . D5 . G5 . D5 . F5 . C5 . D5 . G5 .
+end
+
+pattern amen
+pedal D2 . . . A1 . . . D2 . . . - . . -
+choir A4 . F4 . D5 . A4 . F4 . E4 . D4 . - .
+bell A5 . . F5 . . D6 . A5 . . F5 . D5 . -
+air A4 . E5 . A4 . E5 . F5 . C5 . A4 . D5 .
+end
+play nave arch vault amen
+
+sfx seal saw 82 4 55
+D5 A5 D6 . A5 -
+end
